@@ -1,0 +1,270 @@
+<!--meta
+{"short":"Demographic Indices","part":"Demography, Family Planning and RMNCH+A","title":"Demographic Indices and <em>Sources</em> of Vital Statistics","sub":"Rates, Ratios and Proportions; Fertility and Mortality Indices from CBR to NRR; Census, Civil Registration, the Sample Registration System, NFHS and Other Sources",
+"codes":["CM 9.2","CM 9.7"],
+"desc":"One-hour interactive lecture on demographic indices and the sources of vital statistics in India: rates, ratios and proportions; fertility indices (CBR, GFR, ASFR, TFR, GRR, NRR) with a replacement-level calculator; mortality indices and their denominators with a block vital-rates calculator; and the census, civil registration, SRS, NFHS and other sources, with their strengths and limits.",
+"notes":"60-minute plan: hook 3 min, rates and ratios 5, fertility indices 6, TFR to NRR calculator 8, mortality indices 6, block calculator 6, sources overview 3, census 5, civil registration 4, SRS 4, NFHS and others 4, which source 3, check and close 3.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><rect x='90' y='90' width='380' height='380' rx='18' fill='none' stroke='#0C5E4E' stroke-width='6'/><g stroke='#15201B' stroke-width='4'><line x1='130' y1='180' x2='430' y2='180'/><line x1='130' y1='260' x2='430' y2='260'/><line x1='130' y1='340' x2='430' y2='340'/></g><g font-family='IBM Plex Mono' font-size='44' fill='#BE651F'><text x='140' y='160'>CBR</text><text x='140' y='240'>TFR</text><text x='140' y='320'>IMR</text><text x='140' y='400'>NRR</text></g><circle cx='400' cy='395' r='26' fill='#BE651F'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (fertility-related statistics). Chapter 21: Health Information and Basic Medical Statistics (sources of health information).",
+"Office of the Registrar General and Census Commissioner, India. <i>Sample Registration System Statistical Report 2023</i>; <i>Special Bulletin on Maternal Mortality in India 2021–23</i>.",
+"Registration of Births and Deaths Act, 1969, and the Registration of Births and Deaths (Amendment) Act, 2023 (in force from 1 October 2023). Ministry of Home Affairs.",
+"Ministry of Home Affairs. Notification for Census 2027 (16 June 2025) and press releases on the Houselisting and Population Enumeration phases.",
+"Ministry of Health and Family Welfare; International Institute for Population Sciences. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i> (provisional). 2026.",
+"Preston SH, Heuveline P, Guillot M. <i>Demography: Measuring and Modeling Population Processes</i>. Oxford: Blackwell; 2001 (approximation of the net reproduction rate).",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 9."]}
+-->
+
+<style>
+.ctl.k{margin-bottom:6px;gap:2px}.ctl.k label{font-size:16px}.ctl.k label b{font-size:21px}
+</style>
+
+<section data-title="An Average Block?" data-run="Opening Case" data-tab="Think · Pair · Share" data-src="Teaching case (illustrative figures)">
+  <h2 class="s">2,940 Births, 980 Deaths,<br><em>1.6 Lakh</em> People</h2>
+  <p class="lede">Your block's crude birth rate works out to 18.4 per 1,000, exactly the national figure for 2023.</p>
+  <p class="frag" style="font-family:var(--font-display);font-size:44px;font-style:italic;color:var(--amber);margin-top:26px">Is your block "average"? What would you<br>check before you believe the number?</p>
+  <aside class="notes"><p>0:00–0:03. Collect answers: completeness of registration (are home births and deaths reported?), the right denominator (mid-year population, from what source?), the age structure (a crude rate hides it), and what the rate does not show (who is dying, of what). The figures are invented. [INSERT: optionally, your own block's registered births and deaths]</p></aside>
+</section>
+
+<section data-title="Rate, Ratio, Proportion" data-tab="Tap to Reveal" data-src="Park 27e, Ch 3: Tools of measurement; Ch 8">
+  <h2 class="xs">Rate, Ratio or <em>Proportion</em>?</h2>
+  <div class="cols c3 g20">
+    <button class="reveal" style="min-height:170px"><span class="q">Crude birth rate</span><span class="a"><b>Rate: births in a year per 1,000 mid-year population</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Sex ratio</span><span class="a"><b>Ratio: females per 1,000 males</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Maternal mortality ratio</span><span class="a"><b>Ratio: maternal deaths per 1,00,000 live births (deaths are not part of the denominator)</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Infant mortality rate</span><span class="a"><b>Called a rate, but its denominator is live births, not a population at risk</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Institutional births, %</span><span class="a"><b>Proportion: the numerator is part of the denominator</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Dependency ratio</span><span class="a"><b>Ratio: dependants per 100 people aged 15–64</b></span></button>
+  </div>
+  <aside class="notes"><p>0:03–0:08. A rate measures how often an event occurs in a population at risk over a period, with time in the denominator; a ratio relates one quantity to another; a proportion is a ratio in which the numerator is included in the denominator, usually given as a percentage. Many vital "rates" are technically ratios; the names are kept by convention.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Fertility Indices">
+  <div class="big-n">2</div>
+  <h2>Measuring<br><em>Fertility</em></h2>
+  <p>From the crude birth rate to the net reproduction rate.</p>
+  <aside class="notes"><p>0:08.</p></aside>
+</section>
+
+<section data-title="Fertility Indices" data-src="Park 27e, Ch 8: Fertility related statistics">
+  <h2 class="xs">Fertility Indices: Know the <em>Denominator</em></h2>
+  <table class="t" style="font-size:22px">
+    <thead><tr><th>Index</th><th>Numerator</th><th>Denominator</th><th>Per</th></tr></thead>
+    <tbody>
+      <tr><td>Crude birth rate</td><td>Live births in the year</td><td>Mid-year population</td><td>1,000</td></tr>
+      <tr><td>General fertility rate</td><td>Live births in the year</td><td>Mid-year women aged 15–44 (or 49)</td><td>1,000</td></tr>
+      <tr><td>General marital fertility rate</td><td>Live births in the year</td><td>Mid-year <b>married</b> women 15–49</td><td>1,000</td></tr>
+      <tr><td>Age-specific fertility rate</td><td>Live births to women of an age group</td><td>Mid-year women of that age group</td><td>1,000</td></tr>
+      <tr><td>Total fertility rate</td><td colspan="3">5 × sum of the five-year ASFRs (15–19 to 45–49) ÷ 1,000: children per woman</td></tr>
+      <tr><td>Gross reproduction rate</td><td colspan="3">As TFR, counting <b>female</b> births only, assuming no mortality: daughters per woman</td></tr>
+      <tr><td>Net reproduction rate</td><td colspan="3">Daughters a newborn girl will bear, <b>allowing for mortality</b></td></tr>
+    </tbody></table>
+  <aside class="notes"><p>0:08–0:14. Park: CBR is "the simplest indicator of fertility"; GFR is "a better measure of fertility than the crude birth rate because the denominator is restricted to the number of women in the child-bearing age". TFR "represents the average number of children a woman would have if she were to pass through her reproductive years bearing children at the same rates as the women now in each age group". NRR "is defined as the number of daughters a newborn girl will bear during her lifetime assuming fixed age-specific fertility and mortality rates". Park also lists the child-woman ratio, pregnancy rate, abortion rate and ratio, and marriage rate.</p></aside>
+</section>
+
+<section data-title="TFR to NRR" data-tab="Move the Sliders" data-src="Park 27e, Ch 8: TFR, GRR, NRR; SRS 2023 (sex ratio at birth 2021–23); illustrative age-specific rates">
+  <h2 class="xs">From Age-Specific Rates to <em>Replacement</em></h2>
+  <div class="cols c2 g28 top">
+    <div>
+      <div id="frPre" class="cols c2 g20" style="margin-bottom:8px"><button class="btn sm" data-p="12,120,135,75,30,8,2">TFR ≈ 1.9 pattern</button><button class="btn sm" data-p="80,250,230,180,100,40,10">TFR ≈ 4.5 pattern</button></div>
+      <div class="ctl k"><label for="f1">ASFR 15–19 <b id="f1v"></b></label><input type="range" id="f1" min="0" max="300" value="12"></div>
+      <div class="ctl k"><label for="f2">ASFR 20–24 <b id="f2v"></b></label><input type="range" id="f2" min="0" max="300" value="120"></div>
+      <div class="ctl k"><label for="f3">ASFR 25–29 <b id="f3v"></b></label><input type="range" id="f3" min="0" max="300" value="135"></div>
+      <div class="ctl k"><label for="f4">ASFR 30–34 <b id="f4v"></b></label><input type="range" id="f4" min="0" max="300" value="75"></div>
+      <div class="ctl k"><label for="f5">ASFR 35–39 <b id="f5v"></b></label><input type="range" id="f5" min="0" max="300" value="30"></div>
+      <div class="ctl k"><label for="f6">ASFR 40–44 <b id="f6v"></b></label><input type="range" id="f6" min="0" max="300" value="8"></div>
+      <div class="ctl k"><label for="f7">ASFR 45–49 <b id="f7v"></b></label><input type="range" id="f7" min="0" max="300" value="2"></div>
+    </div>
+    <div>
+      <div class="ctl k"><label for="fS">Sex ratio at birth (F per 1,000 M) <b id="fSv"></b></label><input type="range" id="fS" min="850" max="1000" value="917"></div>
+      <div class="ctl k"><label for="fP">Girls surviving to childbearing age <b id="fPv"></b></label><input type="range" id="fP" min="0.7" max="1" step="0.01" value="0.97"></div>
+      <div class="panel tl mt10" style="padding:18px 24px">
+        <div class="cols c3 g20" style="text-align:center"><div class="stat"><span class="n" id="fT" style="font-size:64px"></span><span class="l">TFR</span></div><div class="stat"><span class="n" id="fG" style="font-size:64px"></span><span class="l">GRR</span></div><div class="stat"><span class="n" id="fN" style="font-size:64px;color:var(--amber)"></span><span class="l">NRR</span></div></div>
+        <p id="fR" style="font-size:22px;margin-top:10px"></p></div>
+      <p class="tiny" style="margin-top:8px">ASFR: live births per 1,000 women of the age group. Patterns are illustrative.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:14–0:22. TFR = 5 × ΣASFR ÷ 1,000. GRR = TFR × share of births that are girls, which is SRB ÷ (1,000 + SRB); with SRS 2021–23's 917 that share is 0.478. NRR is approximated here as GRR × the proportion of girls who survive to the mean age at childbearing; the exact NRR uses a life table. Watch the replacement line: with survival of 0.97 and SRB 917, replacement TFR is about 2.15; lower survival or a lower SRB pushes it up. Park: "NRR of 1 is equivalent to attaining approximately the 2-child norm. If the NRR is less than 1, then the reproductive performance of the population is said to be below replacement level."</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Mortality Indices">
+  <div class="big-n">3</div>
+  <h2>Measuring<br><em>Mortality</em></h2>
+  <p>Same deaths, different denominators.</p>
+  <aside class="notes"><p>0:22.</p></aside>
+</section>
+
+<section data-title="Denominators" data-tab="Tap to Reveal" data-src="Park 27e, Ch 3 and Ch 9: Mortality indicators">
+  <h2 class="xs">Name the <em>Denominator</em></h2>
+  <div class="cols c4 g20">
+    <button class="reveal" style="min-height:160px"><span class="q">Crude death rate</span><span class="a"><b>Mid-year population (per 1,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Infant mortality rate</span><span class="a"><b>Live births in the year (per 1,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Neonatal mortality rate</span><span class="a"><b>Live births (per 1,000); deaths in the first 28 days</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Under-five mortality rate</span><span class="a"><b>Live births (per 1,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Perinatal mortality rate</span><span class="a"><b>Live births + late foetal deaths (per 1,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Stillbirth rate</span><span class="a"><b>Total births: live + still (per 1,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Maternal mortality ratio</span><span class="a"><b>Live births (per 1,00,000)</b></span></button>
+    <button class="reveal" style="min-height:160px"><span class="q">Maternal mortality rate</span><span class="a"><b>Women aged 15–49 (per 1,00,000)</b></span></button>
+  </div>
+  <aside class="notes"><p>0:22–0:28. These are defined in full in the maternal and child health lectures (F10, F12). The point here: the denominator decides what the index means. Age-specific death rates (deaths in an age group per 1,000 of that group) remove the effect of age structure that makes crude death rates misleading when populations are compared; standardisation does the same formally.</p></aside>
+</section>
+
+<section data-title="Block Calculator" data-tab="Move the Sliders" data-src="Teaching calculator; national comparison: SRS 2023 and SRS Special Bulletin on MMR 2021–23">
+  <h2 class="xs">Your Block, <em>1.6 Lakh</em> People</h2>
+  <div class="cols c2 g28">
+    <div>
+      <div class="ctl"><label for="bB">Live births in the year <b id="bBv"></b></label><input type="range" id="bB" min="1200" max="4800" step="10" value="2940"></div>
+      <div class="ctl"><label for="bD">All deaths <b id="bDv"></b></label><input type="range" id="bD" min="400" max="1800" step="10" value="980"></div>
+      <div class="ctl"><label for="bI">Infant deaths <b id="bIv"></b></label><input type="range" id="bI" min="0" max="160" value="74"></div>
+      <div class="ctl"><label for="bM">Maternal deaths <b id="bMv"></b></label><input type="range" id="bM" min="0" max="8" value="3"></div>
+    </div>
+    <table class="t num" style="font-size:24px">
+      <thead><tr><th>Index</th><th>Block</th><th>India</th></tr></thead>
+      <tbody>
+        <tr><td>CBR per 1,000</td><td id="oB"></td><td>18.4</td></tr>
+        <tr><td>CDR per 1,000</td><td id="oD"></td><td>6.4</td></tr>
+        <tr><td>Natural growth, %</td><td id="oG"></td><td>1.2</td></tr>
+        <tr><td>IMR per 1,000 LB</td><td id="oI"></td><td>25</td></tr>
+        <tr><td>MMR per 1,00,000 LB</td><td id="oM"></td><td>88</td></tr>
+      </tbody></table>
+  </div>
+  <p id="oNote" class="small mt20"></p>
+  <aside class="notes"><p>0:28–0:34. India: SRS 2023 (CBR 18.4, CDR 6.4, IMR 25) and MMR 88 for 2021–23 (SRS special bulletin). Move the maternal deaths slider by one: the block's MMR jumps by about 34. With small numbers, one death changes the ratio a great deal, which is why MMR is reported for large populations and pooled over three years. For a block, count and audit each maternal death instead.</p></aside>
+</section>
+
+<section class="section" data-title="Part 4: Sources">
+  <div class="big-n">4</div>
+  <h2>Where Do the<br><em>Numbers</em> Come From?</h2>
+  <p>Census, registration, SRS, surveys and service records.</p>
+  <aside class="notes"><p>0:34.</p></aside>
+</section>
+
+<section data-title="Sources of Health Information" data-src="Park 27e, Ch 21: Sources of health information">
+  <h2 class="xs">Thirteen Sources of <em>Health Information</em></h2>
+  <div class="cols c2 g28 top">
+    <ol class="steps" style="font-size:23px;gap:4px 30px;grid-auto-flow:column;grid-template-rows:repeat(7,auto)">
+      <li><span><b>Census</b></span></li><li><span><b>Registration of vital events</b></span></li><li><span><b>Sample Registration System</b></span></li><li><span>Notification of diseases</span></li><li><span>Hospital records</span></li><li><span>Disease registers</span></li><li><span>Record linkage</span></li><li><span>Epidemiological surveillance</span></li><li><span>Other health service records</span></li><li><span>Environmental health data</span></li><li><span>Health manpower statistics</span></li><li><span><b>Population surveys</b></span></li><li><span>Other routine statistics</span></li>
+    </ol>
+    <div class="panel am"><span class="kicker">For Demography, Four Matter Most</span><p style="font-size:26px">Census for the denominator; civil registration and the SRS for births and deaths; surveys such as NFHS for fertility, contraception and health of mothers and children.</p></div>
+  </div>
+  <aside class="notes"><p>0:34–0:37. Park's list, numbered as in Park: census, registration of vital events, SRS, notification of diseases, hospital records, disease registers, record linkage, epidemiological surveillance, other health service records, environmental health data, health manpower statistics, population surveys, other routine statistics related to health. Park: "The lifeblood of a health information system is the routine health statistics."</p></aside>
+</section>
+
+<section data-title="Census" data-tab="Step Through" data-src="Park 27e, Ch 21: Census; Ministry of Home Affairs: Census 2027 notification and press releases">
+  <h2 class="xs">The Census: Counting <em>Everyone</em></h2>
+  <svg viewBox="0 0 1300 180" style="width:1300px;height:180px" aria-label="Census of India timeline">
+    <line x1="40" y1="70" x2="1260" y2="70" stroke="#15201B" stroke-width="3"/>
+    <g font-family="IBM Plex Sans" font-size="19" text-anchor="middle">
+      <g><circle cx="90" cy="70" r="12" fill="#9AA69E"/><text x="90" y="42" font-family="IBM Plex Mono" font-size="20">1872</text><text x="90" y="110">First count,</text><text x="90" y="134">not synchronous</text></g>
+      <g class="frag"><circle cx="300" cy="70" r="12" fill="#0C5E4E"/><text x="300" y="42" font-family="IBM Plex Mono" font-size="20">1881</text><text x="300" y="110">First regular census;</text><text x="300" y="134">every 10 years since</text></g>
+      <g class="frag"><circle cx="520" cy="70" r="12" fill="#0C5E4E"/><text x="520" y="42" font-family="IBM Plex Mono" font-size="20">1951</text><text x="520" y="110">First after independence;</text><text x="520" y="134">Census Act 1948</text></g>
+      <g class="frag"><circle cx="760" cy="70" r="12" fill="#0C5E4E"/><text x="760" y="42" font-family="IBM Plex Mono" font-size="20">2011</text><text x="760" y="110">15th census:</text><text x="760" y="134">121.09 crore</text></g>
+      <g class="frag"><circle cx="960" cy="70" r="12" fill="#9AA69E"/><text x="960" y="42" font-family="IBM Plex Mono" font-size="20">2021</text><text x="960" y="110">Postponed</text><text x="960" y="134">(COVID-19)</text></g>
+      <g class="frag"><circle cx="1170" cy="70" r="14" fill="#BE651F"/><text x="1170" y="42" font-family="IBM Plex Mono" font-size="20" fill="#BE651F">2026–27</text><text x="1170" y="110">16th census: digital,</text><text x="1170" y="134">with caste enumeration</text></g>
+    </g>
+  </svg>
+  <div class="cols c2 g28 mt20">
+    <div class="clip sm" style="padding:30px 40px"><blockquote style="font-size:28px">"the total process of collecting, compiling and publishing demographic, economic and social data pertaining at a specified time or times, to all persons in a country or delimited territory"</blockquote><span class="who">United Nations definition</span></div>
+    <div class="panel"><p style="font-size:23px"><b>Census 2027:</b> houselisting and housing census, April–September 2026; population enumeration in early 2027, reference date 1 March 2027 (earlier for snow-bound areas). Enumerators use a mobile app; households may self-enumerate.</p><p class="frag" style="font-size:23px;margin-top:10px"><b>Drawback:</b> once in 10 years, and full results take years.</p></div>
+  </div>
+  <aside class="notes"><p>0:37–0:42. Park: the census provides "basic data (such as population by age and sex) needed to compute vital statistical rates"; "Without census data, it is not possible to obtain quantified health, demographic and socio-economic indicators." It is directed by the Registrar General and Census Commissioner, India, under the Census Act, 1948. Census 2027 details are from the MHA notification of 16 June 2025 and later releases; the schedule for some areas was revised in 2026, so check the current position before teaching.</p></aside>
+</section>
+
+<section data-title="Civil Registration" data-tab="Tap to Reveal" data-src="Park 27e, Ch 21: Registration of vital events; RBD (Amendment) Act 2023">
+  <h2 class="xs">Civil Registration: Every Birth, Every <em>Death</em></h2>
+  <div class="cols c3 g20">
+    <div class="panel tl"><span class="kicker">The Law</span><p style="font-size:23px">Registration of Births and Deaths Act, 1969, in force from 1 April 1970: registration is <b>compulsory</b> everywhere in India</p></div>
+    <div class="panel"><span class="kicker">The Deadline</span><p style="font-size:23px">Report within <b>21 days</b>; a late fee after that. Households report home events; heads of hospitals, nursing homes and other institutions report theirs</p></div>
+    <div class="panel am"><span class="kicker">Since October 2023</span><p style="font-size:23px">Digital registration, a national database, and the birth certificate as a single document for school admission, driving licence, voter list, Aadhaar, passport and more</p></div>
+  </div>
+  <div class="cols c2 g20 mt20">
+    <button class="reveal" style="min-height:140px"><span class="q">Why do we still need the SRS?</span><span class="a"><b>Registration is still incomplete in some states, so rates from it can be biased</b></span></button>
+    <button class="reveal" style="min-height:140px"><span class="q">What does a death certificate add for public health?</span><span class="a"><b>The cause of death, if medically certified (MCCD) and coded to ICD</b></span></button>
+  </div>
+  <aside class="notes"><p>0:42–0:46. Park: "Whereas census is an intermittent counting of population, registration of vital events (e.g., births, deaths) keeps a continuous check on demographic changes." Registration in India "tended to be very unreliable" because of illiteracy, lack of motivation and multiple agencies. Lay reporting by first-line workers is one remedy Park describes. The 2023 amendment (in force 1 October 2023) also empowers the Registrar General to keep a national database of births and deaths. [INSERT: your state's level of registration of births and deaths from the latest CRS report]</p></aside>
+</section>
+
+<section data-title="Sample Registration System" data-tab="Step Through" data-src="Park 27e, Ch 21: Sample Registration System; ORGI SRS reports">
+  <h2 class="xs">The Sample Registration System: a <em>Dual Record</em></h2>
+  <svg viewBox="0 0 1300 330" style="width:1300px;height:330px" aria-label="Dual record system of the SRS">
+    <g font-family="IBM Plex Sans" font-size="21" text-anchor="middle">
+      <rect x="40" y="20" width="420" height="96" rx="14" fill="#0C5E4E"/><text x="250" y="60" fill="#fff">Part-time enumerator</text><text x="250" y="90" fill="#fff" font-size="18">continuous recording of births and deaths</text>
+      <rect x="840" y="20" width="420" height="96" rx="14" fill="#BE651F"/><text x="1050" y="60" fill="#fff">Supervisor</text><text x="1050" y="90" fill="#fff" font-size="18">independent survey every six months</text>
+      <g class="frag"><path d="M460 68 L590 150 M840 68 L710 150" stroke="#15201B" stroke-width="3" fill="none"/><rect x="530" y="140" width="240" height="70" rx="35" fill="#F4F5F1" stroke="#15201B" stroke-width="3"/><text x="650" y="182">Match the lists</text></g>
+      <g class="frag"><line x1="650" y1="210" x2="650" y2="244" stroke="#15201B" stroke-width="3"/><rect x="420" y="244" width="460" height="70" rx="14" fill="#F4F5F1" stroke="#A23B2B" stroke-width="3"/><text x="650" y="276">Unmatched events verified in the field</text><text x="650" y="302" font-size="18" fill="#4B5A52">→ births, deaths and the denominator</text></g>
+    </g>
+  </svg>
+  <div class="cols c3 g20 mt10">
+    <p class="small"><b>Since</b> the mid-1960s; now about 8,800 sample units in every state</p>
+    <p class="small frag"><b>Gives</b> state and national CBR, CDR, IMR, TFR, MMR, causes of death</p>
+    <p class="small frag"><b>Cannot give</b> district estimates: the sample is too small</p>
+  </div>
+  <aside class="notes"><p>0:46–0:50. Park: "The SRS is a dual-record system, consisting of continuous enumeration of births and deaths by an enumerator and an independent survey every 6 months by an investigator-supervisor. The half-yearly survey, in addition to serving as an independent check on the events recorded by the enumerator, produces the denominator required for computing rates." The SRS publishes an annual statistical report, special bulletins on maternal mortality, abridged life tables and cause-of-death reports. The number of sample units is revised from time to time; check the current report.</p></aside>
+</section>
+
+<section data-title="NFHS and Others" data-src="MoHFW and IIPS: NFHS-1 to NFHS-6; Park 27e, Ch 21: Population surveys">
+  <h2 class="xs">Surveys and Service <em>Records</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><span class="kicker">National Family Health Survey</span>
+      <p style="font-size:23px">Six rounds: 1992–93, 1998–99, 2005–06, 2015–16, 2019–21, <b>2023–24</b>. MoHFW, with IIPS Mumbai as nodal agency. District fact sheets since NFHS-4.</p>
+      <p style="font-size:23px;margin-top:10px">NFHS-6: 6.79 lakh households, 7.16 lakh women, 1.01 lakh men. Fertility, contraception, maternal and child care, nutrition, NCD risk, women's empowerment.</p></div>
+    <div class="cols g20">
+      <div class="panel"><span class="kicker">Other Surveys</span><p style="font-size:23px">NSS health rounds (illness and spending), LASI (people aged 45+), CNNS (child nutrition)</p></div>
+      <div class="panel am"><span class="kicker">Routine Records</span><p style="font-size:23px">HMIS (facility reports every month), IHIP for IDSP, Ni-kshay, U-WIN, cancer registries</p></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:50–0:53. Park: "A health information system should be population-based. The routine statistics collected from the above sources do not provide all the information about health and disease in the community. This calls for population surveys to supplement the routinely collected statistics." NFHS-6 fieldwork ran in two phases between May 2023 and December 2024; the fact sheets released in 2026 are provisional.</p></aside>
+</section>
+
+<section data-title="Which Source?" data-tab="Tap to Reveal" data-src="Synthesis of Park 27e, Ch 21, and current data systems">
+  <h2 class="xs">Which Source Would You <em>Use?</em></h2>
+  <div class="cols c3 g20">
+    <button class="reveal" style="min-height:170px"><span class="q">Population of every village in the district</span><span class="a"><b>Census</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Your state's IMR for last year</span><span class="a"><b>SRS</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Modern contraceptive use in your district</span><span class="a"><b>NFHS district fact sheet</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Institutional deliveries at a PHC last month</span><span class="a"><b>HMIS</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Cause of death of a patient who died in hospital</span><span class="a"><b>Medical certificate of cause of death (MCCD)</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">An unusual cluster of fever cases this week</span><span class="a"><b>IDSP reports on IHIP</b></span></button>
+  </div>
+  <aside class="notes"><p>0:53–0:56. Add your own: out-of-pocket spending on hospitalisation (NSS), cancer incidence in a city (population-based cancer registry), disability and chronic disease in older adults (LASI). Each source answers some questions well and others badly; good practice is to say which source a number comes from.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 8 and Ch 21">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="2"><p style="font-size:29px">The SRS combines continuous recording by an enumerator with:</p>
+      <button class="opt"><span class="l">A</span>The decennial census</button><button class="opt"><span class="l">B</span>Hospital records</button><button class="opt"><span class="l">C</span>An independent half-yearly survey</button><button class="opt"><span class="l">D</span>NFHS</button>
+      <p class="fb" data-fb="A dual record system: the half-yearly survey checks the events and gives the denominator."></p></div>
+    <div class="mcq" data-ans="3"><p style="font-size:29px">The number of daughters a newborn girl will bear, allowing for mortality, is the:</p>
+      <button class="opt"><span class="l">A</span>Total fertility rate</button><button class="opt"><span class="l">B</span>General fertility rate</button><button class="opt"><span class="l">C</span>Gross reproduction rate</button><button class="opt"><span class="l">D</span>Net reproduction rate</button>
+      <p class="fb" data-fb="NRR. NRR = 1 means each generation just replaces itself."></p></div>
+  </div>
+  <aside class="notes"><p>0:56–0:58.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:31px;max-width:1300px;margin-top:20px">
+    <li><span>Every index is defined by its <b>denominator</b>: check it first.</span></li>
+    <li><span>TFR adds up age-specific rates; <b>NRR = 1</b> is replacement, about TFR 2.1.</span></li>
+    <li><span>Small numbers make MMR and IMR <b>unstable</b> for a block: audit each death.</span></li>
+    <li><span>Census counts everyone; registration is continuous; the <b>SRS</b> gives reliable state rates.</span></li>
+    <li><span><b>NFHS</b> adds district-level data on fertility, contraception, mothers and children.</span></li>
+  </ol>
+  <aside class="notes"><p>0:58–0:60. Next: sex ratio, population explosion and population dynamics.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);const F=['f1','f2','f3','f4','f5','f6','f7'];
+function R(){let s=0;F.forEach(i=>{const v=+$(i).value;$(i+'v').textContent=v;s+=v;});
+const srb=+$('fS').value,p=+$('fP').value;$('fSv').textContent=srb;$('fPv').textContent=p.toFixed(2);
+const tfr=5*s/1000,sh=srb/(1000+srb),grr=tfr*sh,nrr=grr*p,rep=1/(sh*p);
+$('fT').textContent=tfr.toFixed(2);$('fG').textContent=grr.toFixed(2);$('fN').textContent=nrr.toFixed(2);
+$('fR').innerHTML=(nrr<0.97?'<b class="tl">Below replacement</b>':nrr>1.03?'<b class="dg">Above replacement</b>':'<b class="am">About replacement</b>')+'. Replacement TFR here = <b>'+rep.toFixed(2)+'</b>';}
+F.concat(['fS','fP']).forEach(i=>$(i).addEventListener('input',R));
+$('frPre').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.dataset.p.split(',').forEach((v,k)=>$(F[k]).value=v);R();}));R();
+const P=160000;function B(){const b=+$('bB').value,d=+$('bD').value,inf=+$('bI').value,m=+$('bM').value;
+$('bBv').textContent=b.toLocaleString('en-IN');$('bDv').textContent=d.toLocaleString('en-IN');$('bIv').textContent=inf;$('bMv').textContent=m;
+$('oB').textContent=(b/P*1000).toFixed(1);$('oD').textContent=(d/P*1000).toFixed(1);$('oG').textContent=((b-d)/P*100).toFixed(2);
+$('oI').textContent=(inf/b*1000).toFixed(1);$('oM').textContent=Math.round(m/b*100000);
+$('oNote').innerHTML='One more maternal death adds <b>'+Math.round(100000/b)+'</b> to this block\'s MMR.';}
+['bB','bD','bI','bM'].forEach(i=>$(i).addEventListener('input',B));B();})();
+</script>

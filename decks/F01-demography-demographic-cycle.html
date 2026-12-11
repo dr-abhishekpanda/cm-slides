@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Demography and the Demographic Cycle</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="One-hour interactive lecture on demography: definition, demographic processes, the five stages of the demographic cycle, growth rates and doubling time, India&#x27;s population since 1901, the age-sex pyramid, dependency ratios and the demographic dividend, urbanisation, state differences in fertility and what India&#x27;s demographic profile means for health services.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>/* CM Slides engine · EWS brand · 1600x900 worksheet stage, scaled to fit.
+   Layout: graph-paper sheet, amber margin rule, running head with page number,
+   deep-teal section sheets, taped clippings for textbook quotes. */
+:root{
+  --paper:#F4F5F1; --paper-2:#ECEEE7; --card:#FAFBF7;
+  --ink:#15201B; --ink-soft:#4B5A52; --ink-faint:#7B877E;
+  --line:#D7DCD1; --line-soft:#E4E7DD;
+  --teal:#0C5E4E; --teal-deep:#08493C; --teal-tint:#DCEAE5;
+  --amber:#BE651F; --amber-tint:#F0E2D2; --amber-soft:#E9B98D;
+  --danger:#A23B2B; --info:#3D6E7A;
+  --surround:#18231E;
+  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --font-body:"IBM Plex Sans",Calibri,system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",Consolas,ui-monospace,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--surround);color:var(--ink);font-family:var(--font-body);overflow:hidden;
+  padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+#viewport{position:fixed;inset:0;bottom:56px;display:grid;place-items:center;overflow:hidden}
+#stage{width:1600px;height:900px;position:relative;transform-origin:center center;flex:none}
+.slide{position:absolute;inset:0;background:var(--paper);overflow:hidden;display:none;
+  padding:112px 120px 76px 168px;font-size:36px;line-height:1.36}
+.slide.active{display:block;animation:sheetIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes sheetIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.slide::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(to right,rgba(215,220,209,.55) 1px,transparent 1px),linear-gradient(to bottom,rgba(215,220,209,.55) 1px,transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:radial-gradient(130% 100% at 75% 0%,#000 35%,transparent 85%);mask-image:radial-gradient(130% 100% at 75% 0%,#000 35%,transparent 85%)}
+.slide::after{content:"";position:absolute;top:0;bottom:0;left:120px;width:2px;background:var(--amber);opacity:.35;pointer-events:none}
+.slide > *{position:relative;z-index:1}
+.run{position:absolute!important;top:40px;left:168px;right:120px;display:flex;justify-content:space-between;gap:30px;
+  font-family:var(--font-mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
+.run b{color:var(--teal);font-weight:500}
+.foot{position:absolute!important;left:168px;right:120px;bottom:26px;display:flex;flex-direction:column;gap:2px;
+  font-family:var(--font-mono);font-size:15px;letter-spacing:.04em;color:var(--ink-faint);line-height:1.35}
+.foot span::before{color:var(--amber)}
+.foot .src::before{content:"SOURCE · "}
+.foot .img::before{content:"IMAGE · "}
+.has-tab .foot{right:520px}
+
+/* type */
+h1,h2,h3{font-family:var(--font-display);font-weight:450;margin:0;text-wrap:balance;font-variation-settings:"opsz" 144}
+h1{font-size:118px;line-height:.96;letter-spacing:-.035em}
+h2{font-size:66px;line-height:1.04;letter-spacing:-.022em;margin-bottom:30px;max-width:1300px}
+h3{font-size:40px;line-height:1.1;letter-spacing:-.012em}
+h2.s{font-size:54px} h2.xs{font-size:46px;margin-bottom:22px}
+em{font-style:italic;color:var(--teal)}
+.am{color:var(--amber)} .tl{color:var(--teal)} .dg{color:var(--danger)}
+p{margin:0 0 18px;max-width:1180px}
+.lede{font-size:40px;color:var(--ink-soft);line-height:1.3}
+.small{font-size:27px;color:var(--ink-soft)}
+.tiny{font-size:22px;color:var(--ink-soft)}
+.mono{font-family:var(--font-mono)}
+.kicker{font-family:var(--font-mono);font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;display:block}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.clean li{position:relative;padding-left:40px}
+ul.clean li::before{content:"";position:absolute;left:0;top:.42em;width:15px;height:15px;border:2.5px solid var(--teal);border-radius:50%}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:st}
+ol.steps li{position:relative;padding-left:64px;counter-increment:st}
+ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:.45em;font-family:var(--font-mono);font-size:22px;line-height:1;color:var(--amber)}
+.big-num{font-family:var(--font-display);font-size:120px;line-height:.9;letter-spacing:-.03em;color:var(--teal)}
+.stat{display:flex;flex-direction:column;gap:6px}
+.stat .n{font-family:var(--font-display);font-size:84px;line-height:.95;color:var(--teal);letter-spacing:-.02em}
+.stat .l{font-size:24px;color:var(--ink-soft);line-height:1.25}
+
+/* fragments */
+.frag{transition:opacity .35s ease,transform .35s ease}
+.frag:not(.on){opacity:0;transform:translateY(12px);pointer-events:none}
+
+/* title sheet */
+.slide.title h1{margin-top:70px;max-width:800px}
+.slide.title h1.long{font-size:88px}
+.slide.title .sub{font-size:32px;color:var(--ink-soft);margin-top:30px;max-width:780px;line-height:1.3}
+.slide.title .codes{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;max-width:900px}
+.slide.title .by{position:absolute!important;left:168px;bottom:64px;font-family:var(--font-mono);font-size:19px;letter-spacing:.03em;color:var(--ink-soft);line-height:1.6}
+.slide.title .by b{color:var(--ink);font-weight:500}
+.slide.title .tag{position:absolute!important;right:120px;bottom:64px;font-family:var(--font-mono);font-size:22px;letter-spacing:.14em;color:var(--amber)}
+.slide.title .art{position:absolute!important;right:110px;top:140px;width:560px;height:560px}
+
+/* section sheet */
+.slide.section{background:var(--teal-deep);color:#EAF2EE}
+.slide.section::before{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
+.slide.section::after{background:var(--amber-soft);opacity:.5}
+.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--amber-soft)}
+.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:italic;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
+.slide.section h2{font-size:104px;color:#F4F5F1;margin-top:150px;max-width:950px}
+.slide.section p{color:rgba(234,242,238,.82);font-size:36px;max-width:820px}
+.slide.section em{color:var(--amber-soft)}
+
+/* clipping quote */
+.clip{background:var(--card);border:1px solid var(--line);padding:50px 60px 46px;max-width:1240px;transform:rotate(-.6deg);
+  box-shadow:0 2px 3px rgba(21,32,27,.05),0 30px 60px -30px rgba(21,32,27,.35);position:relative}
+.clip::before{content:"";position:absolute;top:-18px;left:80px;width:150px;height:36px;background:rgba(190,101,31,.22);transform:rotate(-3deg)}
+.clip blockquote{margin:0;font-family:var(--font-display);font-size:46px;line-height:1.24;font-style:italic;font-weight:380;letter-spacing:-.01em}
+.clip.sm blockquote{font-size:36px}
+.clip .who{display:block;margin-top:22px;font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+
+/* tab (interaction cue) */
+.tab{position:absolute!important;bottom:0;right:120px;background:var(--amber);color:#fff;font-family:var(--font-mono);font-size:18px;letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border-radius:8px 8px 0 0}
+
+/* buttons, chips */
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-body);font-weight:600;font-size:26px;padding:14px 26px;border-radius:100px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;transition:background .15s,color .15s,transform .1s}
+.btn:hover{background:var(--teal);color:var(--paper)}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--teal);color:var(--paper)}
+.btn.amber{border-color:var(--amber);color:var(--amber)} .btn.amber:hover{background:var(--amber);color:#fff}
+.btn.sm{font-size:20px;padding:9px 18px}
+.chip{font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:100px;background:var(--teal-tint);color:var(--teal);display:inline-block}
+.chip.am{background:var(--amber-tint);color:var(--amber)}
+.chip.dg{background:#F3DDD8;color:var(--danger)}
+
+/* grids & panels */
+.cols{display:grid;gap:40px}
+.c2{grid-template-columns:1fr 1fr} .c3{grid-template-columns:repeat(3,1fr)} .c4{grid-template-columns:repeat(4,1fr)}
+.c64{grid-template-columns:1.5fr 1fr} .c46{grid-template-columns:1fr 1.5fr} .c55{grid-template-columns:1.1fr 1fr}
+.mid{align-items:center} .top{align-items:start}
+.g20{gap:20px} .g28{gap:28px}
+.panel{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:26px 30px}
+.panel h3{margin-bottom:10px;font-size:36px}
+.panel p,.panel li{font-size:26px;color:var(--ink-soft);margin:0}
+.panel.tl{border-color:var(--teal);background:var(--teal-tint)}
+.panel.am{border-color:var(--amber);background:var(--amber-tint)}
+.rule{border-top:2px solid var(--ink);padding-top:12px}
+.mt10{margin-top:10px}.mt20{margin-top:20px}.mt30{margin-top:30px}.mt40{margin-top:40px}
+
+/* figures */
+.fig{margin:0;display:flex;flex-direction:column;gap:10px}
+.fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;object-fit:cover}
+.fig figcaption{font-family:var(--font-mono);font-size:16px;letter-spacing:.04em;color:var(--ink-faint)}
+.photo{transform:rotate(.8deg);background:var(--card);padding:12px 12px 14px;border:1px solid var(--line);box-shadow:0 24px 40px -26px rgba(21,32,27,.45)}
+.photo img{border-radius:3px;border:0}
+svg text{font-family:"IBM Plex Sans",Calibri,sans-serif}
+
+/* reveal cards */
+.reveal{cursor:pointer;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:26px 30px;display:flex;flex-direction:column;gap:12px;min-height:260px}
+.reveal:hover{border-color:var(--teal)}
+.reveal .q{font-size:30px;line-height:1.28}
+.reveal .a{margin-top:auto;font-family:var(--font-mono);font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint)}
+.reveal .a::before{content:"Tap to reveal";}
+.reveal.open .a::before{content:none}
+.reveal .a b{display:none;font-weight:600}
+.reveal.open{border-color:var(--teal);background:var(--teal-tint)}
+.reveal.open .a{color:var(--teal)} .reveal.open .a b{display:inline}
+.reveal.open .a b{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-size:25px;line-height:1.32}
+.reveal .why{display:none;font-size:23px;color:var(--ink-soft)}
+.reveal.open .why{display:block}
+
+/* hotspots (tap a label to show it) */
+.hot{cursor:pointer;border:2px dashed var(--amber);background:var(--card);border-radius:10px;padding:8px 14px;font-size:24px;text-align:left}
+.hot .h{color:var(--ink-faint);font-family:var(--font-mono);font-size:18px;letter-spacing:.1em;text-transform:uppercase}
+.hot .v{display:none}
+.hot.open{border-style:solid;border-color:var(--teal);background:var(--teal-tint)}
+.hot.open .h{display:none} .hot.open .v{display:inline}
+
+/* tables */
+table.t{border-collapse:collapse;width:100%;font-size:27px}
+table.t th{font-family:var(--font-mono);font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);font-weight:500;text-align:left;padding:11px 18px;border-bottom:2px solid var(--ink)}
+table.t td{padding:12px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t td:first-child{color:var(--teal)}
+table.t.num td{font-variant-numeric:tabular-nums}
+
+/* MCQ */
+.mcq{display:grid;gap:12px}
+.mcq .opt{display:flex;gap:18px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:13px 22px;font-size:27px;cursor:pointer}
+.mcq .opt .l{font:600 21px var(--font-mono);width:42px;height:42px;border-radius:50%;border:2px solid var(--ink-faint);display:grid;place-items:center;flex:none;color:var(--ink-soft)}
+.mcq .opt.right{border-color:var(--teal);background:var(--teal-tint)} .mcq .opt.right .l{background:var(--teal);border-color:var(--teal);color:#fff}
+.mcq .opt.wrong{border-color:var(--danger);opacity:.7} .mcq .opt.wrong .l{background:var(--danger);border-color:var(--danger);color:#fff}
+.mcq .fb{font-size:24px;color:var(--ink-soft);min-height:64px;margin-top:6px}
+
+/* sliders */
+.ctl{display:grid;gap:8px;margin-bottom:20px}
+.ctl label{font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);display:flex;justify-content:space-between}
+.ctl label b{color:var(--teal);font-size:26px;letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--teal);height:34px}
+input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:6px}
+
+/* poll */
+.poll{position:absolute!important;right:120px;bottom:70px;display:none;gap:16px;align-items:center;background:var(--card);border:1.5px dashed var(--amber);border-radius:12px;padding:14px 18px;font-family:var(--font-mono);font-size:16px;color:var(--ink-soft);max-width:420px}
+.poll.on{display:flex}
+.poll .qr{width:120px;height:120px;background:#fff;flex:none;display:grid;place-items:center}
+.poll .qr img,.poll .qr canvas{width:120px!important;height:120px!important}
+
+/* chrome */
+#bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:10px;background:var(--surround);color:#C9D3CD;
+  font-family:var(--font-mono);font-size:13px;letter-spacing:.06em;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
+#bar button{background:transparent;border:1px solid #3A4A42;color:#DDE5E0;border-radius:8px;height:36px;min-width:40px;padding:0 10px;cursor:pointer;font-family:var(--font-mono);font-size:13px}
+#bar button:hover{border-color:var(--amber-soft);color:#fff}
+#bar .grow{flex:1;min-width:0;height:4px;background:#2B3832;border-radius:4px;overflow:hidden}
+#prog{height:100%;width:0;background:var(--amber-soft);transition:width .3s}
+#count,#clock{white-space:nowrap;font-variant-numeric:tabular-nums}
+#clock{cursor:pointer}
+#notes{position:fixed;left:0;right:0;bottom:56px;max-height:38vh;overflow:auto;background:#101814;color:#DDE5E0;border-top:2px solid var(--amber-soft);
+  font-family:var(--font-body);font-size:17px;line-height:1.55;padding-block:18px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));z-index:5}
+#notes h4{margin:0 0 6px;font:500 12px var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--amber-soft)}
+#notes p{margin:0 0 8px;max-width:110ch}
+#toc{position:fixed;inset:0 0 56px 0;background:rgba(16,24,20,.96);z-index:6;overflow:auto;padding-block:40px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+#toc ol{max-width:900px;margin:0 auto;columns:2;column-gap:40px;font-family:var(--font-body);color:#DDE5E0;font-size:16px}
+#toc li{margin-bottom:6px;break-inside:avoid}
+#toc button{background:none;border:0;color:inherit;cursor:pointer;text-align:left;padding:2px 0;font-size:16px}
+#toc button:hover{color:var(--amber-soft)}
+.slide aside.notes{display:none!important}
+@media (max-width:640px){#bar .hide-sm{display:none} #toc ol{columns:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{
+  @page{size:1600px 900px;margin:0}
+  body{overflow:visible;background:#fff} #bar,#notes,#toc{display:none!important}
+  #viewport{position:static;display:block} #stage{transform:none!important;width:1600px;height:auto}
+  .slide{display:block!important;position:relative;height:900px;page-break-after:always;animation:none}
+  .frag{opacity:1!important;transform:none!important}
+}
+/* form controls for risk scores */
+.slide select{font:inherit;font-size:20px;padding:6px 10px;border:1.5px solid var(--teal);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+.form{display:grid;gap:12px;font-size:21px}
+.form label{display:grid;grid-template-columns:1fr 330px;align-items:center;gap:14px}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · Demography, Family Planning and RMNCH+A</span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='#0C5E4E'><rect x='150' y='90' width='70' height='26' rx='4'/><rect x='120' y='130' width='100' height='26' rx='4'/><rect x='90' y='170' width='130' height='26' rx='4'/><rect x='60' y='210' width='160' height='26' rx='4'/><rect x='40' y='250' width='180' height='26' rx='4'/></g><g fill='#BE651F'><rect x='280' y='90' width='72' height='26' rx='4'/><rect x='280' y='130' width='104' height='26' rx='4'/><rect x='280' y='170' width='134' height='26' rx='4'/><rect x='280' y='210' width='166' height='26' rx='4'/><rect x='280' y='250' width='184' height='26' rx='4'/></g><path d='M40 470 C 160 470 200 330 300 330 S 460 380 520 400' fill='none' stroke='#15201B' stroke-width='6'/><circle cx='300' cy='330' r='12' fill='#BE651F'/></svg><h1 class="long">Demography and the <em>Demographic Cycle</em></h1><p class="sub">Principles of Demography, the Five Stages of the Demographic Cycle, and India's Demographic Profile: Size, Growth, Age Structure, Dependency, Urbanisation and Their Impact on Health</p><div class="codes"><span class="chip">CM 1.8</span><span class="chip">CM 9.1</span></div><div class="by"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: hook 4 min, demography defined 5, demographic cycle 10, growth and doubling 7, India's numbers 8, age structure and dependency 10, urbanisation and states 7, impact on health 5, check and close 4.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
+<section class="slide has-tab" data-title="Problem or Asset?"><div class="run"><span><b>Demography</b> · Opening Question</span><span class="pn"></span></div>
+  <h2 class="s">One in Six People on Earth<br>Lives in <em>India</em></h2>
+  <p class="lede">In April 2023 India overtook China as the world's most populous country. One student says, "That is our biggest problem." Another says, "That is our biggest asset."</p>
+  <p class="frag" style="font-family:var(--font-display);font-size:44px;font-style:italic;color:var(--amber);margin-top:26px">Who is right? What would you need to know<br>before you could answer?</p>
+  <aside class="notes"><p>0:00–0:04. Let pairs argue for two minutes. Good answers ask about age structure, health, education and jobs, not just the head count. That is the point of demography: numbers, composition and distribution together. UN DESA's World Population Prospects 2024 puts India at about 1.45 billion in 2024.</p></aside>
+<div class="foot"><span class="src">UN DESA, World Population Prospects 2024</span></div><div class="tab">Think · Pair · Share</div></section>
+<section class="slide " data-title="What Demography Studies"><div class="run"><span><b>Demography</b> · What Demography Studies</span><span class="pn"></span></div>
+  <h2 class="xs">Demography: the Scientific Study of <em>Human Population</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><span class="kicker">Three Observable Phenomena</span>
+      <ol class="steps" style="font-size:28px;gap:10px;margin-top:8px"><li><span>Changes in population <b>size</b> (growth or decline)</span></li><li><span>The <b>composition</b> of the population</span></li><li><span>The <b>distribution</b> of population in space</span></li></ol></div>
+    <div class="panel am"><span class="kicker">Five Demographic Processes</span>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:12px"><span class="chip">Fertility</span><span class="chip">Mortality</span><span class="chip">Marriage</span><span class="chip">Migration</span><span class="chip">Social Mobility</span></div>
+      <p class="mt20" style="font-size:24px">"These five processes are continuously at work within a population determining size, composition and distribution."</p></div>
+  </div>
+  <p class="small mt30">Why it matters to us: "health in the group depends upon the dynamic relationship between the numbers of people, the space which they occupy and the skill that they have acquired in providing for their needs."</p>
+  <aside class="notes"><p>0:04–0:09. Park: "Demography, as understood today, is the scientific study of human population." The main sources of demographic statistics in India are censuses, national sample surveys, registration of vital events and ad hoc studies (taken up in the next lecture). Ask: which of the five processes changes fastest in a district with a new mine or factory? (Migration.)</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8: Demography</span></div></section>
+<section class="slide section" data-title="Part 2: The Demographic Cycle"><div class="run"><span><b>Demography</b></span><span class="pn"></span></div>
+  <div class="big-n">2</div>
+  <h2>Five Stages of the<br><em>Demographic Cycle</em></h2>
+  <p>Birth rate, death rate and what happens in between.</p>
+  <aside class="notes"><p>0:09.</p></aside>
+</section>
+<section class="slide has-tab" data-title="Demographic Cycle"><div class="run"><span><b>Demography</b> · Demographic Cycle</span><span class="pn"></span></div>
+  <h2 class="xs">The Demographic <em>Cycle</em></h2>
+  <svg viewBox="0 0 1300 380" style="width:1300px;height:380px" aria-label="Schematic birth and death rates through five stages">
+    <rect id="dcBand" x="520" y="20" width="260" height="310" fill="#DCEBE6" opacity="0"/>
+    <g stroke="#D7DCD1" stroke-width="2"><line x1="260" y1="20" x2="260" y2="330"/><line x1="520" y1="20" x2="520" y2="330"/><line x1="780" y1="20" x2="780" y2="330"/><line x1="1040" y1="20" x2="1040" y2="330"/></g>
+    <path d="M0,350 L260,348 C400,345 520,300 780,215 S1040,165 1100,165 C1200,166 1250,176 1300,186" fill="none" stroke="#15201B" stroke-width="3" stroke-dasharray="3 7"/>
+    <path d="M0,80 C100,70 200,86 260,78 S480,74 520,80 C640,92 700,180 780,230 S1000,262 1040,262 C1120,268 1200,290 1300,300" fill="none" stroke="#BE651F" stroke-width="6"/>
+    <path d="M0,95 L40,70 L80,104 L120,64 L160,106 L200,74 L260,92 C340,110 440,190 520,215 C620,240 700,250 780,258 S1000,262 1040,264 C1120,262 1200,252 1300,245" fill="none" stroke="#0C5E4E" stroke-width="6"/>
+    <g font-family="IBM Plex Sans" font-size="20" font-weight="600"><text x="300" y="66" fill="#BE651F">Birth rate</text><text x="30" y="140" fill="#0C5E4E">Death rate</text><text x="1110" y="155" fill="#15201B" font-weight="400">Population size</text></g>
+    <g font-family="IBM Plex Mono" font-size="17" text-anchor="middle" fill="#4B5A52"><text x="130" y="372">1 · High stationary</text><text x="390" y="372">2 · Early expanding</text><text x="650" y="372">3 · Late expanding</text><text x="910" y="372">4 · Low stationary</text><text x="1170" y="372">5 · Declining</text></g>
+  </svg>
+  <div id="dcBtns" class="cols g20" style="grid-template-columns:repeat(5,1fr);margin-top:6px"><button class="btn sm" data-s="0">Stage 1</button><button class="btn sm" data-s="1">Stage 2</button><button class="btn sm" data-s="2">Stage 3</button><button class="btn sm" data-s="3">Stage 4</button><button class="btn sm" data-s="4">Stage 5</button></div>
+  <p id="dcTxt" style="font-size:25px;margin-top:14px;min-height:70px;color:var(--ink-soft)">Tap a stage.</p>
+  <aside class="notes"><p>0:09–0:16. Park: "The history of world population since 1650 suggests that there is a demographic cycle of 5 stages through which a nation passes." The curves are schematic. In stage 1, epidemics and famines make the death rate jagged. The gap between the two curves is the natural increase; it is widest in stages 2 and 3, which is why those are the stages of rapid growth. Most industrialised countries have moved from high birth and death rates to low ones: the demographic transition.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8: Demographic cycle (schematic, not to scale)</span></div><div class="tab">Tap a Stage</div></section>
+<section class="slide has-tab" data-title="Where Is India?"><div class="run"><span><b>Demography</b> · Where Is India?</span><span class="pn"></span></div>
+  <h2 class="xs">Where Is India in the <em>Cycle</em>?</h2>
+  <div class="cols c4 g20">
+    <div class="stat"><span class="n">18.4</span><span class="l">Crude birth rate<br>per 1,000 (2023)</span></div>
+    <div class="stat"><span class="n">6.4</span><span class="l">Crude death rate<br>per 1,000 (2023)</span></div>
+    <div class="stat"><span class="n">1.9</span><span class="l">Total fertility rate<br>(2023)</span></div>
+    <div class="stat"><span class="n" style="color:var(--amber)">12.0</span><span class="l">Natural growth rate<br>per 1,000 = 1.2% a year</span></div>
+  </div>
+  <div class="cols c2 g20 mt30">
+    <button class="reveal" style="min-height:170px"><span class="q">Which stage? Explain from the numbers.</span><span class="a"><b>Late expanding (stage 3), close to low stationary: both rates have fallen, but births still exceed deaths by 12 per 1,000</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">TFR is below 2.1. Why is the population still growing?</span><span class="a"><b>Momentum: a very large cohort of young adults is still having children, and people are living longer</b></span></button>
+  </div>
+  <aside class="notes"><p>0:16–0:20. SRS 2023: CBR 18.4, CDR 6.4, TFR 1.9 (rural 2.1, urban 1.5). Park places India in the late expanding stage: "The death rate declines still further, and the birth rate tends to fall. The population continues to grow because births exceed deaths. India has entered this phase." UN projections (WPP 2024) put India's peak at about 1.7 billion in the early 2060s.</p></aside>
+<div class="foot"><span class="src">SRS Statistical Report 2023 (ORGI); Park 27e, Ch 8</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Growth and Doubling"><div class="run"><span><b>Demography</b> · Growth and Doubling</span><span class="pn"></span></div>
+  <h2 class="xs">Growth Rate and <em>Doubling Time</em></h2>
+  <div class="cols c2 g28">
+    <div>
+      <div id="grPre" class="cols c2 g20" style="margin-bottom:16px"><button class="btn sm" data-r="1.2">India 2023</button><button class="btn sm" data-r="2.2">India 1971–81</button><button class="btn sm" data-r="1.1">World 2022</button><button class="btn sm" data-r="2.6">Africa 2022</button></div>
+      <div class="ctl"><label for="gr">Annual growth rate, % <b id="grV"></b></label><input type="range" id="gr" min="0.1" max="4" step="0.1" value="1.2"></div>
+      <p class="tiny">Growth rate = birth rate − death rate (ignoring migration). 12 per 1,000 = 1.2%.</p>
+    </div>
+    <div class="panel tl" style="text-align:center"><span class="kicker">Population Doubles In</span><div class="big-num" id="grD"></div><p style="font-size:24px">years</p><p id="grC" style="font-size:28px;margin-top:12px"></p></div>
+  </div>
+  <aside class="notes"><p>0:20–0:27. Doubling time = ln 2 ÷ ln(1 + r); a quick approximation is 70 ÷ r. Park's ratings: below 0.5% slow growth; 0.5–1.0 moderate; 1.0–1.5 rapid; 1.5–2.0 very rapid; 2.0 and above "explosive". India's average annual exponential growth peaked at 2.22% in 1971–81 (Census). Park: "population growth rates, like railway trains, are subject to momentum. They start slowly and gain momentum. Once in motion, it takes time to bring the momentum under control."</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8, Table 5: Relation between growth rate and population; SRS 2023</span></div><div class="tab">Move the Slider</div></section>
+<section class="slide section" data-title="Part 3: India's Profile"><div class="run"><span><b>Demography</b></span><span class="pn"></span></div>
+  <div class="big-n">3</div>
+  <h2>India's<br><em>Demographic Profile</em></h2>
+  <p>Size, growth, age, dependency, towns and states.</p>
+  <aside class="notes"><p>0:27.</p></aside>
+</section>
+<section class="slide has-tab" data-title="A Century of Growth"><div class="run"><span><b>Demography</b> · A Century of Growth</span><span class="pn"></span></div>
+  <h2 class="xs">India's Population, <em>1901–2024</em></h2>
+  <svg viewBox="0 0 1300 430" style="width:1300px;height:430px" aria-label="Population of India 1901 to 2011, and 2024 estimate">
+<g font-family="IBM Plex Mono" font-size="17" text-anchor="middle">
+<rect x="30" y="318.7" width="70" height="51.3" rx="4" fill="#0C5E4E"/>
+<text x="65.0" y="310.7" fill="#15201B">238</text><text x="65.0" y="394" fill="#4B5A52">1901</text>
+<rect x="126" y="315.8" width="70" height="54.2" rx="4" fill="#0C5E4E"/>
+<text x="161.0" y="307.8" fill="#15201B">252</text><text x="161.0" y="394" fill="#4B5A52">1911</text>
+<rect x="222" y="316.0" width="70" height="54.0" rx="4" fill="#A23B2B"/>
+<text x="257.0" y="308.0" fill="#15201B">251</text><text x="257.0" y="394" fill="#4B5A52">1921</text>
+<rect x="318" y="310.0" width="70" height="60.0" rx="4" fill="#0C5E4E"/>
+<text x="353.0" y="302.0" fill="#15201B">279</text><text x="353.0" y="394" fill="#4B5A52">1931</text>
+<rect x="414" y="301.5" width="70" height="68.5" rx="4" fill="#0C5E4E"/>
+<text x="449.0" y="293.5" fill="#15201B">319</text><text x="449.0" y="394" fill="#4B5A52">1941</text>
+<rect x="510" y="292.4" width="70" height="77.6" rx="4" fill="#0C5E4E"/>
+<text x="545.0" y="284.4" fill="#15201B">361</text><text x="545.0" y="394" fill="#4B5A52">1951</text>
+<rect x="606" y="275.6" width="70" height="94.4" rx="4" fill="#0C5E4E"/>
+<text x="641.0" y="267.6" fill="#15201B">439</text><text x="641.0" y="394" fill="#4B5A52">1961</text>
+<rect x="702" y="252.1" width="70" height="117.9" rx="4" fill="#0C5E4E"/>
+<text x="737.0" y="244.1" fill="#15201B">548</text><text x="737.0" y="394" fill="#4B5A52">1971</text>
+<rect x="798" y="223.1" width="70" height="146.9" rx="4" fill="#0C5E4E"/>
+<text x="833.0" y="215.1" fill="#15201B">683</text><text x="833.0" y="394" fill="#4B5A52">1981</text>
+<rect x="894" y="188.0" width="70" height="182.0" rx="4" fill="#0C5E4E"/>
+<text x="929.0" y="180.0" fill="#15201B">846</text><text x="929.0" y="394" fill="#4B5A52">1991</text>
+<rect x="990" y="148.9" width="70" height="221.1" rx="4" fill="#0C5E4E"/>
+<text x="1025.0" y="140.9" fill="#15201B">1029</text><text x="1025.0" y="394" fill="#4B5A52">2001</text>
+<rect x="1086" y="109.7" width="70" height="260.3" rx="4" fill="#0C5E4E"/>
+<text x="1121.0" y="101.7" fill="#15201B">1211</text><text x="1121.0" y="394" fill="#4B5A52">2011</text>
+<rect x="1182" y="58.0" width="70" height="312.0" rx="4" fill="#BE651F" opacity=".75" stroke="#BE651F" stroke-dasharray="6 4"/>
+<text x="1217.0" y="50.0" fill="#BE651F">≈1451</text><text x="1217.0" y="394" fill="#BE651F">2024</text>
+<line x1="20" y1="370" x2="1290" y2="370" stroke="#15201B" stroke-width="2"/>
+</g><text x="30" y="420" font-family="IBM Plex Sans" font-size="18" fill="#4B5A52">Million people. 1901–2011: Census of India. 2024: UN estimate (dashed).</text></svg>
+  <div class="cols c3 g20" style="margin-top:4px">
+    <button class="hot"><span class="h">1921?</span><span class="v">The "big divide": the only decade the population fell; numbers added rise every decade after it</span></button>
+    <button class="hot"><span class="h">Doublings?</span><span class="v">238 million (1901) → 439 (1961) in 60 years; → 846 (1991) in 30 years</span></button>
+    <button class="hot"><span class="h">1 billion?</span><span class="v">Crossed on 11 May 2000</span></button>
+  </div>
+  <aside class="notes"><p>0:27–0:31. Park: "The year 1921 is called the 'big divide' because the absolute number of people added to the population during each decade has been on the increase since 1921." The fall in 1911–21 reflects the influenza pandemic of 1918, plague and famine. Census 2011 counted 121.09 crore people (Park's table shows the provisional 1,210.1 million). The next census (Census 2027) is under way; its population enumeration is scheduled for early 2027.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8, Table 6 (Census of India 1901–2011); UN WPP 2024</span></div><div class="tab">Tap the Numbers</div></section>
+<section class="slide has-tab" data-title="Age Structure"><div class="run"><span><b>Demography</b> · Age Structure</span><span class="pn"></span></div>
+  <h2 class="xs">The Age-Sex <em>Pyramid</em></h2>
+  <div class="cols c55 g28 mid">
+    <div><svg viewBox="0 0 760 500" style="width:700px;height:460px" aria-label="Age-sex pyramid of India, 2020">
+<g font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">
+<rect x="336.6" y="14" width="5.4" height="20" fill="#0C5E4E"/>
+<rect x="418" y="14" width="8.1" height="20" fill="#BE651F"/>
+<text x="380" y="29" text-anchor="middle">85+</text>
+<rect x="331.2" y="38" width="10.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="38" width="13.5" height="20" fill="#BE651F"/>
+<text x="380" y="53" text-anchor="middle">80–84</text>
+<rect x="320.4" y="62" width="21.6" height="20" fill="#0C5E4E"/>
+<rect x="418" y="62" width="24.3" height="20" fill="#BE651F"/>
+<text x="380" y="77" text-anchor="middle">75–79</text>
+<rect x="304.2" y="86" width="37.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="86" width="40.5" height="20" fill="#BE651F"/>
+<text x="380" y="101" text-anchor="middle">70–74</text>
+<rect x="285.3" y="110" width="56.7" height="20" fill="#0C5E4E"/>
+<rect x="418" y="110" width="59.4" height="20" fill="#BE651F"/>
+<text x="380" y="125" text-anchor="middle">65–69</text>
+<rect x="263.7" y="134" width="78.3" height="20" fill="#0C5E4E"/>
+<rect x="418" y="134" width="81.0" height="20" fill="#BE651F"/>
+<text x="380" y="149" text-anchor="middle">60–64</text>
+<rect x="252.9" y="158" width="89.1" height="20" fill="#0C5E4E"/>
+<rect x="418" y="158" width="94.5" height="20" fill="#BE651F"/>
+<text x="380" y="173" text-anchor="middle">55–59</text>
+<rect x="228.6" y="182" width="113.4" height="20" fill="#0C5E4E"/>
+<rect x="418" y="182" width="110.7" height="20" fill="#BE651F"/>
+<text x="380" y="197" text-anchor="middle">50–54</text>
+<rect x="201.6" y="206" width="140.4" height="20" fill="#0C5E4E"/>
+<rect x="418" y="206" width="143.1" height="20" fill="#BE651F"/>
+<text x="380" y="221" text-anchor="middle">45–49</text>
+<rect x="174.6" y="230" width="167.4" height="20" fill="#0C5E4E"/>
+<rect x="418" y="230" width="167.4" height="20" fill="#BE651F"/>
+<text x="380" y="245" text-anchor="middle">40–44</text>
+<rect x="142.2" y="254" width="199.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="254" width="202.5" height="20" fill="#BE651F"/>
+<text x="380" y="269" text-anchor="middle">35–39</text>
+<rect x="104.4" y="278" width="237.6" height="20" fill="#0C5E4E"/>
+<rect x="418" y="278" width="234.9" height="20" fill="#BE651F"/>
+<text x="380" y="293" text-anchor="middle">30–34</text>
+<rect x="61.2" y="302" width="280.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="302" width="288.9" height="20" fill="#BE651F"/>
+<text x="380" y="317" text-anchor="middle">25–29</text>
+<rect x="45.0" y="326" width="297.0" height="20" fill="#0C5E4E"/>
+<rect x="418" y="326" width="307.8" height="20" fill="#BE651F"/>
+<text x="380" y="341" text-anchor="middle">20–24</text>
+<rect x="61.2" y="350" width="280.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="350" width="267.3" height="20" fill="#BE651F"/>
+<text x="380" y="365" text-anchor="middle">15–19</text>
+<rect x="93.6" y="374" width="248.4" height="20" fill="#0C5E4E"/>
+<rect x="418" y="374" width="240.3" height="20" fill="#BE651F"/>
+<text x="380" y="389" text-anchor="middle">10–14</text>
+<rect x="115.2" y="398" width="226.8" height="20" fill="#0C5E4E"/>
+<rect x="418" y="398" width="218.7" height="20" fill="#BE651F"/>
+<text x="380" y="413" text-anchor="middle">5–9</text>
+<rect x="134.1" y="422" width="207.9" height="20" fill="#0C5E4E"/>
+<rect x="418" y="422" width="199.8" height="20" fill="#BE651F"/>
+<text x="380" y="437" text-anchor="middle">0–4</text>
+<line x1="18" y1="452" x2="342" y2="452" stroke="#9AA69E"/><line x1="418" y1="452" x2="742" y2="452" stroke="#9AA69E"/>
+<text x="234" y="472" text-anchor="middle">4%</text><text x="526" y="472" text-anchor="middle">4%</text>
+<text x="126" y="472" text-anchor="middle">8%</text><text x="634" y="472" text-anchor="middle">8%</text>
+<text x="18" y="472" text-anchor="middle">12%</text><text x="742" y="472" text-anchor="middle">12%</text>
+</g><g font-family="IBM Plex Sans" font-size="20" font-weight="600"><text x="60" y="40" fill="#0C5E4E">Males</text><text x="640" y="40" fill="#BE651F">Females</text></g></svg></div>
+    <div class="cols g20">
+      <button class="reveal" style="min-height:150px"><span class="q">Why is 20–24 wider than 0–4?</span><span class="a"><b>Fewer births each year: fertility has fallen, so the base is narrowing</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">What will this bulge be in 40 years?</span><span class="a"><b>A large elderly population: more NCDs, disability and need for geriatric care</b></span></button>
+      <p class="tiny">Each bar: per cent of all males (left) or all females (right).</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:31–0:36. Park: the pyramid of a developing country has "a broad base and a tapering top". India's 2020 pyramid already bulges in the young-adult ages. NFHS-6 (2023–24): 25.5% of the household population is under 15 (26.5% in NFHS-5) and 12.9% is 60 or older (11.8%). [INSERT: optionally, your district's age structure from Census 2011 or NFHS-6]</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8, Table 8: Per cent distribution of estimated population by age and sex, India (2020)</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Dependency Ratio"><div class="run"><span><b>Demography</b> · Dependency Ratio</span><span class="pn"></span></div>
+  <h2 class="xs">Who Supports Whom? The <em>Dependency Ratio</em></h2>
+  <div class="cols c2 g28">
+    <div>
+      <div class="ctl"><label for="dY">Aged 0–14, % of population <b id="dYv"></b></label><input type="range" id="dY" min="10" max="48" step="0.1" value="26.2"></div>
+      <div class="ctl"><label for="dO">Aged 65 and above, % <b id="dOv"></b></label><input type="range" id="dO" min="2" max="32" step="0.1" value="6.6"></div>
+      <p class="small">Aged 15–64: <b id="dW"></b>%</p>
+      <p class="tiny mt20">Total dependency ratio = (0–14 + 65+) ÷ (15–64) × 100. Starts at India, mid-2020.</p>
+    </div>
+    <div class="panel" style="text-align:center"><span class="kicker">Total Dependency Ratio</span><div class="big-num" id="dT"></div><p id="dYO" style="font-size:24px;margin-top:10px"></p><p id="dM" style="font-size:23px;margin-top:8px"></p></div>
+  </div>
+  <aside class="notes"><p>0:36–0:41. Park's worked example for mid-2020: 0–14 years 26.2%, 65+ 6.6%, 15–64 67.3%, giving a total dependency ratio of about 48.7%. The ratios are "relatively crude, since they do not take into consideration elderly or young persons who are employed or working age persons who are unemployed". Move the 0–14 slider down and the 65+ slider up to see the shift from child to old-age dependency that comes with falling fertility and longer lives.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8: Dependency ratio (India, mid-2020)</span></div><div class="tab">Move the Sliders</div></section>
+<section class="slide " data-title="Dividend or Burden"><div class="run"><span><b>Demography</b> · Dividend or Burden</span><span class="pn"></span></div>
+  <h2 class="xs">Demographic Bonus, <em>Demographic Burden</em></h2>
+  <div class="cols c2 g28">
+    <div class="clip sm" style="transform:rotate(-.4deg)"><blockquote>"The term 'demographic bonus' connotes the period when the dependency ratio in a population declines because of decline in fertility, until it starts to rise again because of increasing longevity."</blockquote></div>
+    <div class="clip sm" style="transform:rotate(.5deg)"><blockquote>"The term 'demographic burden' is used to connote the increase in the total dependency ratio during any period of time, mostly caused by increased old age dependency ratio."</blockquote></div>
+  </div>
+  <p class="small mt30 frag">The window pays off only if the young adults are healthy, skilled and employed: "If investment in health care and education for skill development are made during this period, maximum advantage is taken".</p>
+  <aside class="notes"><p>0:41–0:44. Return to the opening debate. A large working-age population is an asset only with nutrition, education, jobs and good health; otherwise it is a strain. Ask what anaemia, stunting and tobacco use in adolescents do to the dividend.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8: Demographic bonus; demographic burden</span></div></section>
+<section class="slide has-tab" data-title="Urbanisation"><div class="run"><span><b>Demography</b> · Urbanisation</span><span class="pn"></span></div>
+  <h2 class="xs">What Counts as <em>Urban</em>?</h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><span class="kicker">Census of India 2011</span>
+      <p style="font-size:25px"><b>Statutory towns:</b> places with a municipality, corporation, cantonment board or notified town area committee</p>
+      <p style="font-size:25px;margin-top:14px"><b>Census towns:</b> places that meet all three criteria: 5,000 or more people; at least 75% of male main workers outside agriculture; at least 400 people per km²</p></div>
+    <div class="cols g20">
+      <div class="stat"><span class="n">31.1%</span><span class="l">Urban share of India's population, Census 2011 (37.7 crore people)</span></div>
+      <button class="reveal" style="min-height:150px"><span class="q">Name two health problems that grow with unplanned towns</span><span class="a"><b>Slums with poor water and sanitation; dengue and other vector-borne disease; TB; road injuries; air pollution; NCDs</b></span></button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:44–0:47. Park gives the same criteria and attributes urban growth to natural increase and migration from villages. The National Urban Health Mission (lecture E01) targets the urban poor. Park quotes the density threshold as "1,000 persons per square mile or 390 per square kilometre"; the Census of India states it as 400 per km².</p></aside>
+<div class="foot"><span class="src">Census of India 2011: Definitions of urban areas; Primary Census Abstract</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Two Indias"><div class="run"><span><b>Demography</b> · Two Indias</span><span class="pn"></span></div>
+  <h2 class="xs">Fertility by State: One Country, <em>Many Stages</em></h2>
+  <svg viewBox="0 0 1300 456" style="width:1300px;height:456px" aria-label="Total fertility rate by state, NFHS-6">
+<g font-family="IBM Plex Sans" font-size="20">
+<text x="188" y="34" text-anchor="end" fill="#15201B">Bihar</text>
+<rect x="200" y="14" width="405" height="28" rx="4" fill="#BE651F"/>
+<text x="597" y="35" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.7</text>
+<text x="188" y="80" text-anchor="end" fill="#15201B">Uttar Pradesh</text>
+<rect x="200" y="60" width="330" height="28" rx="4" fill="#BE651F"/>
+<text x="522" y="81" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.2</text>
+<text x="188" y="126" text-anchor="end" fill="#15201B">Jharkhand</text>
+<rect x="200" y="106" width="330" height="28" rx="4" fill="#BE651F"/>
+<text x="522" y="127" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.2</text>
+<text x="188" y="172" text-anchor="end" fill="#15201B">Madhya Pradesh</text>
+<rect x="200" y="152" width="315" height="28" rx="4" fill="#7A8F57"/>
+<text x="507" y="173" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.1</text>
+<text x="188" y="218" text-anchor="end" fill="#15201B">Rajasthan</text>
+<rect x="200" y="198" width="315" height="28" rx="4" fill="#7A8F57"/>
+<text x="507" y="219" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.1</text>
+<text x="188" y="264" text-anchor="end" fill="#15201B">Haryana</text>
+<rect x="200" y="244" width="300" height="28" rx="4" fill="#0C5E4E"/>
+<text x="492" y="265" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">2.0</text>
+<text x="188" y="310" text-anchor="end" fill="#15201B">Gujarat</text>
+<rect x="200" y="290" width="285" height="28" rx="4" fill="#0C5E4E"/>
+<text x="477" y="311" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.9</text>
+<text x="188" y="356" text-anchor="end" fill="#15201B">Chhattisgarh</text>
+<rect x="200" y="336" width="285" height="28" rx="4" fill="#0C5E4E"/>
+<text x="477" y="357" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.9</text>
+<text x="188" y="402" text-anchor="end" fill="#15201B">Telangana</text>
+<rect x="200" y="382" width="285" height="28" rx="4" fill="#0C5E4E"/>
+<text x="477" y="403" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.9</text>
+<text x="838" y="34" text-anchor="end" fill="#15201B">Maharashtra</text>
+<rect x="850" y="14" width="270" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1112" y="35" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.8</text>
+<text x="838" y="80" text-anchor="end" fill="#15201B">Karnataka</text>
+<rect x="850" y="60" width="270" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1112" y="81" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.8</text>
+<text x="838" y="126" text-anchor="end" fill="#15201B">Andhra Pradesh</text>
+<rect x="850" y="106" width="270" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1112" y="127" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.8</text>
+<text x="838" y="172" text-anchor="end" fill="#15201B">Kerala</text>
+<rect x="850" y="152" width="270" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1112" y="173" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.8</text>
+<text x="838" y="218" text-anchor="end" fill="#15201B">Odisha</text>
+<rect x="850" y="198" width="255" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1097" y="219" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.7</text>
+<text x="838" y="264" text-anchor="end" fill="#15201B">Tamil Nadu</text>
+<rect x="850" y="244" width="255" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1097" y="265" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.7</text>
+<text x="838" y="310" text-anchor="end" fill="#15201B">West Bengal</text>
+<rect x="850" y="290" width="240" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1082" y="311" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.6</text>
+<text x="838" y="356" text-anchor="end" fill="#15201B">Assam</text>
+<rect x="850" y="336" width="240" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1082" y="357" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.6</text>
+<text x="838" y="402" text-anchor="end" fill="#15201B">Punjab</text>
+<rect x="850" y="382" width="240" height="28" rx="4" fill="#0C5E4E"/>
+<text x="1082" y="403" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#fff">1.6</text>
+<line x1="515.0" y1="4" x2="515.0" y2="424" stroke="#15201B" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="507.0" y="444" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#15201B">2.1</text>
+<line x1="1165.0" y1="4" x2="1165.0" y2="424" stroke="#15201B" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="1157.0" y="444" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#15201B">2.1</text>
+</g></svg>
+  <div class="cols c2 g20" style="margin-top:4px">
+    <p class="tiny">Amber: above replacement (2.1). Olive: at replacement. Teal: below. Dashed line = 2.1. Larger states shown.</p>
+    <button class="hot"><span class="h">So what?</span><span class="v">Future growth comes mostly from a few high-fertility states; the south is ageing first</span></button>
+  </div>
+  <aside class="notes"><p>0:47–0:52. NFHS-6 India TFR is 2.0 (urban 1.6, rural 2.1); SRS 2023 gives 1.9. Bihar (2.7) is the highest of the larger states; Sikkim (1.0) is the lowest of all. Park lists the earlier "high-focus" grouping of states by TFR. Different stages call for different services: contraception and maternal care in some states, geriatric and NCD care in others. [INSERT: your state's and district's TFR from NFHS-6]</p></aside>
+<div class="foot"><span class="src">NFHS-6 (2023–24) State Fact Sheets, provisional: total fertility rate</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Impact on Health"><div class="run"><span><b>Demography</b> · Impact on Health</span><span class="pn"></span></div>
+  <h2 class="xs">What India's Profile Means for <em>Health Services</em></h2>
+  <div class="cols c3 g20">
+    <button class="reveal" style="min-height:170px"><span class="q">A quarter of people are under 15</span><span class="a"><b>Immunisation, nutrition, school and adolescent health stay large tasks</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">One in eight is 60 or older</span><span class="a"><b>NCDs, disability, dementia, palliative and geriatric care</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Towns grow by migration</span><span class="a"><b>Urban primary care, slums, portability of care for TB, HIV and NCDs</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Wide gaps between states</span><span class="a"><b>Plans, money and staff must follow need, not a single national average</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Large young-adult cohort</span><span class="a"><b>Contraception, safe motherhood, jobs and injury and tobacco control</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Fewer children per family</span><span class="a"><b>Smaller families to care for the elderly; more women in paid work</b></span></button>
+  </div>
+  <aside class="notes"><p>0:52–0:56. This answers CM 1.8: the demographic profile and its impact on health. Each box links to a later lecture: family planning (F4–F7), RMNCH+A (F8–F17), geriatrics (F18), urban health (E01).</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 8; NFHS-6 (2023–24)</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Demography</b> · Quick Check</span><span class="pn"></span></div>
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="1"><p style="font-size:29px">Low birth rate and low death rate, with a population that stops growing, describes:</p>
+      <button class="opt"><span class="l">A</span>Late expanding stage</button><button class="opt"><span class="l">B</span>Low stationary stage</button><button class="opt"><span class="l">C</span>High stationary stage</button><button class="opt"><span class="l">D</span>Declining stage</button>
+      <p class="fb" data-fb="Low stationary (stage 4): births and deaths balance at low levels."></p></div>
+    <div class="mcq" data-ans="2"><p style="font-size:29px">0–14 years 30%, 65+ years 5%. The total dependency ratio is about:</p>
+      <button class="opt"><span class="l">A</span>35%</button><button class="opt"><span class="l">B</span>46%</button><button class="opt"><span class="l">C</span>54%</button><button class="opt"><span class="l">D</span>65%</button>
+      <p class="fb" data-fb="(30 + 5) ÷ 65 × 100 = 53.8%."></p></div>
+  </div>
+  <aside class="notes"><p>0:56–0:58.</p></aside>
+<div class="foot"><span class="src">Teaching questions based on Park 27e, Ch 8</span></div><div class="tab">Tap an Option</div></section>
+<section class="slide " data-title="Take-Home"><div class="run"><span><b>Demography</b> · Take-Home</span><span class="pn"></span></div>
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:31px;max-width:1300px;margin-top:20px">
+    <li><span>Demography studies population <b>size, composition and distribution</b>, shaped by five processes.</span></li>
+    <li><span>India is in the <b>late expanding</b> stage, near low stationary: TFR 1.9, still growing by momentum.</span></li>
+    <li><span>Growth of 1.2% a year doubles a population in about <b>58 years</b>.</span></li>
+    <li><span>Falling fertility opens a <b>demographic bonus</b>; ageing later brings a <b>burden</b>.</span></li>
+    <li><span>States sit at <b>different stages</b>: plan services for the local profile.</span></li>
+  </ol>
+  <aside class="notes"><p>0:58–0:60. Next: demographic indices and the sources of vital statistics.</p></aside>
+<div class="foot"><span class="src">Summary of this lecture</span></div></section>
+<section class="slide" data-title="References"><div class="run"><span><b>Demography</b> · References</span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (demographic cycle; world population trends; demographic trends in India; Tables 5, 6 and 8).</li><li>Office of the Registrar General and Census Commissioner, India. <i>Census of India 2011</i>: Primary Census Abstract; definitions of urban areas. <i>Sample Registration System Statistical Report 2023</i>.</li><li>Ministry of Health and Family Welfare; International Institute for Population Sciences. <i>National Family Health Survey (NFHS-6), 2023–24: India and State Fact Sheets</i> (provisional). 2026.</li><li>United Nations, Department of Economic and Social Affairs, Population Division. <i>World Population Prospects 2024</i>. New York: UN; 2024.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topics 1 and 9.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
+</div></div>
+<div id="notes" hidden></div>
+<div id="toc" hidden><ol id="tocList"></ol></div>
+<nav id="bar" aria-label="Slide controls">
+  <button id="bPrev" aria-label="Previous">&larr;</button><button id="bNext" aria-label="Next">&rarr;</button>
+  <span id="count"></span><div class="grow"><div id="prog"></div></div>
+  <span id="clock" title="Start or pause the 60-minute timer">00:00 / 60</span>
+  <button id="bToc" class="hide-sm" title="Contents (O)">Contents</button>
+  <button id="bNotes" class="hide-sm" title="Speaker notes (N)">Notes</button>
+  <button id="bFs" title="Full screen (F)">&#x26F6;</button>
+</nav>
+<script>window.POLL_URL="";</script>
+<script>/* CM Slides engine: navigation, steps, notes, contents, timer, and the shared widgets
+   (reveal cards, hotspots, MCQs, optional live-poll QR). Deck-specific widgets live in each deck. */
+(function(){
+  const stage=document.getElementById('stage'), vp=document.getElementById('viewport');
+  const slides=[...document.querySelectorAll('.slide')];
+  const N=slides.length; let cur=0;
+  slides.forEach((s,i)=>{const pn=s.querySelector('.pn'); if(pn) pn.textContent='Page '+String(i+1).padStart(2,'0');});
+
+  function fit(){const k=Math.min(vp.clientWidth/1600,vp.clientHeight/900);stage.style.transform='scale('+k+')';}
+  addEventListener('resize',fit); fit();
+
+  const frags=s=>[...s.querySelectorAll('.frag')];
+  function show(i,fromBack){
+    i=Math.max(0,Math.min(N-1,i));
+    slides[cur].classList.remove('active'); cur=i; const s=slides[cur]; s.classList.add('active');
+    frags(s).forEach(f=>f.classList.toggle('on',!!fromBack));
+    document.getElementById('count').textContent=(cur+1)+' / '+N;
+    document.getElementById('prog').style.width=((cur+1)/N*100)+'%';
+    const n=s.querySelector('aside.notes');
+    document.getElementById('notes').innerHTML='<h4>Page '+(cur+1)+' · '+(s.dataset.title||'')+'</h4>'+(n?n.innerHTML:'<p>No notes.</p>');
+    try{history.replaceState(null,'','#s'+(cur+1));}catch(e){}
+    s.dispatchEvent(new CustomEvent('slideshown'));
+  }
+  function next(){const h=frags(slides[cur]).find(f=>!f.classList.contains('on')); if(h){h.classList.add('on');return;} if(cur<N-1) show(cur+1);}
+  function prev(){const on=frags(slides[cur]).filter(f=>f.classList.contains('on')); if(on.length){on[on.length-1].classList.remove('on');return;} if(cur>0) show(cur-1,true);}
+  const fromHash=()=>{const m=/^#s(\d+)$/.exec(location.hash);return m?+m[1]-1:0;};
+  addEventListener('hashchange',()=>{const i=fromHash(); if(i!==cur) show(i,false);});
+
+  const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
+  black.addEventListener('click',()=>black.hidden=true);
+  addEventListener('keydown',e=>{
+    if(e.target.matches('input,textarea,select')) return;
+    const k=e.key;
+    if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
+    else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
+    else if(k==='Home') show(0); else if(k==='End') show(N-1);
+    else if(k==='n'||k==='N') toggle('notes');
+    else if(k==='o'||k==='O') toggle('toc');
+    else if(k==='f'||k==='F') fs();
+    else if(k==='b'||k==='B'||k==='.') black.hidden=!black.hidden;
+    else if(k==='Escape'){document.getElementById('toc').hidden=true;black.hidden=true;}
+  });
+  document.getElementById('bNext').onclick=next; document.getElementById('bPrev').onclick=prev;
+  let sx=null; vp.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+  vp.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)(dx<0?next:prev)();sx=null;});
+  function toggle(id){const n=document.getElementById(id);n.hidden=!n.hidden;}
+  document.getElementById('bNotes').onclick=()=>toggle('notes'); document.getElementById('bToc').onclick=()=>toggle('toc');
+  const tl=document.getElementById('tocList');
+  slides.forEach((s,i)=>{const li=document.createElement('li');const b=document.createElement('button');b.textContent=(i+1)+'. '+(s.dataset.title||'');b.onclick=()=>{show(i);toggle('toc');};li.appendChild(b);tl.appendChild(li);});
+  function fs(){try{if(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});else document.exitFullscreen();}catch(e){}}
+  document.getElementById('bFs').onclick=fs;
+
+  let t0=null,acc=0,tick=null;const ck=document.getElementById('clock');
+  const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');
+  ck.onclick=()=>{if(tick){acc+=(Date.now()-t0)/1000;clearInterval(tick);tick=null;}else{t0=Date.now();tick=setInterval(()=>{const s=acc+(Date.now()-t0)/1000;ck.textContent=fmt(s)+' / 60';ck.style.color=s>3600?'#E9B98D':'';},500);}};
+
+  /* shared widgets */
+  document.querySelectorAll('.reveal,.hot').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+  document.querySelectorAll('.mcq').forEach(q=>{
+    const ans=+q.dataset.ans, fb=q.querySelector('.fb');
+    q.querySelectorAll('.opt').forEach((o,i)=>o.addEventListener('click',()=>{
+      if(q.querySelector('.right')) return;
+      if(i===ans){o.classList.add('right'); if(fb) fb.textContent=fb.dataset.fb||'';}
+      else o.classList.add('wrong');
+    }));
+  });
+
+  /* optional live poll: set window.POLL_URL in the deck */
+  const POLL=window.POLL_URL||'';
+  if(POLL){document.querySelectorAll('[data-poll]').forEach(p=>p.classList.add('on'));
+    const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+    s.onload=()=>document.querySelectorAll('[data-poll] .qr').forEach(q=>new QRCode(q,{text:POLL,width:120,height:120}));
+    s.onerror=()=>document.querySelectorAll('[data-poll] .qr').forEach(q=>{q.textContent=POLL;q.style.fontSize='11px';q.style.wordBreak='break-all';});
+    document.head.appendChild(s);}
+
+  window.Deck={show,next,prev,slides};
+  show(fromHash());
+})();
+</script>
+<script>(function(){
+(function(){const $=i=>document.getElementById(i);
+const S=[['High stationary','"a high birth rate and a high death rate which cancel each other and the population remains stationary. India was in this stage till 1920."'],
+['Early expanding','"The death rate begins to decline, while the birth rate remains unchanged." Population grows fast. Many countries in South Asia and Africa have been in this phase.'],
+['Late expanding','"The death rate declines still further, and the birth rate tends to fall. The population continues to grow because births exceed deaths." India is here.'],
+['Low stationary','"a low birth and low death rate with the result that the population becomes stationary." Most industrialised countries.'],
+['Declining','"The population begins to decline because birth rate is lower than the death rate." Examples: Germany, Hungary, Japan.']];
+const band=$('dcBand');$('dcBtns').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const s=+b.dataset.s;
+band.setAttribute('x',s*260);band.setAttribute('opacity','.9');$('dcBtns').querySelectorAll('button').forEach(x=>x.classList.toggle('solid',x===b));
+$('dcTxt').innerHTML='<b style="color:var(--teal)">Stage '+(s+1)+' · '+S[s][0]+'.</b> '+S[s][1];}));
+function G(){const r=+$('gr').value;$('grV').textContent=r.toFixed(1);const d=Math.log(2)/Math.log(1+r/100);$('grD').textContent=Math.round(d);
+const c=r<0.5?['tl','Slow growth']:r<1?['tl','Moderate growth']:r<1.5?['am','Rapid growth']:r<2?['am','Very rapid growth']:['dg','"Explosive" growth'];
+$('grC').innerHTML='<b class="'+c[0]+'">'+c[1]+'</b>';}
+$('gr').addEventListener('input',G);$('grPre').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('gr').value=b.dataset.r;G();}));G();
+function D(){const y=+$('dY').value,o=+$('dO').value,w=100-y-o;$('dYv').textContent=y.toFixed(1);$('dOv').textContent=o.toFixed(1);$('dW').textContent=w.toFixed(1);
+if(w<=0){$('dT').textContent='–';$('dYO').textContent='Not possible: the shares add up to more than 100%';$('dM').textContent='';return;}
+const t=(y+o)/w*100,yd=y/w*100,od=o/w*100;$('dT').textContent=t.toFixed(1);$('dYO').innerHTML='Young '+yd.toFixed(1)+' · Old '+od.toFixed(1);
+$('dM').innerHTML=yd>od*2?'<b class="tl">Mostly child dependency</b>':od>yd?'<b class="am">Old-age dependency dominates</b>':'<b class="am">Shifting towards old-age dependency</b>';}
+['dY','dO'].forEach(i=>$(i).addEventListener('input',D));D();})();
+})();</script>
+</body>
+</html>
