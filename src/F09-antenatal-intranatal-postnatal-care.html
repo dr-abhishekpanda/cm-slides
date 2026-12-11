@@ -1,0 +1,467 @@
+<!--meta
+{"short":"Antenatal, Intranatal and Postnatal Care","part":"Demography, Family Planning and RMNCH+A","title":"Antenatal, Intranatal and <em>Postnatal Care</em>","sub":"Visits and Registration; the Antenatal Check-Up; Specific Protection; Clean Birth and Danger Signals in Labour; Where to Deliver; Care in the Puerperium",
+"codes":["CM 10.4"],
+"desc":"One-hour interactive lecture on care through pregnancy, childbirth and the puerperium: the objectives of antenatal care; the visit schedule with a week-by-week slider; estimating expected pregnancies for a sub-centre; dating a pregnancy from the LMP; normal and abnormal findings at the check-up; fundal height by week; which test is done where; specific protection with iron and folic acid, calcium, Td, HIV and syphilis testing and anti-D; warning signs; clean birth; danger signals in labour; delivery points; postnatal complications and home visits; and counselling and contraception before discharge.",
+"notes":"60-minute plan: why antenatal care 3 min, visits 4, expected pregnancies 4, due date 3, check-up findings 5, fundal height 3, tests 3, specific protection 6, warning signs 3, clean birth 4, danger signals 4, where to deliver 4, first six weeks 5, before discharge 4, check and close 5.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='#0C5E4E'><circle cx='96' cy='420' r='22'/><circle cx='186' cy='352' r='34'/><circle cx='290' cy='268' r='48'/></g><circle cx='420' cy='180' r='76' fill='none' stroke='#0C5E4E' stroke-width='16'/><circle cx='440' cy='196' r='30' fill='#BE651F'/><path d='M60 470 H500' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round' opacity='.35'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 9: Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (antenatal care; risk approach; intranatal care; postnatal care); Chapter 7: Health Programmes in India (RMNCH+A: care during pregnancy and childbirth; delivery points; home-based newborn care).",
+"Maternal Health Division, Ministry of Health and Family Welfare. <i>National Guidelines for Calcium Supplementation During Pregnancy and Lactation</i>. New Delhi: Government of India; December 2014.",
+"Ministry of Health and Family Welfare. <i>Td Vaccine: Operational Guidelines</i>. New Delhi: Government of India; 2018.",
+"Ministry of Health and Family Welfare. <i>Anaemia Mukt Bharat: Intensified National Iron Plus Initiative, Operational Guidelines for Programme Managers</i>. New Delhi: Government of India; 2018.",
+"National AIDS Control Organisation. Elimination of Vertical Transmission of HIV and Syphilis. New Delhi: Ministry of Health and Family Welfare (programme web page, accessed December 2026).",
+"Ministry of Health and Family Welfare. <i>Diagnosis and Management of Gestational Diabetes Mellitus: Technical and Operational Guidelines</i>. New Delhi: Government of India; 2018.",
+"World Health Organization. <i>WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience</i>. Geneva: WHO; 2016.",
+"International Institute for Population Sciences. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>. Mumbai: IIPS.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.ob .reveal{min-height:118px;padding:16px 20px;gap:8px}
+.ob .reveal .q{font-size:30px}
+.ob .reveal.open .a b{font-size:22px}
+.wk{font-family:var(--font-display);font-size:50px;line-height:1;color:var(--teal);margin-bottom:12px}
+.due{list-style:none;padding:0;margin:0}
+.due li{font-size:24px;line-height:1.3;padding:7px 0 7px 30px;position:relative;color:var(--ink)}
+.due li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+.due.w li::before{background:var(--amber)}
+.na{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.na button{font:inherit;font-size:25px;text-align:left;padding:16px 18px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;min-height:166px;line-height:1.25}
+.na button i{display:block;font-style:normal;font-weight:600;font-size:20px;margin-top:10px;visibility:hidden}
+.na button.on i{visibility:visible}
+.na button.on.y{border-color:var(--amber);background:var(--amber-tint)}
+.na button.on.y i{color:#8A4614}
+.na button.on.n{border-color:var(--teal);background:var(--teal-tint)}
+.na button.on.n i{color:var(--teal)}
+.dt{display:grid;grid-template-columns:200px 1fr;gap:14px 16px;align-items:center;font-size:24px}
+.slide input[type=date]{font:inherit;font-size:25px;padding:8px 12px;border:1.5px solid var(--teal);border-radius:8px;background:#fff;color:var(--ink)}
+.edd{font-family:var(--font-display);font-size:62px;line-height:1;color:var(--teal)}
+.lab{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lab .col{border:2px dashed var(--teal-tint);border-radius:14px;padding:14px;min-height:250px;display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.lab .col h3{width:100%;font-size:32px;margin:0 0 4px;color:var(--teal)}
+.pool{display:flex;flex-wrap:wrap;gap:10px;min-height:66px}
+.tst{font:inherit;font-size:25px;font-weight:600;padding:10px 20px;border-radius:999px;border:2px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer}
+.tst.s{background:var(--teal);color:#fff}
+.tst.p{background:var(--amber);border-color:var(--amber);color:#fff}
+.sp .reveal{min-height:226px;padding:18px 20px;gap:8px}
+.sp .reveal .q{font-size:27px}
+.sp .reveal.open .a b{font-size:23px}
+.cl{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cl button{font:inherit;font-size:25px;text-align:left;padding:14px 18px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;display:flex;gap:14px;align-items:center;line-height:1.25}
+.cl button::before{content:"";flex:0 0 30px;height:30px;border-radius:8px;border:2px solid var(--teal);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+.cl button.on{background:var(--teal-tint);border-color:var(--teal)}
+.cl button.on::before{content:"✓";background:var(--teal)}
+.lv{display:flex;gap:10px}
+.lv button{flex:1;font:inherit;font-size:26px;font-weight:600;padding:14px 10px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer}
+.lv button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.wd .reveal{min-height:120px;padding:16px 20px;gap:8px}
+.wd .reveal .q{font-size:27px}
+.wd .reveal.open .a b{font-size:22px}
+.hs{display:flex;flex-direction:column;gap:10px}
+.hs .hot{font-size:25px;padding:12px 18px}
+.hs .hot .h{font-family:var(--font-body);font-size:25px;letter-spacing:0;text-transform:none;color:var(--teal);font-weight:600}
+.flag{font-size:23px;margin:6px 0;padding:10px 16px;border-radius:10px;background:#fff;border-left:6px solid var(--teal)}
+.flag.w{border-left-color:var(--amber);background:var(--amber-tint)}
+</style>
+
+<section data-title="Why Antenatal Care?" data-run="Opening" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Antenatal care (definition after WHO 2016; objectives)">
+  <h2 class="xs">Why Care for Her <em>Before the Birth</em>?</h2>
+  <blockquote class="clip sm" style="padding:30px 44px 28px"><p style="font-size:27px;margin:0">Antenatal care is "the care provided by skilled health-care professionals to pregnant women and pregnant adolescent girls in order to ensure the best health conditions for both mother and baby during pregnancy."</p></blockquote>
+  <div class="cols c4 g20 mt30 ob">
+    <button class="reveal"><span class="q">Protect</span><span class="a"><b>Promote, protect and maintain her health in pregnancy</b></span></button>
+    <button class="reveal"><span class="q">Detect</span><span class="a"><b>Find the high-risk cases and give them special attention</b></span></button>
+    <button class="reveal"><span class="q">Foresee</span><span class="a"><b>Foresee complications and prevent them</b></span></button>
+    <button class="reveal"><span class="q">Reassure</span><span class="a"><b>Remove the anxiety and dread of delivery</b></span></button>
+    <button class="reveal"><span class="q">Reduce</span><span class="a"><b>Reduce maternal and infant deaths and illness</b></span></button>
+    <button class="reveal"><span class="q">Teach</span><span class="a"><b>Child care, nutrition, personal hygiene and sanitation</b></span></button>
+    <button class="reveal"><span class="q">Plan</span><span class="a"><b>Family planning, including advice on MTP</b></span></button>
+    <button class="reveal"><span class="q">Under-fives</span><span class="a"><b>Attend to the young children who come with her</b></span></button>
+  </div>
+  <aside class="notes"><p>0:00–0:03. The definition is the WHO (2016) wording, as quoted in Park. Its components: "risk identification; prevention and management of pregnancy-related or concurrent diseases; health education and health promotion." Ask the class to guess each objective from its one-word cue before tapping. Park lists eight objectives; the cues follow its order. Park also says care "should begin soon after conception and continue throughout pregnancy."</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: Antenatal Care">
+  <div class="big-n">1</div>
+  <h2>Antenatal<br><em>Care</em></h2>
+  <p>Visits and registration, the check-up and the tests.</p>
+  <aside class="notes"><p>0:03.</p></aside>
+</section>
+
+<section data-title="The Visits" data-tab="Move the Slider" data-src="Park 27e, Ch 9: Antenatal visits; MoHFW Td (2018), calcium (2014) and GDM (2018) guidelines; Anaemia Mukt Bharat; NACO">
+  <h2 class="xs">Four Visits, <em>Week by Week</em></h2>
+  <p class="small" style="margin:0 0 6px">Ideal: monthly to 7 months, twice in the 8th, then weekly. Minimum: 4 visits.</p>
+  <svg viewBox="0 0 1400 176" style="width:100%;height:auto" aria-label="Antenatal visit windows by week of pregnancy: first up to 12 weeks, second 14 to 26, third 28 to 34, fourth 36 weeks to term">
+    <g font-family="IBM Plex Sans" font-size="19" fill="#4B5A52"><text x="40" y="24">First trimester</text><text x="449" y="24">Second trimester</text><text x="920" y="24">Third trimester</text></g>
+    <rect x="40" y="38" width="1320" height="64" rx="10" fill="#E8ECE7"/>
+    <g fill="#0C5E4E"><rect x="40" y="38" width="377" height="64" rx="10"/><rect x="480" y="38" width="377" height="64" rx="10"/><rect x="920" y="38" width="189" height="64" rx="10" fill="#BE651F"/><rect x="1171" y="38" width="126" height="64" rx="10"/></g>
+    <g font-family="IBM Plex Sans" font-size="22" font-weight="600" fill="#fff" text-anchor="middle"><text x="228" y="78">1st · up to 12</text><text x="668" y="78">2nd · 14–26</text><text x="1014" y="78">3rd · 28–34</text><text x="1234" y="78">4th · 36+</text></g>
+    <g font-family="IBM Plex Mono" font-size="18" fill="#4B5A52" text-anchor="middle"><text x="40" y="132">0</text><text x="417" y="132">12</text><text x="480" y="132">14</text><text x="857" y="132">26</text><text x="920" y="132">28</text><text x="1109" y="132">34</text><text x="1171" y="132">36</text><text x="1297" y="132">40</text><text x="1360" y="132">42</text></g>
+    <text x="1014" y="166" font-family="IBM Plex Sans" font-size="18" fill="#8A4614" text-anchor="middle">with the medical officer</text>
+    <g id="vMk"><line x1="0" y1="34" x2="0" y2="112" stroke="#15201B" stroke-width="4"/><circle cx="0" cy="34" r="7" fill="#15201B"/></g>
+  </svg>
+  <div class="cols c46 g28 mt10 top">
+    <div class="ctl"><label for="vW">Week of pregnancy <b id="vWv"></b></label><input type="range" id="vW" min="4" max="42" step="1" value="10"></div>
+    <div class="panel tl" style="padding:18px 26px"><div class="wk" id="vT" style="font-size:36px"></div><ul class="due" id="vL"></ul></div>
+  </div>
+  <aside class="notes"><p>0:03–0:07. Park's minimum schedule: "1st visit: within 12 weeks, preferably as soon as the pregnancy is suspected, for registration of pregnancy and first antenatal check-up"; 2nd between 14 and 26 weeks; 3rd between 28 and 34 weeks, "advisable" with the medical officer at the PHC; 4th between 36 weeks and term. "Registration of pregnancy within 12 weeks is the primary responsibility of the ANM." The slider adds the current national inputs: Td (2018 guidelines), IFA from the 4th month for 180 days (Anaemia Mukt Bharat), calcium from 14 weeks (2014 guidelines), universal HIV and syphilis testing at the first visit (NACO), and the 75 g glucose test at the first visit and at 24–28 weeks (GDM guidelines, 2018). WHO (2016) now recommends at least eight contacts: one up to 12 weeks, then at 20, 26, 30, 34, 36, 38 and 40 weeks. A prolonged pregnancy, 14 days past the expected date, is on the high-risk list.</p></aside>
+</section>
+
+<section data-title="Expected Pregnancies" data-tab="Move the Sliders" data-src="Park 27e, Ch 9: Estimation of number of pregnancies in a specified area; SRS 2023 (CBR 18.4)">
+  <h2 class="xs">How Many Pregnancies <em>Should She Find</em>?</h2>
+  <div class="cols c46 g28 top">
+    <div>
+      <div class="ctl k"><label for="ePop">Population of the area <b id="ePopv"></b></label><input type="range" id="ePop" min="1000" max="10000" step="500" value="5000"></div>
+      <div class="ctl k"><label for="eCbr">Birth rate per 1000 <b id="eCbrv"></b></label><input type="range" id="eCbr" min="10" max="35" step="0.1" value="25"></div>
+      <div class="ctl k"><label for="eReg">On her register this month <b id="eRegv"></b></label><input type="range" id="eReg" min="0" max="150" step="1" value="52"></div>
+      <p class="tiny">Start with the worked example: 5,000 people, birth rate 25. Then try India's current 18.4.</p>
+    </div>
+    <div>
+      <div class="cols c2 g20">
+        <div class="stat"><div class="n" id="eY"></div><div class="l">Expected live births<br>(population × rate ÷ 1000)</div></div>
+        <div class="stat"><div class="n" id="eW"></div><div class="l">Add 10% for abortions<br>and stillbirths</div></div>
+        <div class="stat mt20"><div class="n" id="eT"></div><div class="l">Expected pregnancies<br>in a year</div></div>
+        <div class="stat mt20"><div class="n" id="eH"></div><div class="l">On the register<br>in any month (half)</div></div>
+      </div>
+      <p class="flag mt20" id="eG" style="font-size:24px"></p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:07–0:11. Park: "As some pregnancies may not result in a live birth (i.e. abortions and stillbirths may occur), the expected number of live births would be an under-estimation of the total number of pregnancies. Hence, a correction factor of 10% is required." And: "As a thumb rule, in any given month, approximately half the number of pregnancies estimated above should be in records." Worked example: 5,000 × 25 ÷ 1000 = 125 births; 10% is about 13; 138 pregnancies; about 69 on the register. The same count tells her how many Td doses, IFA tablets and record forms to stock. A shortfall means missed women: she finds them with the ASHA and AWW, and lists women who use private care. [INSERT: one sub-centre's population, birth rate and registered pregnancies from your district]</p></aside>
+</section>
+
+<section data-title="Due Date" data-tab="Enter a Date" data-src="Park 27e, Ch 9: History-taking at the first visit; assessment of gestational age">
+  <h2 class="xs">Dating the Pregnancy: <em>Expected Date of Delivery</em></h2>
+  <div class="cols c46 g28 top">
+    <div>
+      <div class="dt">
+        <label for="dL">First day of LMP</label><input type="date" id="dL">
+        <label for="dV">Visit date</label><input type="date" id="dV">
+      </div>
+      <p class="small mt30">Add <b>9 months and 7 days</b> to the first day of the last menstrual period.</p>
+      <p class="tiny">Express the duration of pregnancy in completed weeks. An early ultrasound, ideally in the first trimester, is the most accurate method.</p>
+    </div>
+    <div class="panel tl">
+      <div class="l" style="font-size:22px;color:var(--ink-soft)">Expected date of delivery</div>
+      <div class="edd" id="dE"></div>
+      <p class="tiny" id="d280" style="margin:8px 0 16px"></p>
+      <div class="wk" id="dG" style="font-size:40px"></div>
+      <p style="font-size:24px;margin:0" id="dW"></p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:11–0:14. Park: record "the date of 1st day of last menstrual period and calculate the expected date of delivery by adding 9 months and 7 days." The 280-day count can differ from this by a day or two, depending on the months; both are estimates. Park also notes that "The most accurate 'gold standard' for assessment is routine early ultrasound assessment together with foetal measurements ideally in the first trimester", and that many countries now use a "best obstetric estimate" combining ultrasound and LMP. Ask: what if she does not remember her LMP? (Fundal height, early ultrasound, or the newborn's assessment after birth.) The fields open set to a pregnancy of 20 weeks today; change either date.</p></aside>
+</section>
+
+<section data-title="Normal or Act?" data-tab="Tap Each Finding" data-src="Park 27e, Ch 9: Physical examination at the antenatal check-up">
+  <h2 class="xs">At the Check-Up: <em>Normal or Act?</em></h2>
+  <div class="na" id="na">
+    <button class="n">Pulse 84 per minute<i>Normal: 60–90 per minute</i></button>
+    <button class="y">Pulse 112 per minute, every time<i>Act: needs medical attention</i></button>
+    <button class="n">Breathing 19 per minute<i>Normal: 18–20 per minute</i></button>
+    <button class="y">BP 144/92, and again 4 hours later<i>Act: hypertension; test urine for albumin</i></button>
+    <button class="y">BP 150/114<i>Act: diastolic above 110 warns of eclampsia; albumin strongly positive means the FRU, now</i></button>
+    <button class="n">Ankles swell by evening, gone by morning<i>Can be normal in pregnancy</i></button>
+    <button class="y">Puffy face; her rings feel tight<i>Act: oedema of face or hands is abnormal; refer</i></button>
+    <button class="y">Gained 3.5 kg this month<i>Act: over 3 kg a month; think of pre-eclampsia, twins, diabetes</i></button>
+  </div>
+  <p class="small mt20 frag">Every visit: weight, BP, pallor (conjunctiva, nails, tongue, palms) and oedema. First visit: the breasts, for flat or inverted nipples.</p>
+  <aside class="notes"><p>0:14–0:19. All thresholds are Park's. Hypertension: "two consecutive readings taken four hours or more apart show the systolic blood pressure to be 140 mmHg or more and/or the diastolic blood pressure to be 90 mmHg or more." Albumin (+2) with high BP is enough to call it pre-eclampsia: refer to the MO. "If the diastolic blood pressure of the woman is above 110 mmHg, it is a danger sign that points towards imminent eclampsia." Oedema that "appears in the evening and disappears in the morning" can be normal; "Any oedema of the face, hands, abdominal wall and vulva is abnormal." Weight: 9–11 kg over the pregnancy, about 2 kg a month after the first trimester; less than 2 kg a month suggests an inadequate diet; "Excessive weight gain (more than 3 kg in a month) should raise suspicion of pre-eclampsia, twins (multiple pregnancy) or diabetes."</p></aside>
+</section>
+
+<section data-title="The Growing Uterus" data-tab="Move the Slider" data-src="Park 27e, Ch 9: Abdominal examination (fundal height; foetal heart, movements and parts; lie and presentation)">
+  <h2 class="xs">Fundal Height: <em>Where Is the Uterus Now?</em></h2>
+  <div class="cols c55 g28 top">
+    <svg viewBox="0 0 700 590" style="width:100%;height:auto;max-height:600px" aria-label="Fundal height: just palpable above the symphysis at 12 weeks, at the umbilicus at 20 weeks, at the xiphisternum at 36 weeks">
+      <path d="M170 40 C130 200 126 420 172 570 M350 40 C390 200 394 420 348 570" fill="none" stroke="#A7B1AB" stroke-width="5" stroke-linecap="round"/>
+      <path id="uT" d="" fill="#F6E7DA" stroke="#BE651F" stroke-width="5"/>
+      <g stroke="#4B5A52" stroke-width="2" stroke-dasharray="7 7"><line x1="150" y1="125" x2="420" y2="125"/><line x1="140" y1="330" x2="420" y2="330"/><line x1="150" y1="520" x2="420" y2="520"/></g>
+      <path d="M248 112 L260 130 L272 112" fill="none" stroke="#15201B" stroke-width="4"/>
+      <circle cx="260" cy="330" r="8" fill="none" stroke="#15201B" stroke-width="4"/>
+      <path d="M210 520 Q260 548 310 520" fill="none" stroke="#15201B" stroke-width="5"/>
+      <g font-family="IBM Plex Sans" font-size="23" fill="#15201B"><text x="430" y="122">Xiphisternum</text><text x="430" y="327">Umbilicus</text><text x="430" y="517">Symphysis pubis</text></g>
+      <g font-family="IBM Plex Mono" font-size="19" fill="#0C5E4E"><text x="430" y="150">36 weeks</text><text x="430" y="355">20 weeks</text><text x="430" y="543">12 weeks: just above</text></g>
+    </svg>
+    <div>
+      <div class="ctl"><label for="uW">Week of pregnancy <b id="uWv"></b></label><input type="range" id="uW" min="12" max="36" step="1" value="20"></div>
+      <div class="panel tl" style="padding:18px 24px"><p style="font-size:25px;margin:0 0 8px" id="uF"></p><ul class="due" id="uL"></ul></div>
+      <p class="tiny mt20">Uterus larger than the dates? Suspect twins, after checking the dates.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:19–0:22. Park's three landmarks: at 12 weeks the "Uterine fundus just palpable per abdomen"; at 20 weeks the "Fundus flat at the lower border of umbelicus" [sic]; at 36 weeks the "Fundus felt at the level of xiphisternum". The drawing moves in straight lines between these three points; it is a teaching sketch, not a growth chart. Park also gives: foetal movements felt by the examiner "after 18-22nd week"; foetal parts "about the 22nd week", with head, back and limbs distinguishable after 28 weeks; foetal heart sounds "heard after 6th month"; lie and presentation "Relevant only after 32 weeks". Park gives the foetal heart rate as 120 to 140 per minute; current obstetric texts use 110 to 160. Multiple pregnancy "must be suspected if the uterus is larger than the estimated gestational age or palpation of multiple foetal parts."</p></aside>
+</section>
+
+<section data-title="Which Lab?" data-tab="Tap Each Test" data-src="Park 27e, Ch 9: Laboratory investigations at the sub-centre and at the PHC, CHC or FRU">
+  <h2 class="xs">Which Test, <em>Where</em>?</h2>
+  <p class="small" style="margin:0 0 12px">Tap a test to send it where it is done.</p>
+  <div class="pool" id="lPool">
+    <button class="tst" data-w="p">Blood group and Rh</button>
+    <button class="tst" data-w="s">Pregnancy test</button>
+    <button class="tst" data-w="p">VDRL or RPR</button>
+    <button class="tst" data-w="s">Haemoglobin</button>
+    <button class="tst" data-w="p">HIV</button>
+    <button class="tst" data-w="s">Urine albumin and sugar</button>
+    <button class="tst" data-w="p">Blood sugar</button>
+    <button class="tst" data-w="s">Rapid malaria test</button>
+    <button class="tst" data-w="p">HBsAg</button>
+  </div>
+  <div class="lab mt20">
+    <div class="col" id="lS"><h3>Sub-centre</h3></div>
+    <div class="col" id="lP"><h3>PHC, CHC or FRU</h3></div>
+  </div>
+  <p class="tiny mt10"><button class="btn sm" id="lR">Start again</button> <span id="lN" style="margin-left:14px"></span></p>
+  <aside class="notes"><p>0:22–0:25. This is the division in Park (after the MoHFW guidelines for ANMs). At the sub-centre: pregnancy detection test, haemoglobin, urine for albumin and sugar, and the rapid malaria test. At the PHC, CHC or FRU: blood group including Rh, VDRL/RPR, HIV, blood sugar and HBsAg, plus the malaria test if the sub-centre lacks it. Since the drive to eliminate vertical transmission of HIV and syphilis, many states screen for both with rapid tests at the sub-centre or Ayushman Arogya Mandir. Ask the class what their nearest sub-centre actually does. [INSERT: the tests available at a sub-centre in your district]</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Protection and Advice">
+  <div class="big-n">2</div>
+  <h2>Protection<br><em>and Advice</em></h2>
+  <p>What every pregnant woman receives, and what she must report at once.</p>
+  <aside class="notes"><p>0:25.</p></aside>
+</section>
+
+<section data-title="Specific Protection" data-tab="Tap to Reveal" data-src="Anaemia Mukt Bharat (2018); MoHFW calcium (2014), Td (2018) and GDM (2018) guidelines; NACO; Park 27e, Ch 9: Specific health protection">
+  <h2 class="xs">Specific Protection <em>in Pregnancy</em></h2>
+  <div class="cols c4 g20 sp">
+    <button class="reveal"><span class="q"><b>Iron and folic acid</b></span><span class="a"><b>60 mg iron + 500 µg folic acid daily from the 4th month for 180 days; 180 more days after delivery</b></span></button>
+    <button class="reveal"><span class="q"><b>Calcium</b></span><span class="a"><b>500 mg with vitamin D3, twice daily from 14 weeks to 6 months after delivery; not with IFA</b></span></button>
+    <button class="reveal"><span class="q"><b>Worms</b></span><span class="a"><b>Albendazole 400 mg once, after the first trimester</b></span></button>
+    <button class="reveal"><span class="q"><b>Tetanus</b></span><span class="a"><b>Td-1 early; Td-2 four weeks later; one booster if she had 2 doses in a pregnancy within 3 years</b></span></button>
+    <button class="reveal"><span class="q"><b>Syphilis and HIV</b></span><span class="a"><b>Test every woman at the first visit; treat early to protect the baby</b></span></button>
+    <button class="reveal"><span class="q"><b>Rh-negative mother</b></span><span class="a"><b>Anti-D at 28 weeks; again within 72 hours of an Rh-positive birth, and after abortion</b></span></button>
+    <button class="reveal"><span class="q"><b>Diabetes</b></span><span class="a"><b>75 g glucose test at the first visit and at 24–28 weeks</b></span></button>
+    <button class="reveal"><span class="q"><b>Silent urine infection</b></span><span class="a"><b>Asymptomatic bacteriuria: midstream urine culture, then treat</b></span></button>
+  </div>
+  <p class="small mt20 frag">Older regimens, 100 mg of iron for 100 days and TT at 16–20 and 20–24 weeks, have been replaced.</p>
+  <aside class="notes"><p>0:26–0:32. Iron: Anaemia Mukt Bharat, one red tablet (60 mg elemental iron and 500 µg folic acid) daily from the 4th month for 180 days, and 180 days after delivery. Calcium (MoHFW, December 2014): "Oral swallowable calcium tablets to be taken twice a day (total 1g calcium/day) starting from 14 weeks of pregnancy up to six months after delivery"; each tablet has 500 mg elemental calcium and 250 IU vitamin D3; not on an empty stomach, and never with IFA, because calcium inhibits iron absorption. Td (2018): Td-1 early in pregnancy; Td-2 four weeks after Td-1; Td booster if the pregnancy comes within 3 years of a previous one in which she received 2 doses. HIV and syphilis: national policy is universal testing at the first visit, preferably in the first trimester. Rh: Park gives anti-D at 28 weeks, within 72 hours of delivering an Rh-positive baby, and after abortion; antibody checks at 28 and 34–36 weeks. Asymptomatic bacteriuria: Park recommends midstream urine culture, or Gram stain where culture is not available. Park also covers rubella (vaccinate seronegative women before pregnancy) and prenatal screening for chromosomal and structural anomalies in women 35 and over.</p></aside>
+</section>
+
+<section data-title="Report at Once" data-tab="Tap Each Symptom" data-src="Park 27e, Ch 9: Prenatal advice (warning signs); history-taking at the first visit">
+  <h2 class="xs">Which Symptoms Must She <em>Report at Once</em>?</h2>
+  <div class="na" id="ws">
+    <button class="y">Bleeding from the vagina<i>Report now</i></button>
+    <button class="y">A fit<i>Report now</i></button>
+    <button class="y">Severe headache, blurred vision<i>Report now: think of pre-eclampsia</i></button>
+    <button class="n">Heartburn after meals<i>Common: small, frequent meals</i></button>
+    <button class="y">Baby moving less than usual<i>Report now</i></button>
+    <button class="y">Swelling of the face and hands<i>Report now</i></button>
+    <button class="n">Mild backache in the 7th month<i>Common: rest and posture advice</i></button>
+    <button class="y">Fever with burning urine<i>Report now</i></button>
+  </div>
+  <p class="small mt20 frag">Write the ASHA's and the ambulance's numbers on her card, and ask her to repeat the signs back to you.</p>
+  <aside class="notes"><p>0:32–0:35. Park's warning signals for the mother to report: "(a) swelling of the feet (b) fits (c) headache (d) blurring of the vision (e) bleeding or discharge per vagina, and (f) any other unusual symptoms." The symptoms Park asks you to record at the first visit add fever, persistent vomiting, palpitation, breathlessness, burning on passing urine and "decreased or absent foetal movements". Heartburn and backache are common and are here to make the class discriminate; they are not in Park's lists. Prenatal advice in Park also covers diet (pregnancy costs about 60,000 kcal in all; ICMR-NIN 2020 adds 350 kcal a day in the second and third trimesters), personal hygiene, avoiding unnecessary drugs and X-rays, and mothercraft classes. [INSERT: your state's ambulance number for pregnant women]</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Intranatal Care">
+  <div class="big-n">3</div>
+  <h2>Intranatal<br><em>Care</em></h2>
+  <p>Clean, safe, and ready for complications.</p>
+  <aside class="notes"><p>0:35.</p></aside>
+</section>
+
+<section data-title="Clean Birth" data-tab="Tick the Cleans" data-src="Park 27e, Ch 9: Intranatal care; Ch 7: Care during labour and childbirth (clean birth practices)">
+  <h2 class="xs">Six Cleans for <em>Every Birth</em></h2>
+  <div class="cols c64 g28 top">
+    <div>
+      <div class="cl" id="cl">
+        <button>Clean hands and fingernails</button>
+        <button>Clean surface for delivery</button>
+        <button>Clean blade to cut the cord</button>
+        <button>Clean tie for the cord</button>
+        <button>Nothing applied to the stump</button>
+        <button>No harmful practices in the birth canal</button>
+      </div>
+      <p class="flag mt20" id="clS" style="font-size:24px"></p>
+      <p class="small mt20 frag">Hand-washing with soap by the birth attendant cuts deaths from sepsis: by 15% in home births, 27% in facilities and 40% after birth.</p>
+    </div>
+    <div class="panel am" style="padding:22px 26px"><span class="kicker">The Aims of Intranatal Care</span>
+      <ul class="clean" style="font-size:24px;margin-top:8px">
+        <li>Thorough asepsis</li>
+        <li>Delivery with the least injury to mother and baby</li>
+        <li>Readiness for complications</li>
+        <li>Care of the baby at birth: resuscitation, cord, eyes</li></ul></div>
+  </div>
+  <aside class="notes"><p>0:36–0:40. Park warns that unskilled, septic handling can cause septicaemia, and unsterile instruments tetanus in the newborn. The emphasis "is on the cleanliness. It entails clean hands and fingernails, a clean surface for delivery, clean cord care i.e., clean blade for cutting the cord and clean tie for the cord, no application on cord stump, and keeping birth canal clean by avoiding harmful practices." Complications to be ready for: "prolonged labour, antepartum haemorrhage, convulsions, malpresentations, prolapse of the cord". From Park Ch 7: hand-washing with soap and water by the birth attendant has been found to reduce deaths from sepsis by 15% in home births, 27% in facilities and 40% in the postnatal period. Ask which of the six local practices in your area break (for example, applying ash or oil to the stump). [INSERT: a harmful cord or birth practice seen in your district]</p></aside>
+</section>
+
+<section data-title="Transfer Now?" data-tab="Tap Each Sign" data-src="Park 27e, Ch 9: Intranatal care (danger signals)">
+  <h2 class="xs">Danger Signals in Labour: <em>Transfer Now?</em></h2>
+  <div class="na" id="ds">
+    <button class="y">Waters broke; pains weak or absent<i>Transfer</i></button>
+    <button class="y">Good pains for an hour after the waters broke, no progress<i>Transfer</i></button>
+    <button class="y">Cord or a hand at the vulva<i>Transfer: prolapse</i></button>
+    <button class="y">Green, meconium-stained liquor<i>Transfer</i></button>
+    <button class="y">Foetal heart slow and irregular<i>Transfer</i></button>
+    <button class="y">Placenta not out half an hour after the birth<i>Transfer</i></button>
+    <button class="y">Temperature 38.2 °C in labour<i>Transfer: 38 °C or over</i></button>
+    <button class="n">Pains every 3 minutes, labour progressing<i>Normal labour: keep watching</i></button>
+  </div>
+  <p class="small mt20 frag">Also: excessive show or bleeding in labour, collapse, and postpartum haemorrhage.</p>
+  <aside class="notes"><p>0:40–0:44. Park's nine danger signals, which the health worker must recognise in order to "seek immediate help in transferring the mother": "(1) sluggish pains or no pains after rupture of membranes; (2) good pains for an hour after rupture of membranes, but no progress; (3) prolapse of the cord or hand; (4) meconium-stained liquor or a slow irregular or excessively fast foetal heart; (5) excessive 'show' or bleeding during labour; (6) collapse during labour; (7) a placenta not separated within half an hour after delivery; (8) post-partum haemorrhage or collapse; and (9) a temperature of 38 deg C or over during labour." Park Ch 7 adds the pre-referral steps by the ANM: antenatal corticosteroids in preterm labour, and antibiotics for premature rupture of membranes.</p></aside>
+</section>
+
+<section data-title="Where to Deliver" data-tab="Tap a Level" data-src="Park 27e, Ch 7: Care during pregnancy and childbirth; delivery points; Ch 9: Domiciliary and institutional care; NFHS-6 (2023–24)">
+  <h2 class="xs">Where Should <em>She Deliver</em>?</h2>
+  <div class="cols c55 g28 top">
+    <div>
+      <p class="small" style="margin:0 0 10px">Delivery points, by births a month:</p>
+      <div class="lv" id="lv"><button class="on" data-l="0">Level 1</button><button data-l="1">Level 2</button><button data-l="2">Level 3</button></div>
+      <div class="panel tl mt20" id="lvT" style="font-size:25px;min-height:170px"></div>
+      <p class="tiny mt20">Referral transport: reach her within 30 minutes, and the facility within the next 30.</p>
+    </div>
+    <div>
+      <div class="stat"><div class="n">15%</div><div class="l">of pregnancies develop complications<br>that no one can predict</div></div>
+      <div class="cols c2 g20 mt20 wd">
+        <button class="reveal"><span class="q">Home birth: for</span><span class="a"><b>Familiar place; fewer cross-infections; she can watch her home</b></span></button>
+        <button class="reveal"><span class="q">Home birth: against</span><span class="a"><b>Less supervision and rest; back to work too soon; diet neglected</b></span></button>
+      </div>
+      <p class="tiny mt20">Institutional births in India: 90.6% (2023–24).</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:44–0:48. Park Ch 7: "Though most pregnancies result in normal birth, it is estimated that about 15 per cent may develop complications, which cannot be predicted." This is the case for skilled care at every birth, beyond the risk approach. Delivery points: "minimum 3 normal deliveries per month at L1; minimum 10 deliveries per month, including management of complications, at L2; and minimum 20-50 deliveries per month including C-section at L3", with referral transport that "reaches the patient within 30 minutes of receiving a call and the health facility within the next 30 minutes." Park Ch 9 still describes domiciliary midwifery for women with a normal obstetric history and a suitable home, and notes that "many homes in India are unsuitable for even a normal delivery"; institutional care is "recommended for all 'high-risk' cases, and where home conditions are unsuitable." Today 90.6% of births in India are institutional (NFHS-6), and policy (JSY, JSSK) promotes facility birth for all. Where home births persist, Park Ch 7 lists distributing misoprostol in the 8th month for the third stage of labour. [INSERT: the delivery points in your block, and their levels]</p></aside>
+</section>
+
+<section class="section" data-title="Part 4: Postnatal Care">
+  <div class="big-n">4</div>
+  <h2>Postnatal<br><em>Care</em></h2>
+  <p>The first six weeks, for mother and baby.</p>
+  <aside class="notes"><p>0:48.</p></aside>
+</section>
+
+<section data-title="The First Six Weeks" data-tab="Move the Slider" data-src="Park 27e, Ch 9: Postnatal care (complications; postnatal examinations); Ch 7: Home-based newborn care (visit schedule)">
+  <h2 class="xs">The Puerperium, <em>Day by Day</em></h2>
+  <svg viewBox="0 0 1400 196" style="width:100%;height:auto" aria-label="Postnatal timeline from day 0 to day 42 with puerperal sepsis risk in the first three weeks, secondary haemorrhage from 6 hours to 6 weeks, and ASHA home visits on days 3, 7, 14, 21, 28 and 42">
+    <rect x="60" y="20" width="640" height="34" rx="8" fill="#F6E7DA"/><text x="74" y="44" font-family="IBM Plex Sans" font-size="20" fill="#8A4614">Puerperal sepsis: first 3 weeks</text>
+    <rect x="68" y="62" width="1272" height="34" rx="8" fill="#DCEBE6"/><text x="82" y="86" font-family="IBM Plex Sans" font-size="20" fill="#0C5E4E">Secondary haemorrhage: 6 hours to 6 weeks</text>
+    <line x1="60" y1="134" x2="1340" y2="134" stroke="#A7B1AB" stroke-width="4"/>
+    <circle cx="90" cy="134" r="11" fill="#fff" stroke="#0C5E4E" stroke-width="3" stroke-dasharray="4 3"/>
+    <g fill="#0C5E4E"><circle cx="151" cy="134" r="12"/><circle cx="273" cy="134" r="12"/><circle cx="487" cy="134" r="12"/><circle cx="700" cy="134" r="12"/><circle cx="913" cy="134" r="12"/><circle cx="1340" cy="134" r="12"/></g>
+    <g font-family="IBM Plex Mono" font-size="18" fill="#4B5A52" text-anchor="middle"><text x="60" y="176">0</text><text x="90" y="176">1</text><text x="151" y="176">3</text><text x="273" y="176">7</text><text x="487" y="176">14</text><text x="700" y="176">21</text><text x="913" y="176">28</text><text x="1340" y="176">42</text></g>
+    <g id="pMk"><path d="M-10 104 L10 104 L0 118 Z" fill="#15201B"/><line x1="0" y1="116" x2="0" y2="152" stroke="#15201B" stroke-width="4"/></g>
+  </svg>
+  <div class="cols c46 g28 mt10 top">
+    <div>
+      <div class="ctl"><label for="pD">Days since delivery <b id="pDv"></b></label><input type="range" id="pD" min="0" max="42" step="1" value="3"></div>
+      <p class="tiny">Filled dots: ASHA home visits. Open dot: the extra day-1 visit after a home birth.</p>
+    </div>
+    <div class="cols c2 g20">
+      <div class="panel tl" style="padding:16px 20px"><span class="kicker">Due Now</span><ul class="due" id="pDue"></ul></div>
+      <div class="panel am" style="padding:16px 20px"><span class="kicker">Watch For</span><ul class="due w" id="pW"></ul></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:49–0:54. Park's complications: puerperal sepsis, "infection of the genital tract within 3 weeks after delivery", with fever, raised pulse, "foul-smelling lochia, pain and tenderness in lower abdomen"; thrombophlebitis; secondary haemorrhage, "Bleeding from vagina anytime from 6 hours after delivery to the end of the puerperium (6 weeks)", often from retained placenta or membranes; and urinary infection and mastitis. Park's schedule of checks: "twice a day during the first 3 days, and subsequently once a day till the umbilical cord drops off", an examination at 6 weeks, when involution "should be complete", then monthly to 6 months and every 2 or 3 months to one year; in rural areas "at least 3 to 6 postnatal visits". Discharge is after "48 hours lying-in period after a normal delivery". The ASHA's home visits (Park Ch 7) are on days 3, 7, 14, 21, 28 and 42 after a facility birth, with day 1 added after a home birth; each visit checks the mother as well as the baby.</p></aside>
+</section>
+
+<section data-title="Before She Goes Home" data-tab="Tap Each Topic" data-src="Park 27e, Ch 9: Postnatal care (health education; family planning); MoHFW Standards and Quality Assurance in Sterilization Services (2014)">
+  <h2 class="xs">Before She <em>Goes Home</em></h2>
+  <div class="cols c46 g28 top">
+    <div class="hs">
+      <button class="hot"><span class="h">Hygiene</span><span class="v"><b>Hygiene:</b> daily bath, clean pads, care of stitches, hand-washing</span></button>
+      <button class="hot"><span class="h">Feeding</span><span class="v"><b>Feeding:</b> breast milk only for 6 months, no bottle; she eats more too</span></button>
+      <button class="hot"><span class="h">Spacing</span><span class="v"><b>Spacing:</b> choose a method before she leaves</span></button>
+      <button class="hot"><span class="h">Check-ups</span><span class="v"><b>Check-ups:</b> home visits to day 42; Hb; the baby's vaccines</span></button>
+      <button class="hot"><span class="h">Birth registration</span><span class="v"><b>Birth registration:</b> within 21 days, free</span></button>
+    </div>
+    <table class="t" style="font-size:24px">
+      <tr><th>When after birth</th><th>Method</th></tr>
+      <tr><td>Within 48 hours</td><td>Postpartum IUCD</td></tr>
+      <tr><td>Within 7 days</td><td>Postpartum tubectomy</td></tr>
+      <tr><td>From 6 weeks</td><td>Progestogen-only pill; injectable MPA; interval IUCD</td></tr>
+      <tr><td>Up to 6 months</td><td>LAM, only if exclusively breastfeeding with no periods</td></tr>
+      <tr><td>While breastfeeding</td><td>Avoid combined pills: they reduce milk</td></tr>
+    </table>
+  </div>
+  <aside class="notes"><p>0:54–0:57. Park's five areas of postnatal health education: "(a) hygiene personal and environmental; (b) feeding for mother and infant; (c) pregnancy spacing; (d) importance of health check-up; and (e) birth registration." On contraception, Park: "To ask the mother to come at the time of her first menstruation may be too late"; "combined or sequential oral 'pills' should be avoided in a lactating mother as they do suppress lactation"; progestogens alone "have little or no effect on lactation". Park recommends postpartum sterilisation on the 2nd day; the MoHFW standards (2014) allow it within 7 days of delivery. The postpartum IUCD is best inserted within 10 minutes of the placenta, or within 48 hours. Methods are covered fully in F05 and F06. Birth registration within 21 days, free of charge, is under the Registration of Births and Deaths Act, 1969.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 9">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="1"><p style="font-size:29px">A sub-centre serves 6,000 people; the birth rate is 20 per 1000. How many pregnancies should the ANM expect in a year?</p>
+      <button class="opt">120</button>
+      <button class="opt">132</button>
+      <button class="opt">66</button>
+      <button class="opt">240</button>
+      <p class="fb" data-fb="120 births, plus 10% (12) = 132 pregnancies; about 66 on her register in any month."></p></div>
+    <div class="mcq" data-ans="2"><p style="font-size:29px">Which calls for transfer during a home birth?</p>
+      <button class="opt">Pains every 3 minutes</button>
+      <button class="opt">Show at the start of labour</button>
+      <button class="opt">Placenta still in 40 minutes after the birth</button>
+      <button class="opt">Waters broke, with good pains and steady progress</button>
+      <p class="fb" data-fb="A placenta not separated within half an hour of delivery is a danger signal."></p></div>
+  </div>
+  <aside class="notes"><p>0:57–0:59. The commonest slip in the first question is stopping at 120 and forgetting the 10% for abortions and stillbirths. In the second, "excessive" show is a danger signal; a little show at the onset of labour is normal.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>Register <b>within 12 weeks</b>; at least <b>4 visits</b>: up to 12, 14–26, 28–34 (with the doctor) and 36 weeks to term.</li>
+    <li>Expected pregnancies = <b>births + 10%</b>; about half should be on the register at any time.</li>
+    <li>Every visit: weight, BP, Hb, urine, abdomen. Give <b>IFA, calcium and Td</b>; test for <b>HIV and syphilis</b>.</li>
+    <li>Six <b>cleans</b> at every birth; know the <b>danger signals</b>. 15% of pregnancies develop complications no one can predict.</li>
+    <li>The puerperium is <b>6 weeks</b>: 48 hours in the facility, home visits to day 42, contraception before she leaves.</li>
+  </ol>
+  <aside class="notes"><p>0:59–1:00. Ask each student to name the one visit they would never let a woman miss, and why.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i),f=x=>Math.round(x).toLocaleString('en-IN');
+const li=a=>a.map(x=>'<li>'+x+'</li>').join('');
+/* visits */
+const vx=w=>40+w*1320/42;
+function V(){const w=+$('vW').value;$('vWv').textContent=w+' weeks';$('vMk').setAttribute('transform','translate('+vx(w)+',0)');let t,d;
+if(w<=12){t='1st visit window';d=['Register now and give the MCP card','History; LMP and expected date of delivery','Weight, BP, Hb, urine albumin and sugar','Td-1; HIV and syphilis tests; 75 g glucose test'];}
+else if(w==13){t='Between visits';d=['Next visit at 14–26 weeks','Td-2 falls 4 weeks after Td-1'];}
+else if(w<=26){t='2nd visit window';d=['Weight, BP, Hb, urine; fundal height','IFA (180 days) and calcium from the 4th month','Albendazole once; Td-2 if due'];if(w>=24)d.push('Repeat the 75 g glucose test at 24–28 weeks');}
+else if(w==27){t='Between visits';d=['Next visit at 28–34 weeks, with the medical officer'];}
+else if(w<=34){t='3rd visit: the medical officer';d=['Tests at the PHC, CHC or FRU','Anti-D at 28 weeks if Rh-negative','Foetal heart and foetal parts'];if(w>=32)d.push('Lie and presentation now matter');}
+else if(w==35){t='Between visits';d=['Next visit from 36 weeks'];}
+else if(w<=40){t='4th visit: 36 weeks to term';d=['Lie and presentation','Birth plan: place, transport, money, companion','Danger signs of labour; JSY and JSSK'];}
+else if(w==41){t='Past the expected date';d=['Watch closely','At 14 days past the date: prolonged pregnancy'];}
+else{t='Prolonged pregnancy';d=['14 days past the expected date: high risk','Refer for assessment'];}
+$('vT').textContent='Week '+w+': '+t;$('vL').innerHTML=li(d);}
+$('vW').addEventListener('input',V);V();
+/* expected pregnancies */
+function E(){const p=+$('ePop').value,c=+$('eCbr').value,r=+$('eReg').value;$('ePopv').textContent=f(p);$('eCbrv').textContent=c.toFixed(1);$('eRegv').textContent=r;
+const y=Math.round(p*c/1000),w=Math.round(y*0.1),t=y+w,h=Math.round(t/2);$('eY').textContent=f(y);$('eW').textContent='+'+f(w);$('eT').textContent=f(t);$('eH').textContent='≈'+f(h);
+const g=h-r,el=$('eG');if(g>0){el.className='flag w mt20';el.innerHTML='<b>'+g+' missing</b> from the register: track them down with the ASHA and AWW.';}else{el.className='flag mt20';el.innerHTML='<b>On track:</b> registration matches the estimate.';}}
+['ePop','eCbr','eReg'].forEach(i=>$(i).addEventListener('input',E));E();
+/* due date */
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+const pd=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s);return m?new Date(+m[1],+m[2]-1,+m[3]):null;};
+const fd=d=>d.toLocaleDateString('en-IN',{day:'numeric',month:'long',year:'numeric'});
+const t0=new Date();t0.setHours(0,0,0,0);const l0=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate()-140);$('dV').value=iso(t0);$('dL').value=iso(l0);
+function D(){const L=pd($('dL').value),Vd=pd($('dV').value);if(!L||!Vd){return;}
+const e=new Date(L.getFullYear(),L.getMonth()+9,L.getDate()+7),e2=new Date(L.getFullYear(),L.getMonth(),L.getDate()+280);$('dE').textContent=fd(e);$('d280').textContent='Counting 280 days instead: '+fd(e2);
+const n=Math.round((Vd-L)/864e5);if(n<0){$('dG').textContent='Check the dates';$('dW').textContent='The LMP must come before the visit.';return;}
+const wk=Math.floor(n/7),dy=n%7;$('dG').textContent=wk+' weeks '+dy+' day'+(dy==1?'':'s');
+let s=wk<13?'First trimester':wk<28?'Second trimester':'Third trimester';let v=wk<=12?'1st visit window':wk<14?'between the 1st and 2nd visits':wk<=26?'2nd visit window':wk<28?'between the 2nd and 3rd visits':wk<=34?'3rd visit window, with the medical officer':wk<36?'between the 3rd and 4th visits':wk<=40?'4th visit window':wk<42?'past the expected date':'prolonged pregnancy: refer';
+$('dW').innerHTML=s+'; '+v+'.';}
+['dL','dV'].forEach(i=>{$(i).addEventListener('input',D);$(i).addEventListener('change',D);$(i).addEventListener('click',e=>e.stopPropagation());});D();
+/* tiles */
+['na','ws','ds'].forEach(id=>$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');})));
+/* fundal height */
+function U(){const w=+$('uW').value;$('uWv').textContent=w+' weeks';const top=w<=20?500-(w-12)*170/8:330-(w-20)*205/16,hw=50+(w-12)*50/24,k=0.35*(520-top),lx=260-hw,rx=260+hw;
+$('uT').setAttribute('d','M'+lx+' 520 C'+lx+' '+(top+k)+' '+(260-hw*0.6)+' '+top+' 260 '+top+' C'+(260+hw*0.6)+' '+top+' '+rx+' '+(top+k)+' '+rx+' 520 Z');
+$('uF').innerHTML='<b>Fundus:</b> '+(w==12?'just palpable above the symphysis':w<20?'between the symphysis and the umbilicus':w==20?'at the lower border of the umbilicus':w<36?'between the umbilicus and the xiphisternum':'at the xiphisternum');
+const d=[];if(w>=18)d.push('Examiner feels foetal movements (from 18–22 weeks)');if(w>=22)d.push('Foetal parts felt (about 22 weeks)');if(w>=24)d.push('Foetal heart sounds heard (after the 6th month)');if(w>=28)d.push('Head, back and limbs told apart');if(w>=32)d.push('Lie and presentation now relevant');if(!d.length)d.push('Too early for foetal movements or parts by palpation');$('uL').innerHTML=li(d);}
+$('uW').addEventListener('input',U);U();
+/* lab sorting */
+const pool=$('lPool'),chips=[...pool.querySelectorAll('.tst')];
+function LN(){const n=chips.filter(c=>c.classList.contains('s')||c.classList.contains('p')).length;$('lN').textContent=n+' of '+chips.length+' placed';}
+chips.forEach(c=>c.addEventListener('click',e=>{e.stopPropagation();if(c.parentNode!==pool)return;const w=c.dataset.w;c.classList.add(w);(w=='s'?$('lS'):$('lP')).appendChild(c);LN();}));
+$('lR').addEventListener('click',e=>{e.stopPropagation();chips.forEach(c=>{c.classList.remove('s','p');pool.appendChild(c);});LN();});LN();
+/* clean birth */
+const cb=[...$('cl').querySelectorAll('button')];
+function C(){const n=cb.filter(b=>b.classList.contains('on')).length,el=$('clS');if(n==6){el.className='flag mt20';el.innerHTML='<b>All six in place:</b> sepsis and tetanus risk cut at the source.';}else{el.className='flag w mt20';el.innerHTML='<b>'+n+' of 6</b> cleans in place.';}}
+cb.forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');C();}));C();
+/* delivery points */
+const LV=['<b>Level 1:</b> at least <b>3 normal deliveries</b> a month. Usually a sub-centre or a PHC that is not open round the clock.','<b>Level 2:</b> at least <b>10 deliveries</b> a month, including management of complications. Usually a 24×7 PHC, or a CHC that is not an FRU.','<b>Level 3:</b> <b>20 to 50 or more</b> deliveries a month, including caesarean sections. A first referral unit: CHC, sub-district or district hospital.'];
+$('lv').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('lv').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('lvT').innerHTML=LV[+b.dataset.l];}));$('lvT').innerHTML=LV[0];
+/* puerperium */
+const px=d=>60+d*1280/42,HV={1:'Home birth: first ASHA visit',3:'ASHA visit 1 (facility birth): mother and baby',7:'ASHA visit 2',14:'ASHA visit 3',21:'ASHA visit 4',28:'ASHA visit 5',42:'ASHA visit 6; 6-week check: involution complete, Hb'};
+function P(){const d=+$('pD').value;$('pDv').textContent=d==1?'1 day':d+' days';$('pMk').setAttribute('transform','translate('+px(d)+',0)');const due=[],w=[];
+if(d<=2)due.push('In the facility: at least 48 hours after a normal birth');if(d<=3)due.push('Checks twice a day: temperature, pulse, breasts, uterus, lochia, stitches');if(HV[d])due.push(HV[d]);if(d==42)due.push('Start contraception if not yet begun');
+if(!due.length){const nx=[3,7,14,21,28,42].find(x=>x>d);due.push('No visit due; next ASHA visit on day '+nx);}
+if(d==0)w.push('Bleeding after birth (postpartum haemorrhage)');if(d<=21)w.push('Puerperal sepsis: fever, fast pulse, foul lochia');if(d>=1)w.push('Secondary haemorrhage (retained bits)');if(d>=3)w.push('Painful swollen leg; breast pain; burning urine');
+$('pDue').innerHTML=li(due);$('pW').innerHTML=li(w.slice(0,3));}
+$('pD').addEventListener('input',P);P();
+})();
+</script>

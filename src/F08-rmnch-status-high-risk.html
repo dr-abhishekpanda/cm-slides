@@ -1,0 +1,311 @@
+<!--meta
+{"short":"RMNCH+A: Status and High-Risk Screening","part":"Demography, Family Planning and RMNCH+A","title":"RMNCH+A: Where India Stands, and <em>Who Is at Risk</em>","sub":"The Triad of MCH Problems; One Continuum, Five Pillars; Mortality and Coverage from SRS and NFHS-6; Urban and Rural Gaps; the Risk Approach; Screening Mothers, Newborns and Children",
+"codes":["CM 10.1","CM 10.2"],
+"desc":"One-hour interactive lecture on the current status of reproductive, maternal, newborn, child and adolescent health in India and on screening high-risk groups: a births-to-deaths calculator; the triad of malnutrition, infection and unregulated fertility; the RMNCH+A continuum; the SRS maternal mortality trend; NFHS-5 to NFHS-6 coverage; urban and rural gaps; the risk approach; spotting high-risk pregnancies; an antenatal screening check; at-risk infants; and screening across the life course.",
+"notes":"60-minute plan: births and deaths 4 min, triad 4, continuum 5, mortality 5, coverage 5, gaps 4, risk approach 4, high-risk pregnancies 6, antenatal check 6, at-risk infants 4, life course 5, check and close 8.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='none' stroke='#0C5E4E' stroke-width='18' stroke-linecap='round'><path d='M120 300 C120 170 220 110 280 110 C340 110 440 170 440 300'/></g><g fill='#0C5E4E'><circle cx='120' cy='330' r='26'/><circle cx='200' cy='190' r='26'/><circle cx='280' cy='150' r='26'/><circle cx='360' cy='190' r='26'/></g><circle cx='440' cy='330' r='34' fill='#BE651F'/><path d='M100 430 H460' stroke='#BE651F' stroke-width='10' stroke-linecap='round'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 9: Preventive Medicine in Obstetrics, Paediatrics and Geriatrics (MCH problems; antenatal care; risk approach; at-risk infants); Chapter 7: Health Programmes in India (RMNCH+A strategy).",
+"Office of the Registrar General, India. <i>Special Bulletin on Maternal Mortality in India</i>, SRS (2014–16 to 2021–23); and <i>SRS Statistical Report 2023</i>. New Delhi: ORGI.",
+"International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>; and <i>NFHS-5, 2019–21: India Fact Sheet</i>. Mumbai: IIPS.",
+"Ministry of Health and Family Welfare. <i>Home Based Newborn Care: Operational Guidelines</i> (2014); <i>Home Based Care for Young Child</i> (2018); <i>Diagnosis and Management of Gestational Diabetes Mellitus</i> (2018). New Delhi: Government of India.",
+"United Nations. Sustainable Development Goal 3, targets 3.1 and 3.2.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.pil{display:flex;gap:10px;flex-wrap:wrap}
+.pil button{font:inherit;font-size:24px;font-weight:600;padding:12px 20px;border-radius:999px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer}
+.pil button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.ur{display:grid;grid-template-columns:330px 1fr;gap:10px 18px;align-items:center;font-size:22px}
+.ur .bb{display:flex;flex-direction:column;gap:4px}
+.ur .bb div{height:24px;border-radius:6px;color:#fff;font-size:16px;font-weight:600;display:flex;align-items:center;padding-left:8px;white-space:nowrap}
+.hr{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.hr button{font:inherit;font-size:25px;text-align:left;padding:16px 18px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;min-height:160px;line-height:1.25}
+.hr button i{display:block;font-style:normal;font-weight:600;font-size:20px;margin-top:10px;visibility:hidden}
+.hr button.on i{visibility:visible}
+.hr button.on.y{border-color:var(--amber);background:var(--amber-tint)}
+.hr button.on.y i{color:#8A4614}
+.hr button.on.n{border-color:var(--teal);background:var(--teal-tint)}
+.hr button.on.n i{color:var(--teal)}
+.lo .reveal{min-height:120px}
+.flag{font-size:23px;margin:6px 0;padding:8px 14px;border-radius:10px;background:#fff;border-left:6px solid var(--teal)}
+.flag.w{border-left-color:var(--amber);background:var(--amber-tint)}
+</style>
+
+<section data-title="A Year of Births" data-run="Opening Case" data-tab="Move the Slider" data-src="SRS 2023 (IMR, NMR, U5MR); SRS Special Bulletin on Maternal Mortality 2021–23 (MMR)">
+  <h2 class="s">A Year of Births, <em>Counted in Deaths</em></h2>
+  <div class="ctl" style="max-width:1000px"><label for="bN">Live births in a year <b id="bNv"></b></label><input type="range" id="bN" min="1000" max="60000" step="1000" value="36000"></div>
+  <div class="cols c4 g20 mt20">
+    <div class="stat"><div class="n" id="bM"></div><div class="l">Mothers die<br>(MMR 88)</div></div>
+    <div class="stat"><div class="n" id="bNn"></div><div class="l">Die in the first month<br>(NMR 19)</div></div>
+    <div class="stat"><div class="n" id="bI"></div><div class="l">Die before age 1<br>(IMR 25)</div></div>
+    <div class="stat"><div class="n" id="bU"></div><div class="l">Die before age 5<br>(U5MR 29)</div></div>
+  </div>
+  <p class="small mt20" id="bTxt"></p>
+  <aside class="notes"><p>0:00–0:04. Start with your own district: births are roughly population × crude birth rate ÷ 1000 (SRS 2023 CBR is 18.4, so a district of 20 lakh has about 36,800 births). These are national averages from SRS: MMR 88 per 100,000 live births (2021–23), and IMR 25, NMR 19 and U5MR 29 per 1000 live births (2023). Rural NMR is 21 and urban 13, so a rural district can expect more. Ask: which of these deaths could the ANM and ASHA in this room have prevented? [INSERT: your district's births from HMIS, and its maternal and infant deaths reported last year]</p></aside>
+</section>
+
+<section data-title="The Triad" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: MCH problems; maternal and child health">
+  <h2 class="xs">Three Problems Behind <em>Most Deaths</em></h2>
+  <div class="cols c3 g20">
+    <button class="reveal"><span class="q"><b>Malnutrition</b></span><span class="a"><b>Maternal depletion, low birth weight, anaemia, toxaemia, PPH; "like an iceberg"</b></span></button>
+    <button class="reveal"><span class="q"><b>Infection</b></span><span class="a"><b>Foetal growth retardation, abortion, puerperal sepsis; then diarrhoea, pneumonia and skin infections in the child</b></span></button>
+    <button class="reveal"><span class="q"><b>Unregulated fertility</b></span><span class="a"><b>Low birth weight, severe anaemia, APH; maternal and perinatal deaths rise sharply after the 4th pregnancy</b></span></button>
+  </div>
+  <blockquote class="clip sm mt30"><p style="font-size:26px">Objectives of MCH: "(a) reduction of maternal, perinatal, infant and childhood mortality and morbidity; (b) promotion of reproductive health; and (c) promotion of the physical and psychological development of the child and adolescent within the family."</p></blockquote>
+  <aside class="notes"><p>0:04–0:08. Park: the main problems of mothers and children in India "revolve round the triad of malnutrition, infection and the consequences of unregulated fertility". "Malnutrition is like an iceberg; most people in the developing countries live under the burden of malnutrition." On fertility, Park notes that low birth weight, severe anaemia, abortion, antepartum haemorrhage and maternal and perinatal mortality "have shown a sharp rise after the 4th pregnancy". Park adds that "The ultimate objective of MCH services is lifelong health." Link each problem to a pillar on the next page.</p></aside>
+</section>
+
+<section data-title="Five Pillars" data-tab="Tap a Pillar" data-src="Park 27e, Ch 7: RMNCH+A strategy">
+  <h2 class="xs">One Continuum, <em>Five Pillars</em></h2>
+  <div class="pil" id="pil"><button class="on" data-p="0">Reproductive</button><button data-p="1">Maternal</button><button data-p="2">Newborn</button><button data-p="3">Child</button><button data-p="4">Adolescent</button></div>
+  <div class="cols c64 g28 mt20 top">
+    <div class="panel tl" id="pilTxt" style="font-size:26px;min-height:300px"></div>
+    <div class="panel am" style="font-size:22px"><span class="kicker">The "Plus"</span><ul class="clean" style="font-size:22px">
+      <li>Adolescence as a distinct life stage, for the first time</li>
+      <li>Maternal and child health linked to family planning, HIV and gender</li>
+      <li>Home and community care linked to facilities</li>
+      <li>Referral and counter-referral between levels</li></ul></div>
+  </div>
+  <aside class="notes"><p>0:08–0:13. India launched "A Strategic Approach to Reproductive, Maternal, Newborn, Child, and Adolescent Health (RMNCH+A) in India" in February 2013. Park: it rests on "five pillars, or thematic areas", is "guided by central tenets of equity, universal care, entitlement, and accountability", and focuses effort on 184 high-priority districts. Its 5×5 matrix lists five high-impact interventions in each pillar plus cross-cutting health system interventions; the panel gives examples, not the full matrix. The programme now uses RMNCAH+N, adding nutrition.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Where India Stands">
+  <div class="big-n">2</div>
+  <h2>Where India<br><em>Stands</em></h2>
+  <p>Deaths from the Sample Registration System, coverage from NFHS-6.</p>
+  <aside class="notes"><p>0:13.</p></aside>
+</section>
+
+<section data-title="Mortality" data-tab="Tap to Reveal" data-src="ORGI, SRS Special Bulletins on Maternal Mortality (2014–16 to 2021–23); SRS Statistical Report 2023; SDG targets 3.1 and 3.2">
+  <h2 class="xs">Maternal Mortality Ratio, <em>India</em></h2>
+  <div class="cols c64 g28 top">
+    <div><svg viewBox="0 0 760 410" style="width:100%;height:auto" aria-label="Maternal mortality ratio, India, SRS: 130 in 2014–16 falling to 88 in 2021–23; SDG target below 70">
+<line x1="60" y1="340.0" x2="730" y2="340.0" stroke="#DDE2DC"/><text x="50" y="345.0" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">0</text>
+<line x1="60" y1="265.0" x2="730" y2="265.0" stroke="#DDE2DC"/><text x="50" y="270.0" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">35</text>
+<line x1="60" y1="190.0" x2="730" y2="190.0" stroke="#DDE2DC"/><text x="50" y="195.0" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">70</text>
+<line x1="60" y1="115.0" x2="730" y2="115.0" stroke="#DDE2DC"/><text x="50" y="120.0" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">105</text>
+<line x1="60" y1="40.0" x2="730" y2="40.0" stroke="#DDE2DC"/><text x="50" y="45.0" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">140</text>
+<line x1="60" y1="190.0" x2="730" y2="190.0" stroke="#BE651F" stroke-width="3" stroke-dasharray="10 7"/>
+<text x="730" y="216.0" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#BE651F">SDG 2030: below 70</text>
+<polyline points="94.0,61.4 182.6,78.6 271.1,97.9 359.7,119.3 448.3,132.1 536.9,140.7 625.4,151.4 714.0,151.4" fill="none" stroke="#0C5E4E" stroke-width="4" stroke-linejoin="round"/>
+<circle class="mp" data-i="0" cx="94.0" cy="61.4" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="94.0" y="45.4" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">130</text>
+<text x="94.0" y="368" text-anchor="end" transform="rotate(-35 94.0 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2014–16</text>
+<circle class="mp" data-i="1" cx="182.6" cy="78.6" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="182.6" y="62.6" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">122</text>
+<text x="182.6" y="368" text-anchor="end" transform="rotate(-35 182.6 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2015–17</text>
+<circle class="mp" data-i="2" cx="271.1" cy="97.9" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="271.1" y="81.9" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">113</text>
+<text x="271.1" y="368" text-anchor="end" transform="rotate(-35 271.1 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2016–18</text>
+<circle class="mp" data-i="3" cx="359.7" cy="119.3" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="359.7" y="103.3" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">103</text>
+<text x="359.7" y="368" text-anchor="end" transform="rotate(-35 359.7 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2017–19</text>
+<circle class="mp" data-i="4" cx="448.3" cy="132.1" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="448.3" y="116.1" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">97</text>
+<text x="448.3" y="368" text-anchor="end" transform="rotate(-35 448.3 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2018–20</text>
+<circle class="mp" data-i="5" cx="536.9" cy="140.7" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="536.9" y="124.7" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">93</text>
+<text x="536.9" y="368" text-anchor="end" transform="rotate(-35 536.9 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2019–21</text>
+<circle class="mp" data-i="6" cx="625.4" cy="151.4" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="625.4" y="135.4" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">88</text>
+<text x="625.4" y="368" text-anchor="end" transform="rotate(-35 625.4 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2020–22</text>
+<circle class="mp" data-i="7" cx="714.0" cy="151.4" r="8" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="714.0" y="135.4" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">88</text>
+<text x="714.0" y="368" text-anchor="end" transform="rotate(-35 714.0 368)" font-family="IBM Plex Mono" font-size="14" fill="#4B5A52">2021–23</text>
+</svg></div>
+    <div>
+      <div class="stat"><div class="n">25</div><div class="l">IMR, 2023</div></div>
+      <div class="stat mt10"><div class="n">19</div><div class="l">NMR, 2023 · SDG: 12 or less</div></div>
+      <div class="stat mt10"><div class="n">29</div><div class="l">U5MR, 2023 · SDG: 25 or less</div></div>
+      <button class="reveal mt10"><span class="q">Which target is closest?</span><span class="a"><b>Under-five mortality: 4 points away; newborn deaths are the hardest part</b></span></button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:14–0:19. MMR per 100,000 live births, SRS three-year periods: 130, 122, 113, 103, 97, 93, 88 and 88. IMR, NMR and U5MR are per 1000 live births (SRS 2023). The SDG targets for 2030 are MMR below 70, NMR at most 12 and U5MR at most 25. Ask why the last two bulletins show no fall, and what kind of evidence would answer that. Newborn deaths make up about three-quarters of infant deaths (19 of 25), which is why the newborn pillar matters. [INSERT: your state's latest MMR and IMR from SRS]</p></aside>
+</section>
+
+<section data-title="Coverage" data-tab="Tap to Reveal" data-src="NFHS-6 (2023–24) and NFHS-5 (2019–21), India fact sheets">
+  <h2 class="xs">Coverage: NFHS-5 to <em>NFHS-6</em></h2>
+  <svg viewBox="0 0 1400 424" style="width:100%;height:auto" aria-label="Coverage indicators, NFHS-5 (2019–21) and NFHS-6 (2023–24), India">
+<line x1="470.0" y1="44" x2="470.0" y2="402" stroke="#DDE2DC"/><text x="470.0" y="426" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">0%</text>
+<line x1="687.5" y1="44" x2="687.5" y2="402" stroke="#DDE2DC"/><text x="687.5" y="426" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">25%</text>
+<line x1="905.0" y1="44" x2="905.0" y2="402" stroke="#DDE2DC"/><text x="905.0" y="426" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">50%</text>
+<line x1="1122.5" y1="44" x2="1122.5" y2="402" stroke="#DDE2DC"/><text x="1122.5" y="426" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">75%</text>
+<line x1="1340.0" y1="44" x2="1340.0" y2="402" stroke="#DDE2DC"/><text x="1340.0" y="426" text-anchor="middle" font-family="IBM Plex Mono" font-size="15" fill="#6B7A72">100%</text>
+<text x="446" y="65" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">ANC in first trimester</text>
+<line x1="1079.0" y1="58" x2="1132.9" y2="58" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="1079.0" cy="58" r="9" fill="#A7B1AB"/><circle cx="1132.9" cy="58" r="11" fill="#0C5E4E"/>
+<text x="1150.9" y="65" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">76.2</text>
+<text x="446" y="111" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">4 or more ANC visits</text>
+<line x1="979.0" y1="104" x2="1037.2" y2="104" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="979.0" cy="104" r="9" fill="#A7B1AB"/><circle cx="1037.2" cy="104" r="11" fill="#0C5E4E"/>
+<text x="1055.2" y="111" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">65.2</text>
+<text x="446" y="157" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">IFA for 180+ days</text>
+<line x1="696.2" y1="150" x2="798.9" y2="150" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="696.2" cy="150" r="9" fill="#A7B1AB"/><circle cx="798.9" cy="150" r="11" fill="#0C5E4E"/>
+<text x="816.9" y="157" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">37.8</text>
+<text x="446" y="203" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">Institutional births</text>
+<line x1="1240.8" y1="196" x2="1258.2" y2="196" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="1240.8" cy="196" r="9" fill="#A7B1AB"/><circle cx="1258.2" cy="196" r="11" fill="#0C5E4E"/>
+<text x="1276.2" y="203" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">90.6</text>
+<text x="446" y="249" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">Mother checked within 2 days of birth</text>
+<line x1="1148.6" y1="242" x2="1190.4" y2="242" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="1148.6" cy="242" r="9" fill="#A7B1AB"/><circle cx="1190.4" cy="242" r="11" fill="#0C5E4E"/>
+<text x="1208.4" y="249" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">82.8</text>
+<text x="446" y="295" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">Child fully vaccinated</text>
+<line x1="1136.4" y1="288" x2="1188.6" y2="288" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="1136.4" cy="288" r="9" fill="#A7B1AB"/><circle cx="1188.6" cy="288" r="11" fill="#0C5E4E"/>
+<text x="1206.6" y="295" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">82.6</text>
+<text x="446" y="341" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">Breastfed within 1 hour</text>
+<line x1="833.7" y1="334" x2="905.9" y2="334" stroke="#0C5E4E" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="833.7" cy="334" r="9" fill="#A7B1AB"/><circle cx="905.9" cy="334" r="11" fill="#0C5E4E"/>
+<text x="923.9" y="341" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#0C5E4E">50.1</text>
+<text x="446" y="387" text-anchor="end" font-family="IBM Plex Sans" font-size="21" fill="#15201B">Exclusive breastfeeding, under 6 months</text>
+<line x1="1024.2" y1="380" x2="955.5" y2="380" stroke="#BE651F" stroke-width="6" stroke-linecap="round" opacity=".45"/>
+<circle cx="1024.2" cy="380" r="9" fill="#A7B1AB"/><circle cx="955.5" cy="380" r="11" fill="#BE651F"/>
+<text x="1042.2" y="387" font-family="IBM Plex Sans" font-weight="600" font-size="19" fill="#BE651F">55.8</text>
+<g font-family="IBM Plex Sans" font-size="18"><circle cx="470" cy="14" r="8" fill="#A7B1AB"/><text x="486" y="20" fill="#4B5A52">NFHS-5 (2019–21)</text><circle cx="700" cy="14" r="10" fill="#0C5E4E"/><text x="718" y="20" fill="#4B5A52">NFHS-6 (2023–24)</text><circle cx="930" cy="14" r="10" fill="#BE651F"/><text x="948" y="20" fill="#4B5A52">fell</text></g>
+</svg>
+  <div class="cols c2 g20 mt10 lo">
+    <button class="reveal"><span class="q">One indicator fell. Why might that be?</span><span class="a"><b>Exclusive breastfeeding: 63.7 to 55.8%; early formula, working mothers, weak counselling</b></span></button>
+    <button class="reveal"><span class="q">Children stunted, under 5</span><span class="a"><b>29.3% (35.5); wasted 19.0% (19.3); underweight 31.8% (32.1)</b></span></button>
+  </div>
+  <aside class="notes"><p>0:19–0:24. All values are percentages for India, NFHS-6 (2023–24) against NFHS-5 (2019–21). The reasons offered for the fall in exclusive breastfeeding are for discussion, not findings of the survey. The NFHS-6 fact sheet carries no anaemia estimates; the latest national figures remain NFHS-5: 52.2% of pregnant women and 67.1% of children aged 6–59 months were anaemic. NFHS-6 figures are provisional.</p></aside>
+</section>
+
+<section data-title="Two Indias" data-src="NFHS-6 (2023–24) India fact sheet; SRS 2023 (NMR)">
+  <h2 class="xs">Urban and Rural: <em>Two Indias</em></h2>
+  <div class="ur" id="ur"></div>
+  <p class="small mt20"><span style="color:var(--teal);font-weight:600">Teal: urban</span> · <span style="color:var(--amber);font-weight:600">amber: rural</span>. Every gap points the same way.</p>
+  <aside class="notes"><p>0:24–0:28. NFHS-6 urban and rural columns, and SRS 2023 for NMR. Rural women start antenatal care later, make fewer visits and take IFA for fewer days; rural children are more often stunted; rural girls marry earlier. Ask the class to name one cause for each gap from their field visits. [INSERT: urban and rural, or tribal and non-tribal, figures for your district from the NFHS-6 district fact sheet]</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Screening High-Risk Groups">
+  <div class="big-n">3</div>
+  <h2>Screening<br><em>High-Risk Groups</em></h2>
+  <p>Care for all, and more skilled care for those who need it most.</p>
+  <aside class="notes"><p>0:28.</p></aside>
+</section>
+
+<section data-title="Risk Approach" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Risk approach; delivering the MCH services">
+  <h2 class="xs">The <em>Risk Approach</em></h2>
+  <blockquote class="clip sm"><p style="font-size:27px">"The 'risk approach' is a managerial tool for improved MCH care. Its purpose is to provide better services for all, but with special attention to those who need them most."</p></blockquote>
+  <p class="lede mt20" style="font-size:26px">Score each risk factor by:</p>
+  <div class="cols c4 g20">
+    <button class="reveal"><span class="q"><b>Magnitude</b></span><span class="a"><b>How common, how severe</b></span></button>
+    <button class="reveal"><span class="q"><b>Treatability</b></span><span class="a"><b>Responds to treatment and control</b></span></button>
+    <button class="reveal"><span class="q"><b>Cost-effect</b></span><span class="a"><b>Suffering relieved for the cost</b></span></button>
+    <button class="reveal"><span class="q"><b>Community attitude</b></span><span class="a"><b>Social concern about it</b></span></button>
+  </div>
+  <aside class="notes"><p>0:29–0:33. Park: the risk approach "is based on the early detection of mothers and children with high-risk factors. All mothers and children with high risk factors are given additional and more skilled care", including admission, while essential care continues for the rest. Scoring the "degrees" of risk by magnitude, treatability, cost-effect and community attitude helps set priorities for the whole MCH programme. The approach also draws on people not usually involved in such care: dais, community health workers and women's groups.</p></aside>
+</section>
+
+<section data-title="High-Risk Pregnancy" data-tab="Tap Each Woman" data-src="Park 27e, Ch 9: Antenatal care, risk approach (high-risk cases)">
+  <h2 class="xs">Spot the <em>High-Risk</em> Pregnancy</h2>
+  <div class="hr" id="hr">
+    <button class="y">First pregnancy at 32<i>High risk: elderly primi (30 and over)</i></button>
+    <button class="y">First pregnancy; height 138 cm<i>High risk: short primi (140 cm or less)</i></button>
+    <button class="n">Second pregnancy at 24; first was normal<i>Not on the list: routine care</i></button>
+    <button class="y">Previous caesarean section<i>High risk: previous caesarean or instrumental delivery</i></button>
+    <button class="y">Sixth pregnancy at 37<i>High risk: elderly grand multipara</i></button>
+    <button class="y">Two weeks past her due date<i>High risk: prolonged pregnancy</i></button>
+    <button class="y">Three miscarriages in a row<i>High risk: three or more consecutive abortions</i></button>
+    <button class="n">Morning nausea at 9 weeks<i>Not on the list: common and usually harmless</i></button>
+  </div>
+  <p class="small mt20 frag">Also on the list: malpresentation, APH or threatened abortion, pre-eclampsia, anaemia, twins or hydramnios, previous stillbirth or manual removal of placenta, medical diseases, and infertility treatment.</p>
+  <aside class="notes"><p>0:33–0:39. Park's 14 high-risk categories: elderly primi (30 years and over); short-statured primi (140 cm and below); malpresentations; antepartum haemorrhage, threatened abortion; pre-eclampsia and eclampsia; anaemia; twins, hydramnios; previous stillbirth, intrauterine death, manual removal of placenta; elderly grandmultiparas; prolonged pregnancy ("14 days after expected date of delivery"); previous caesarean or instrumental delivery; pregnancy with general diseases (cardiovascular, kidney, diabetes, tuberculosis, liver disease, malaria, convulsions, asthma, HIV, RTI, STI); treatment for infertility; three or more spontaneous consecutive abortions. Institutional care is recommended for all high-risk cases. The programme now marks high-risk pregnancies on the MCP card and tracks them; see F17 for PMSMA.</p></aside>
+</section>
+
+<section data-title="Antenatal Check" data-tab="Move the Sliders" data-src="Park 27e, Ch 9: Antenatal check-up (blood pressure, weight, oedema); WHO and Anaemia Mukt Bharat (anaemia grades in pregnancy)">
+  <h2 class="xs">Screening at the <em>Antenatal Visit</em></h2>
+  <div class="cols c2 g28 top">
+    <div>
+      <div class="ctl k"><label for="aS">Systolic BP <b id="aSv"></b></label><input type="range" id="aS" min="90" max="180" step="2" value="118"></div>
+      <div class="ctl k"><label for="aD">Diastolic BP <b id="aDv"></b></label><input type="range" id="aD" min="50" max="120" step="2" value="76"></div>
+      <div class="ctl k"><label for="aH">Haemoglobin <b id="aHv"></b></label><input type="range" id="aH" min="5" max="14" step="0.1" value="10.4"></div>
+      <div class="ctl k"><label for="aW">Weight gain last month <b id="aWv"></b></label><input type="range" id="aW" min="0" max="4" step="0.5" value="1"></div>
+    </div>
+    <div id="aOut"></div>
+  </div>
+  <aside class="notes"><p>0:39–0:45. Park: hypertension in pregnancy is diagnosed when "two consecutive readings taken four hours or more apart" show 140 systolic and/or 90 diastolic or more. After the first trimester a woman gains "around 2 kg every month"; "An inadequate dietary intake can be suspected if the woman gains less than 2 kg per month." Oedema of the face, hands, abdominal wall or vulva is abnormal. Anaemia grades in pregnancy (WHO, used by Anaemia Mukt Bharat): mild 10.0–10.9 g/dL, moderate 7.0–9.9, severe below 7. Park's other routine checks: pallor, pulse, respiratory rate, breast examination, fundal height, foetal heart, and urine for albumin and sugar.</p></aside>
+</section>
+
+<section data-title="At-Risk Infants" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Identification of at-risk infants">
+  <h2 class="xs">Which Babies Need <em>Extra Visits</em>?</h2>
+  <div class="cols c3 g20">
+    <button class="reveal"><span class="q">Born at 2.1 kg</span><span class="a"><b>At risk: birth weight below 2.5 kg</b></span></button>
+    <button class="reveal"><span class="q">One of twins</span><span class="a"><b>At risk: twins</b></span></button>
+    <button class="reveal"><span class="q">Fifth child in the family</span><span class="a"><b>At risk: birth order 5 or more</b></span></button>
+    <button class="reveal"><span class="q">Fed on a bottle from week 2</span><span class="a"><b>At risk: artificial feeding</b></span></button>
+    <button class="reveal"><span class="q">Same weight for three months</span><span class="a"><b>At risk: no weight gain in 3 successive months</b></span></button>
+    <button class="reveal"><span class="q">Mother works away all day</span><span class="a"><b>At risk: working mother or one parent</b></span></button>
+  </div>
+  <p class="small mt20 frag">Also at risk: weight below 70% of expected (II and III degree malnutrition), and children with PEM or diarrhoea.</p>
+  <aside class="notes"><p>0:45–0:49. Park: it is "necessary to identify particularly those 'at-risk' and give them special intensive care, because it is these 'at-risk' babies that contribute so largely to perinatal, neonatal and infant mortality." The eight criteria: birth weight less than 2.5 kg; twins; birth order 5 and more; artificial feeding; weight below 70 per cent of expected; failure to gain weight during three successive months; children with PEM or diarrhoea; working mother or one parent.</p></aside>
+</section>
+
+<section data-title="Life Course" data-src="Park 27e, Ch 9: Antenatal care; MoHFW HBNC (2014), HBYC (2018) and GDM (2018) guidelines; RBSK">
+  <h2 class="xs">Screening Across the <em>Life Course</em></h2>
+  <table class="t" style="font-size:25px">
+    <tr><th>Stage</th><th>Who</th><th>What is checked</th></tr>
+    <tr><td>Pregnancy</td><td>ANM, medical officer</td><td>BP, weight, Hb, urine; blood group, syphilis, HIV, hepatitis B; 75 g glucose test for diabetes</td></tr>
+    <tr class="frag"><td>Birth</td><td>Staff nurse, doctor</td><td>Weight, Apgar, visible birth defects, danger signs</td></tr>
+    <tr class="frag"><td>Newborn at home</td><td>ASHA</td><td>Visits on days 3, 7, 14, 21, 28 and 42: weight, feeding, danger signs</td></tr>
+    <tr class="frag"><td>Young child</td><td>ASHA, AWW</td><td>Home visits at 3, 6, 9, 12 and 15 months; growth on the MCP card</td></tr>
+    <tr class="frag"><td>0–18 years</td><td>RBSK mobile team</td><td>Four Ds: defects at birth, diseases, deficiencies, developmental delays</td></tr>
+  </table>
+  <aside class="notes"><p>0:49–0:53. Home-based newborn care: six visits after an institutional delivery (days 3, 7, 14, 21, 28 and 42) and seven after a home delivery (adding day 1). Home-based care for young children adds quarterly ASHA visits from 3 to 15 months. The MoHFW GDM guideline uses a single 75 g oral glucose test, fasting or not, with 2-hour plasma glucose of 140 mg/dL or more as diagnostic, at the first visit and again at 24–28 weeks. Laboratory tests at the sub-centre and PHC follow Park's list. RBSK is taught in F14.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 9 and SRS">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="3"><p style="font-size:29px">Which is NOT on the high-risk list?</p>
+      <button class="opt">First pregnancy at 31</button>
+      <button class="opt">First pregnancy, height 139 cm</button>
+      <button class="opt">15 days past the due date</button>
+      <button class="opt">Second pregnancy, 3 years after a normal delivery</button>
+      <p class="fb" data-fb="A well-spaced second pregnancy after a normal delivery gets routine care."></p></div>
+    <div class="mcq" data-ans="1"><p style="font-size:29px">A district has 30,000 births a year. At MMR 88, about how many maternal deaths?</p>
+      <button class="opt">3</button>
+      <button class="opt">26</button>
+      <button class="opt">88</button>
+      <button class="opt">264</button>
+      <p class="fb" data-fb="30,000 × 88 ÷ 100,000 = about 26."></p></div>
+  </div>
+  <aside class="notes"><p>0:53–0:56. MMR is per 100,000 live births, which is the commonest slip in the second question.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>India now: <b>MMR 88</b>, <b>IMR 25</b>, NMR 19, U5MR 29. Newborn deaths are the hard core.</li>
+    <li>RMNCH+A: one <b>continuum</b> from adolescence to childhood, five pillars.</li>
+    <li>Coverage rose in NFHS-6, but <b>exclusive breastfeeding fell</b>, and rural gaps remain.</li>
+    <li>The <b>risk approach</b>: care for all, skilled care for those at high risk.</li>
+    <li>Know the <b>high-risk mothers</b> and <b>at-risk infants</b>, and screen at every contact.</li>
+  </ol>
+  <aside class="notes"><p>0:56–1:00. Ask each student to name one high-risk mother and one at-risk infant from the last field visit.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i),f=x=>Math.round(x).toLocaleString('en-IN');
+function B(){const n=+$('bN').value;$('bNv').textContent=f(n);$('bM').textContent=f(n*88/1e5);$('bNn').textContent=f(n*19/1e3);$('bI').textContent=f(n*25/1e3);$('bU').textContent=f(n*29/1e3);
+$('bTxt').innerHTML='About <b>'+f(n/18.4*1000/1e5)+' lakh</b> people produce this many births at CBR 18.4. National rates; rural newborn deaths run higher (NMR 21 against 13 in towns).';}
+$('bN').addEventListener('input',B);B();
+const PI=['Spacing methods and postpartum IUCD; home delivery of contraceptives; no-scalpel vasectomy; safe abortion; care for RTIs and STIs.',
+'Early registration and at least 4 antenatal visits; IFA for 180 days; high-risk pregnancies found and tracked; institutional delivery (JSY, JSSK); postnatal checks within 48 hours.',
+'Essential newborn care and resuscitation; breastfeeding within an hour and exclusive for 6 months; home-based newborn care; special newborn care units; kangaroo mother care.',
+'Full immunisation; ORS and zinc for diarrhoea; infant and young child feeding and growth monitoring; vitamin A; RBSK screening.',
+'Weekly IFA; adolescent-friendly health clinics; menstrual hygiene; counselling on nutrition, sexual and reproductive health and mental health.'];
+$('pil').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('pil').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('pilTxt').innerHTML='<b>'+b.textContent+':</b> '+PI[+b.dataset.p];}));$('pilTxt').innerHTML='<b>Reproductive:</b> '+PI[0];
+const UR=[['Neonatal mortality (per 1000)',13,21,25],['4 or more ANC visits (%)',75.8,61.4,100],['IFA for 180+ days (%)',49.2,33.7,100],['Institutional births (%)',95.2,89.0,100],['Children stunted (%)',23.9,30.9,100],['Women 20–24 married before 18 (%)',11.4,23.3,100],['Total fertility rate',1.6,2.1,3]];
+let h='';UR.forEach(r=>{h+='<div>'+r[0]+'</div><div class="bb"><div style="width:'+(r[1]/r[3]*100)+'%;background:var(--teal)">'+r[1]+'</div><div style="width:'+(r[2]/r[3]*100)+'%;background:var(--amber)">'+r[2]+'</div></div>';});$('ur').innerHTML=h;
+$('hr').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');}));
+function A(){const s=+$('aS').value,d=+$('aD').value,hb=+$('aH').value,w=+$('aW').value;$('aSv').textContent=s+' mm Hg';$('aDv').textContent=d+' mm Hg';$('aHv').textContent=hb.toFixed(1)+' g/dL';$('aWv').textContent=w+' kg';
+const o=[];if(s>=140||d>=90)o.push(['w','<b>Raised BP.</b> Recheck after 4 hours; if still 140/90 or more, it is hypertension: test urine albumin, refer to the medical officer.']);else o.push(['','BP normal.']);
+if(hb<7)o.push(['w','<b>Severe anaemia</b> (below 7 g/dL): refer for treatment at a higher facility now.']);else if(hb<10)o.push(['w','<b>Moderate anaemia</b> (7.0–9.9 g/dL): treatment dose of iron, recheck Hb.']);else if(hb<11)o.push(['w','<b>Mild anaemia</b> (10.0–10.9 g/dL): treatment dose of iron, diet advice.']);else o.push(['','Hb normal (11 g/dL or more): prophylactic IFA.']);
+if(w<2)o.push(['w','<b>Gain under 2 kg a month</b> after the first trimester: suspect inadequate diet; supplementary nutrition and counselling.']);else o.push(['','Weight gain on track.']);
+$('aOut').innerHTML=o.map(x=>'<p class="flag'+(x[0]?' w':'')+'">'+x[1]+'</p>').join('');}
+['aS','aD','aH','aW'].forEach(i=>$(i).addEventListener('input',A));A();})();
+</script>

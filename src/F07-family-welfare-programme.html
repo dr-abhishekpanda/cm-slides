@@ -1,0 +1,287 @@
+<!--meta
+{"short":"Family Welfare Programme","part":"Demography, Family Planning and RMNCH+A","title":"The Family Welfare <em>Programme</em>: Organisation and Operations","sub":"From Targets to Needs; Who Delivers What, Where; Fixed-Day Services; ASHA Schemes; Compensation and Indemnity; Safe Abortion under the MTP Act",
+"codes":["CM 10.7"],
+"desc":"One-hour interactive lecture on how the family welfare programme runs: the shift from targets to community needs assessment; the organisation from the Centre to the village; which method is given by whom and where; fixed-day static services with a session calendar; home delivery of contraceptives with an ASHA's-bag calculator; ensuring spacing at birth; the sterilisation compensation scheme; the Family Planning Indemnity Scheme and quality assurance committees; and safe abortion under the MTP Act with a gestation slider, the 2021 categories and the changes since 1971.",
+"notes":"60-minute plan: four questions 3 min, targets to needs 5, organisation 5, method and level 4, fixed-day services 4, home delivery 4, spacing schemes 4, compensation 4, indemnity 5, MTP gestation slider 6, who qualifies 5, 1971 and 2021 4, check and close 7.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M80 120 H480 L280 466 Z' fill='none' stroke='#0C5E4E' stroke-width='22' stroke-linejoin='round'/><path d='M170 172 H390 L280 362 Z' fill='#BE651F'/><circle cx='280' cy='236' r='16' fill='#F4F5F1'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (delivery system; Table 24; new initiatives; community needs assessment approach; incentives, Table 25; indemnity scheme; postpartum programme; abortion and the MTP Act).",
+"Ministry of Health and Family Welfare, Family Planning Division. <i>Standards and Quality Assurance in Sterilization Services</i>. New Delhi: Government of India; November 2014 (sections 1.1, 8.3 and 8.6).",
+"The Medical Termination of Pregnancy (Amendment) Act, 2021 (No. 8 of 2021). <i>Gazette of India, Extraordinary</i>, Part II, Section 1; 25 March 2021.",
+"Ministry of Health and Family Welfare. The Medical Termination of Pregnancy (Amendment) Rules, 2021. G.S.R. 730(E). <i>Gazette of India, Extraordinary</i>, Part II, Section 3(i); 12 October 2021.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.lad{display:flex;flex-direction:column;gap:10px}
+.lad button{font:inherit;font-size:25px;font-weight:600;text-align:left;padding:12px 18px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer}
+.lad button.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:640px}
+.cal span{display:flex;align-items:center;justify-content:center;height:56px;border-radius:10px;background:#fff;border:2px solid var(--teal-tint);font-family:var(--font-mono,'IBM Plex Mono'),monospace;font-size:19px;color:var(--ink-soft)}
+.cal span.h{font-size:16px;border:none;background:none;height:30px;text-transform:uppercase;letter-spacing:.06em}
+.cal span.on{background:var(--amber);border-color:var(--amber);color:#fff;font-weight:600}
+.cbar{display:flex;height:74px;border-radius:12px;overflow:hidden;margin:10px 0 8px}
+.cbar div{display:flex;align-items:center;justify-content:center;color:#fff;font-weight:600;font-size:22px;white-space:nowrap;transition:width .4s}
+.seg{display:flex;gap:10px;flex-wrap:wrap}
+.lo .reveal{min-height:150px}
+.lvl{display:flex;gap:10px;margin-top:26px}
+.lvl span{flex:1;text-align:center;padding:18px 8px;border-radius:12px;font-weight:600;font-size:22px;background:#fff;border:2px dashed var(--teal-tint);color:#9AA59F}
+.lvl span.on{background:var(--teal);border:2px solid var(--teal);color:#fff}
+</style>
+
+<section data-title="Four Questions" data-run="Opening Case" data-tab="Tap to Reveal" data-src="Teaching case">
+  <h2 class="s">Four Questions From <em>One Couple</em></h2>
+  <p class="lede" style="max-width:1300px">Meena, 27, has two children. She and her husband want no more. They ask their ASHA four questions.</p>
+  <div class="cols c2 g20 mt20 lo">
+    <button class="reveal"><span class="q">"Who does the operation, and when?"</span><span class="a"><b>A trained, empanelled doctor, on fixed days at the district hospital, CHC or PHC</b></span></button>
+    <button class="reveal"><span class="q">"Do we have to pay?"</span><span class="a"><b>No. The service is free, and the acceptor receives a one-time compensation</b></span></button>
+    <button class="reveal"><span class="q">"What if it fails, or something goes wrong?"</span><span class="a"><b>The Family Planning Indemnity Scheme pays the client, and covers the doctor too</b></span></button>
+    <button class="reveal"><span class="q">"Could my husband have it instead?"</span><span class="a"><b>Yes. No-scalpel vasectomy is simpler, and men receive a larger compensation</b></span></button>
+  </div>
+  <aside class="notes"><p>0:00–0:03. Let the class answer before each reveal. Each question opens one part of the lecture: the delivery system, compensation, indemnity and quality assurance. Point out that the questions are practical; the programme is judged by how well it answers them, not by the number of operations.</p></aside>
+</section>
+
+<section data-title="Targets to Needs" data-tab="Before or After 1996" data-src="Park 27e, Ch 8: Delivery system; community needs assessment approach">
+  <h2 class="xs">From Targets to <em>Needs</em></h2>
+  <div class="seg"><button class="btn sm solid" data-era="0">Until 1996: Targets</button><button class="btn sm" data-era="1">Since April 1996: Needs</button></div>
+  <div class="cols c2 g28 mt20 top">
+    <div class="panel tl" id="eraTxt" style="font-size:25px;min-height:300px"></div>
+    <div>
+      <blockquote class="clip sm"><p style="font-size:27px">"The current policy is to promote family planning on the basis of voluntary and informed acceptance with full community participation."</p></blockquote>
+      <p class="small mt20">Two shifts in delivery: more emphasis on <b>spacing</b> methods beside terminal ones, and services taken to every <b>doorstep</b>.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:03–0:08. Park lists the drawbacks of method-wise targets: "the user preference was not reflected in the targets", and "the quality of the services became secondary". One district in each of 18 states was made target free in 1995–96, and method-wise targets were given up from April 1996. Park adds: "This does not mean a licence to do no work. The population goals remain the same as before." The target-free manual was later renamed the Community Needs Assessment Approach manual because health workers found the calculations hard. Ask: what would an ANM's year look like under each approach?</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Who Delivers What, Where">
+  <div class="big-n">2</div>
+  <h2>Who Delivers<br><em>What, Where</em></h2>
+  <p>A centrally sponsored programme, run by the states, delivered at the doorstep.</p>
+  <aside class="notes"><p>0:08.</p></aside>
+</section>
+
+<section data-title="Organisation" data-tab="Tap a Level" data-src="Park 27e, Ch 8: Delivery system. MoHFW Standards and Quality Assurance in Sterilization Services (2014), section 8.3">
+  <h2 class="xs">The Ladder, From the <em>Centre</em> to the <em>Village</em></h2>
+  <div class="cols c46 g28 top">
+    <div class="lad" id="lad">
+      <button class="on" data-l="0">Centre</button><button data-l="1">State</button><button data-l="2">District</button>
+      <button data-l="3">CHC</button><button data-l="4">PHC and Sub-centre</button><button data-l="5">Village</button>
+    </div>
+    <div class="panel tl" id="ladTxt" style="font-size:28px;min-height:420px"></div>
+  </div>
+  <aside class="notes"><p>0:09–0:14. Park: "The Family Welfare Programme is a centrally sponsored scheme, and the states receive 100 per cent assistance from the central government." A separate Department of Family Welfare was created in the Union Ministry in 1966. Regional Offices for Health and Family Welfare, formed in 1979, maintain liaison with the states. The district bureau has three divisions: administration (District Family Welfare Officer), mass education and media, and evaluation (a statistical officer). Park calls the sub-centres the "main thrust of the programme", and ASHAs, with trained dais and village health guides, "the lynchpins of the family planning delivery system in India". Quality Assurance Committees were formed after the Supreme Court's order in Ramakant Rai vs Union of India (2005). [INSERT: the names of your district's DQAC chairperson and member secretary]</p></aside>
+</section>
+
+<section data-title="Method and Level" data-tab="Choose a Method" data-src="Park 27e, Ch 8, Table 24: Family planning services in public health sector">
+  <h2 class="xs">Which Method, Which <em>Level</em>?</h2>
+  <div class="form"><label>Method <select id="mSel">
+    <option value="0">Copper IUCD (380A or 375)</option><option value="1">Pills, condoms, emergency pill</option><option value="2">Injectable MPA (Antara)</option>
+    <option value="3">Minilap tubectomy</option><option value="4">Laparoscopic sterilisation</option><option value="5">No-scalpel vasectomy</option></select></label></div>
+  <div class="lvl" id="lvl"><span>Doorstep</span><span>Sub-centre</span><span>PHC</span><span>CHC</span><span>District hospital</span><span>Medical college</span></div>
+  <div class="cols c2 g28 mt30">
+    <div><span class="kicker">Who Provides</span><div id="mWho" style="font-size:32px;font-weight:600;color:var(--teal);margin-top:6px"></div></div>
+    <div><span class="kicker">Where</span><div id="mWhere" style="font-size:32px;font-weight:600;color:var(--teal);margin-top:6px"></div></div>
+  </div>
+  <p class="small mt20" id="mHow"></p>
+  <aside class="notes"><p>0:14–0:18. The mapping follows Park's Table 24. For injectable MPA the table reads "Medical colleges and district hospitals (in MPV districts at all levels upto sub-centres)"; check how far your state has extended it. The 2014 sterilisation standards allow an MBBS doctor who already performs minilap to be trained and empanelled for laparoscopic sterilisation, so "specialist" in Park's table is the usual, not the only, provider.</p></aside>
+</section>
+
+<section data-title="Fixed-Day Services" data-tab="Choose a Facility" data-src="Park 27e, Ch 8: Fixed Day Static Services">
+  <h2 class="xs">Fixed-Day Static <em>Services</em></h2>
+  <div class="cols c55 g28 top">
+    <div>
+      <div class="form"><label>Facility <select id="fSel"><option value="0">District hospital</option><option value="1">Sub-district hospital</option><option value="2">CHC or block PHC</option><option value="3">24×7 PHC or PHC</option></select></label></div>
+      <div class="big-num mt20" id="fN"></div>
+      <p id="fT" style="font-size:25px"></p>
+      <p class="small mt20">In states with high unmet need for limiting methods, camps continue until fixed-day services work well.</p>
+    </div>
+    <div class="cal" id="cal"></div>
+  </div>
+  <aside class="notes"><p>0:18–0:22. Park: the Government of India promotes the Fixed Day Static Services approach "with the aim of increasing access" to sterilisation; frequency is twice a week at the district hospital, weekly at the sub-district hospital, fortnightly at the CHC or block PHC and monthly at the 24×7 PHC or PHC. The calendar shows a sample month; the actual days are set in the district plan. Ask: why might a fixed day reach more women than a camp? (Predictable, the same standards every time, no crowding.) [INSERT: your district's fixed-day calendar]</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Bringing It Home">
+  <div class="big-n">3</div>
+  <h2>Bringing It<br><em>Home</em></h2>
+  <p>The ASHA carries the basket to the door, and counsels at the right moments.</p>
+  <aside class="notes"><p>0:22.</p></aside>
+</section>
+
+<section data-title="Home Delivery" data-tab="Fill Her Bag" data-src="Park 27e, Ch 8: New initiatives, Home Delivery of Contraceptives">
+  <h2 class="xs">Home Delivery of Contraceptives: <em>The ASHA's Bag</em></h2>
+  <div class="cols c2 g28 top">
+    <div>
+      <div class="ctl k"><label for="hC">Packs of 3 condoms <b id="hCv"></b></label><input type="range" id="hC" min="0" max="40" value="12"></div>
+      <div class="ctl k"><label for="hP">Cycles of oral pills <b id="hPv"></b></label><input type="range" id="hP" min="0" max="40" value="8"></div>
+      <div class="ctl k"><label for="hE">Emergency pills <b id="hEv"></b></label><input type="range" id="hE" min="0" max="10" value="2"></div>
+      <p class="small mt20">She charges ₹1 per pack of 3 condoms, ₹1 per cycle of pills and ₹2 per emergency pill, "for her effort".</p>
+    </div>
+    <div class="panel tl" style="text-align:center"><span class="kicker">She Collects This Month</span><div class="big-num" id="hTot"></div><p id="hNote" style="font-size:23px;margin-top:8px"></p></div>
+  </div>
+  <aside class="notes"><p>0:23–0:27. Park: the scheme uses ASHAs "to deliver contraceptives at the doorstep of beneficiaries". It began in 233 pilot districts of 17 states on 11 July 2011 and was extended to the whole country from 17 December 2012. The charge is nominal: Rs 1 for a pack of 3 condoms, Rs 1 for a cycle of oral pills and Rs 2 for one emergency pill. Ask the class what else the ASHA gains from these visits: contact with every eligible couple, a chance to spot unmet need, early pregnancy detection.</p></aside>
+</section>
+
+<section data-title="Spacing Schemes" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Ensuring spacing at birth; pregnancy testing kits; postpartum programme">
+  <h2 class="xs">Counselling at the <em>Right Moment</em></h2>
+  <div class="cols c2 g20 lo">
+    <button class="reveal"><span class="q">Newly married; they want to wait</span><span class="a"><b>ASHA receives ₹500 if the first birth comes at least 2 years after marriage</b></span></button>
+    <button class="reveal"><span class="q">One child, born last year</span><span class="a"><b>ASHA receives ₹500 for a gap of 3 years after the first birth</b></span></button>
+    <button class="reveal"><span class="q">Two children; the couple chooses sterilisation</span><span class="a"><b>ASHA receives ₹1,000 when they adopt a permanent method after up to 2 children</b></span></button>
+    <button class="reveal"><span class="q">A missed period, and she is unsure</span><span class="a"><b>Nischay pregnancy test kit, with the ASHA and at the sub-centre, since 2008</b></span></button>
+  </div>
+  <div class="panel am mt20 frag" style="font-size:24px">After delivery she is "of proven fertility", and "generally more receptive" to a method: offer postpartum IUCD or sterilisation before discharge.</div>
+  <aside class="notes"><p>0:27–0:31. Ensuring Spacing at Birth (ESB) pays the ASHA, not the couple; Park lists it as operational in 18 states (high-focus, north-eastern, Gujarat and Haryana). Check whether your state still runs it and at what rates. The postpartum quote is Park's rationale for the All India Hospital Postpartum Programme (1969): women who have recently delivered "are of proven fertility, and are at risk to become pregnant again rapidly", and "during the lying-in period, they are generally more receptive to adopt one or the other family planning method". Dedicated family planning counsellors at district hospitals support postpartum choices.</p></aside>
+</section>
+
+<section class="section" data-title="Part 4: When Things Go Wrong">
+  <div class="big-n">4</div>
+  <h2>When Things<br><em>Go Wrong</em></h2>
+  <p>Compensation for the acceptor, cover for failures, deaths and complications, and indemnity for the doctor.</p>
+  <aside class="notes"><p>0:31.</p></aside>
+</section>
+
+<section data-title="Compensation" data-tab="Choose an Operation" data-src="Park 27e, Ch 8, Table 25: Compensation scheme in public facilities (11 high-focus states)">
+  <h2 class="xs">Compensation, Not <em>Payment</em></h2>
+  <div class="seg"><button class="btn sm solid" data-op="0">Vasectomy</button><button class="btn sm" data-op="1">Tubectomy</button><button class="btn sm" data-op="2">Postpartum sterilisation</button></div>
+  <div class="cbar" id="cBar"><div id="cA" style="background:var(--teal)"></div><div id="cM" style="background:var(--amber)"></div><div id="cO" style="background:#8A958F"></div></div>
+  <p id="cTxt" style="font-size:26px"></p>
+  <p class="small mt20">Public facilities in the 11 high-focus states. Teal: acceptor; amber: ASHA or health worker; grey: others. Amounts differ in other states and in Mission Parivar Vikas districts.</p>
+  <aside class="notes"><p>0:32–0:35. Park: financial compensation for sterilisation acceptors "was first introduced in 1966"; acceptors now "receive a one-time payment". The 11 high-focus states in Park's Table 25 are Uttar Pradesh, Bihar, Madhya Pradesh, Rajasthan, Chhattisgarh, Jharkhand, Odisha, Uttarakhand, Assam, Haryana and Gujarat. Vasectomy carries the larger amount, a nudge towards the simpler operation. Park also lists older incentives: a special increment for government employees after sterilisation, and Green Cards for acceptors after two children. [INSERT: current amounts in your state, from the latest state PIP or circular]</p></aside>
+</section>
+
+<section data-title="Indemnity" data-tab="Which Claim?" data-src="MoHFW Standards and Quality Assurance in Sterilization Services (2014), sections 8.3 and 8.6; Park 27e, Ch 8">
+  <h2 class="xs">Family Planning <em>Indemnity Scheme</em>: Which Claim?</h2>
+  <div class="cols c3 g20">
+    <button class="reveal"><span class="q">Dies on the second day after discharge</span><span class="a"><b>IA: death in hospital or within 7 days, ₹2 lakh</b></span></button>
+    <button class="reveal"><span class="q">Dies on day 20, of sepsis from the wound</span><span class="a"><b>IB: death within 8–30 days, ₹50,000</b></span></button>
+    <button class="reveal"><span class="q">Pregnant 8 months after tubectomy</span><span class="a"><b>IC: failure of sterilisation, ₹30,000</b></span></button>
+    <button class="reveal"><span class="q">Readmitted with a wound abscess</span><span class="a"><b>ID: actual cost of treatment, up to ₹25,000</b></span></button>
+    <button class="reveal"><span class="q">The surgeon is sued</span><span class="a"><b>II: indemnity up to ₹2 lakh per claim, not more than 4 a year</b></span></button>
+    <div class="panel tl" style="font-size:24px"><b>Claim within 90 days</b>, through the District Quality Assurance Committee, chaired by the District Collector.</div>
+  </div>
+  <p class="small mt20 frag">Amounts as listed in the 2014 sterilisation standards. A death is reported to the state committee within 24 hours, and audited within a month.</p>
+  <aside class="notes"><p>0:35–0:40. The scheme indemnifies all clients of sterilisation, and the doctors and health facilities, in public and accredited private or NGO facilities (2014 Standards, section 8.6). From 1 April 2013 the states process and pay claims themselves, and the scheme was renamed the Family Planning Indemnity Scheme (Park). Complications are covered for treatment in hospital and up to 60 days after discharge. A five-member District Family Planning Indemnity Subcommittee within the DQAC processes claims. The amounts were revised after 2014: [INSERT: current FPIS amounts from the latest MoHFW FPIS manual or your state order]. Remind students that every claim also needs the signed consent form, which is why counselling and consent are part of quality.</p></aside>
+</section>
+
+<section class="section" data-title="Part 5: Safe Abortion">
+  <div class="big-n">5</div>
+  <h2>Safe<br><em>Abortion</em></h2>
+  <p>The MTP Act, 1971, as amended in 2021: who, when, where, and with what privacy.</p>
+  <aside class="notes"><p>0:40.</p></aside>
+</section>
+
+<section data-title="MTP by Gestation" data-tab="Move the Slider" data-src="MTP (Amendment) Act, 2021, section 3; MTP (Amendment) Rules, 2021, rules 3A, 3B and 4A">
+  <h2 class="xs">How Many Weeks? Who <em>Decides</em>?</h2>
+  <svg viewBox="0 0 1300 120" style="width:1300px;height:120px" aria-label="Gestation bands under the MTP Act as amended in 2021">
+<rect id="g0" x="0" y="10" width="351" height="64" rx="10" fill="#0C5E4E"/><rect id="g1" x="355" y="10" width="112" height="64" rx="10" fill="#2E7D6B"/><rect id="g2" x="471" y="10" width="307" height="64" rx="10" fill="#5E9E8E"/><rect id="g3" x="782" y="10" width="152" height="64" rx="10" fill="#BE651F"/><rect id="g4" x="938" y="10" width="362" height="64" rx="10" fill="#8A4614"/>
+<g font-family="IBM Plex Sans" font-weight="600" font-size="21" fill="#fff" text-anchor="middle"><text x="175" y="49">Up to 9 weeks</text><text x="411" y="49">9–12</text><text x="624" y="49">12–20 weeks</text><text x="858" y="49">20–24</text><text x="1119" y="49">Beyond 24 weeks</text></g>
+<path id="gMk" d="M-14 112 L0 90 L14 112 Z" fill="#15201B"/></svg>
+  <div class="ctl" style="max-width:900px"><label for="gW">Weeks of pregnancy <b id="gWv"></b></label><input type="range" id="gW" min="5" max="30" value="8"></div>
+  <p id="gT" style="font-size:26px;min-height:120px;margin-top:6px"></p>
+  <p class="small frag">At every stage: a government hospital or an approved place, and her own consent; a guardian consents in writing only if she is under 18 or mentally ill.</p>
+  <aside class="notes"><p>0:41–0:47. Section 3(2) as amended: up to twenty weeks, the opinion of one registered medical practitioner; beyond twenty and up to twenty-four weeks, "in case of such category of woman as may be prescribed", not less than two. The opinion must be that continuing the pregnancy risks the woman's life or "grave injury to her physical or mental health", or that there is "a substantial risk" of serious abnormality in the child. Under section 3(2B) the length of pregnancy does not limit termination for "substantial foetal abnormalities diagnosed by a Medical Board". Rule 3A gives the Board three days to give its opinion and asks that the procedure be done within five days of the request. Rule 4A sets which practitioners may act at each stage; medical methods are allowed up to nine weeks (raised from seven). Written consent of the guardian is needed if the woman is under 18 or mentally ill. Park: the risk of death is "7 times higher" for women who wait until the second trimester.</p></aside>
+</section>
+
+<section data-title="Who Qualifies" data-tab="Tap to Reveal" data-src="MTP (Amendment) Rules, 2021, rule 3B; MTP (Amendment) Act, 2021, section 3, Explanation 1; Park 27e, Ch 8 (Supreme Court, 2022)">
+  <h2 class="xs">At 22 Weeks, Who <em>Qualifies</em>?</h2>
+  <div class="cols c3 g20">
+    <button class="reveal"><span class="q">A 16-year-old girl</span><span class="a"><b>Yes: minors are a listed category</b></span></button>
+    <button class="reveal"><span class="q">A married woman whose IUD failed</span><span class="a"><b>No: contraceptive failure counts only up to 20 weeks</b></span></button>
+    <button class="reveal"><span class="q">A woman widowed during this pregnancy</span><span class="a"><b>Yes: change of marital status</b></span></button>
+    <button class="reveal"><span class="q">An unmarried woman whose partner left her</span><span class="a"><b>Yes: the Supreme Court extended the rule to her in 2022</b></span></button>
+    <button class="reveal"><span class="q">A survivor of rape</span><span class="a"><b>Yes: survivors of sexual assault, rape or incest</b></span></button>
+    <button class="reveal"><span class="q">A woman displaced by a flood</span><span class="a"><b>Yes: humanitarian settings, disasters, emergencies</b></span></button>
+  </div>
+  <p class="small mt20 frag">The other listed categories: women with major physical disability, women with mental illness, and foetal malformation with substantial risk.</p>
+  <aside class="notes"><p>0:47–0:52. Rule 3B lists seven categories: "(a) survivors of sexual assault or rape or incest; (b) minors; (c) change of marital status during the ongoing pregnancy (widowhood and divorce); (d) women with physical disabilities [major disability as per criteria laid down under the Rights of Persons with Disabilities Act, 2016]; (e) mentally ill women including mental retardation; (f) the foetal malformation that has substantial risk of being incompatible with life or if the child is born it may suffer from such physical or mental abnormalities to be seriously handicapped; and (g) women with pregnancy in humanitarian settings or disaster or emergency situations as may be declared by the Government." Explanation 1 (contraceptive failure) applies to clause (a), that is, up to 20 weeks. Park notes the Supreme Court's 2022 ruling that rule 3B "must also extend to unmarried women who experience a change in their relationship". Note that a minor's case also triggers POCSO reporting duties; discuss with care.</p></aside>
+</section>
+
+<section data-title="1971 and 2021" data-src="Park 27e, Ch 8: The MTP Act 1971; MTP (Amendment) Act, 2021, sections 3 and 5A; MTP (Amendment) Rules, 2021">
+  <h2 class="xs">What Changed in <em>2021</em></h2>
+  <table class="t" style="font-size:23px">
+    <tr><th></th><th>MTP Act, 1971</th><th>As amended, 2021</th></tr>
+    <tr><td>Upper limit</td><td>20 weeks</td><td>24 weeks for listed categories; none for substantial foetal abnormalities</td></tr>
+    <tr><td>Opinions needed</td><td>One doctor up to 12 weeks; two from 12 to 20</td><td>One doctor up to 20 weeks; two from 20 to 24; a Medical Board beyond</td></tr>
+    <tr><td>Contraceptive failure</td><td>"any married woman or her husband"</td><td>"any woman or her partner"</td></tr>
+    <tr><td>Privacy</td><td>Kept confidential</td><td>Section 5A: revealing her identity is punishable with up to one year in prison, a fine, or both</td></tr>
+  </table>
+  <p class="small mt20 frag">Comprehensive abortion care: manual vacuum aspiration at all CHCs and at least half of the PHCs strengthened for 24-hour delivery, full services at every FRU, and the offer of a contraceptive method.</p>
+  <aside class="notes"><p>0:52–0:55. The Act came into force from 24 September 2021; the rules were notified on 12 October 2021. Park on the 1971 contraceptive-failure clause: "This condition is a unique feature of the Indian law and virtually allows abortion on request". Section 5A(1): "No registered medical practitioner shall reveal the name and other particulars of a woman whose pregnancy has been terminated under this Act except to a person authorised by any law for the time being in force." Park cites an ICMR study: legal abortions at 6.1 and unsafe abortions at 13.5 per 1000 pregnancies. The facility strategy for safe abortion is from Park's account of the 2003 amendment, which moved approval of MTP centres from the state to the district.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on the MTP (Amendment) Act, 2021 and the 2014 sterilisation standards">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="1"><p style="font-size:29px">A termination at 22 weeks needs:</p>
+      <button class="opt">One doctor's opinion, for any woman</button>
+      <button class="opt">Two doctors' opinions, for a listed category of woman</button>
+      <button class="opt">A Medical Board, for every woman</button>
+      <button class="opt">The husband's written consent</button>
+      <p class="fb" data-fb="Two registered medical practitioners, and only for the categories in rule 3B."></p></div>
+    <div class="mcq" data-ans="2"><p style="font-size:29px">A claim under the indemnity scheme must be filed within:</p>
+      <button class="opt">7 days of the event</button>
+      <button class="opt">30 days of the event</button>
+      <button class="opt">90 days of the event</button>
+      <button class="opt">One year of the event</button>
+      <p class="fb" data-fb="Within 90 days of the death, complication or failure."></p></div>
+  </div>
+  <aside class="notes"><p>0:55–0:57. Common errors: thinking the husband's consent is required (it is not, for an adult woman), and confusing the 7-day death window of claim IA with the claim deadline.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>Targets went in <b>1996</b>; the ANM now plans from the <b>community's needs</b>.</li>
+    <li>Sterilisation on <b>fixed days</b>: twice a week at the district hospital, monthly at the PHC.</li>
+    <li>The ASHA delivers pills, condoms and emergency pills <b>at the doorstep</b>.</li>
+    <li>Acceptors get <b>compensation</b>; failures, deaths and complications are covered by the <b>indemnity scheme</b>.</li>
+    <li>MTP: one doctor up to <b>20 weeks</b>, two up to <b>24</b> for listed women, a Medical Board beyond.</li>
+  </ol>
+  <aside class="notes"><p>0:57–1:00. Close with Meena's four questions and ask the class to answer them now, without the slides.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const ERA=['<b>Method-wise targets</b> came from above. Park: "the user preference was not reflected in the targets", and "the quality of the services became secondary". Achieving the target became an end in itself.',
+'<b>Community Needs Assessment:</b> at the start of the year the ANM consults families and the community, works out their needs and preferences, and plans her own workload. "This does not mean a licence to do no work."'];
+document.querySelectorAll('[data-era]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const k=+b.dataset.era;
+document.querySelectorAll('[data-era]').forEach(x=>x.classList.toggle('solid',x===b));$('eraTxt').innerHTML=ERA[k];}));$('eraTxt').innerHTML=ERA[0];
+const LAD=['<b>Ministry of Health and Family Welfare</b>, through its Family Planning Division: policy, funds (a centrally sponsored scheme), training, research and evaluation. The National Institute of Health and Family Welfare is the apex technical institute; regional offices link the Centre with the states.',
+'<b>State</b> Health and Family Welfare Directorate, with its family welfare bureau and the NHM state unit, runs the programme. The State Quality Assurance Committee, chaired by the health secretary, settles indemnity claims.',
+'<b>District Family Welfare Bureau</b>: administration, mass education and media, and evaluation. The District Quality Assurance Committee, chaired by the District Collector, checks standards and processes claims.',
+'<b>Community Health Centre</b>: specialists, laparoscopic sterilisation and safe abortion services; a referral centre for about four PHCs.',
+'<b>PHC</b>: medical officers trained in sterilisation, IUCD insertion and MTP. <b>Sub-centre</b>: the ANM and male health worker give spacing methods and IUCDs; "the main thrust of the programme".',
+'<b>ASHA</b> and anganwadi worker: home delivery of contraceptives, counselling of eligible couples, pregnancy test kits, and escort to the facility.'];
+$('lad').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('lad').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));$('ladTxt').innerHTML=LAD[+b.dataset.l];}));$('ladTxt').innerHTML=LAD[0];
+const MT=[['Trained and certified ANMs, LHVs, staff nurses, doctors','Sub-centre and above','On demand; interval, postpartum and post-abortion insertion.'],
+['Trained ASHAs, ANMs, LHVs, staff nurses, doctors','Doorstep, village, sub-centre and above','On demand and at Village Health and Nutrition Days.'],
+['Trained doctors, staff nurses, ANMs','Medical colleges and district hospitals; all levels in MPV districts','On demand; an injection every 3 months.'],
+['Trained and certified MBBS or specialist doctors','PHC and above','Fixed-day services, camps, compensation and indemnity.'],
+['Trained and certified specialists (OBG, general surgery)','Usually CHC and above','Fixed-day services, camps, compensation and indemnity.'],
+['Trained and certified MBBS or specialist doctors','PHC and above','Fixed-day services, camps; a larger compensation than for women.']];
+const LV=[1,0,4,2,3,2];
+function MS(){const k=+$('mSel').value,m=MT[k];$('lvl').querySelectorAll('span').forEach((x,i)=>x.classList.toggle('on',i>=LV[k]));$('mWho').textContent=m[0];$('mWhere').textContent=m[1];$('mHow').innerHTML='<b>How it reaches people:</b> '+m[2];}
+$('mSel').addEventListener('change',MS);$('mSel').addEventListener('click',e=>e.stopPropagation());MS();
+const FD=[[[1,4],'twice a week'],[[3],'once a week'],[[2],'once a fortnight'],[[4],'once a month']];
+function FS(){const k=+$('fSel').value,d=FD[k];let h='',n=0;['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(x=>h+='<span class="h">'+x+'</span>');
+for(let i=0;i<28;i++){const wd=i%7,wk=Math.floor(i/7);let on=d[0].includes(wd);if(k===2)on=on&&wk%2===0;if(k===3)on=on&&wk===1;if(on)n++;h+='<span'+(on?' class="on"':'')+'>'+(i+1)+'</span>';}
+$('cal').innerHTML=h;$('fN').textContent=n;$('fT').innerHTML='sessions in this 4-week month: sterilisation <b>'+d[1]+'</b>.';}
+$('fSel').addEventListener('change',FS);$('fSel').addEventListener('click',e=>e.stopPropagation());FS();
+function H(){const c=+$('hC').value,p=+$('hP').value,m=+$('hE').value;$('hCv').textContent=c;$('hPv').textContent=p;$('hEv').textContent=m;
+$('hTot').textContent='₹'+(c+p+2*m);$('hNote').innerHTML='<b>'+(3*c)+'</b> condoms, <b>'+p+'</b> cycles and <b>'+m+'</b> emergency pills reach couples who did not have to travel.';}
+['hC','hP','hE'].forEach(i=>$(i).addEventListener('input',H));H();
+const OP=[[2000,300,400,'Vasectomy'],[1400,200,400,'Tubectomy'],[2200,300,500,'Postpartum sterilisation']];
+function CO(k){const o=OP[k],t=o[0]+o[1]+o[2],W=v=>(v/3000*100)+'%';$('cA').style.width=W(o[0]);$('cM').style.width=W(o[1]);$('cO').style.width=W(o[2]);
+$('cA').textContent='₹'+o[0].toLocaleString('en-IN');$('cM').textContent='₹'+o[1];$('cO').textContent='₹'+o[2];
+$('cTxt').innerHTML=o[3]+': the acceptor receives <b>₹'+o[0].toLocaleString('en-IN')+'</b>, out of a package of <b>₹'+t.toLocaleString('en-IN')+'</b>.';}
+document.querySelectorAll('[data-op]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();document.querySelectorAll('[data-op]').forEach(x=>x.classList.toggle('solid',x===b));CO(+b.dataset.op);}));CO(0);
+const GX=[175,411,624,858,1119];
+function G(){const w=+$('gW').value;let k,t;
+if(w<=9){k=0;t='<b>One registered medical practitioner.</b> Medical methods (pills) or surgery. A doctor with 3 months of hospital OBG experience, or 10 supervised cases, may give medical abortion.';}
+else if(w<=12){k=1;t='<b>One registered medical practitioner</b>, by a surgical method, at a government hospital or an approved place.';}
+else if(w<=20){k=2;t='<b>One registered medical practitioner</b> with OBG qualification or experience. Contraceptive failure still counts as grave injury to her mental health.';}
+else if(w<=24){k=3;t='<b>Two registered medical practitioners</b>, and only for the categories listed in rule 3B, at a place approved for up to 24 weeks.';}
+else{k=4;t='<b>Only for substantial foetal abnormalities</b>, on the decision of the state Medical Board: opinion within 3 days, procedure within 5 days of the request.';}
+$('gWv').textContent=w+' weeks';$('gT').innerHTML=t;$('gMk').setAttribute('transform','translate('+GX[k]+',0)');[0,1,2,3,4].forEach(i=>$('g'+i).setAttribute('opacity',i===k?1:.35));}
+$('gW').addEventListener('input',G);G();})();
+</script>
