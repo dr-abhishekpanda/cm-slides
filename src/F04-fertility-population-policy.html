@@ -1,0 +1,287 @@
+<!--meta
+{"short":"Fertility, Population Policy and Control","part":"Demography, Family Planning and RMNCH+A","title":"Fertility, Family Planning and the <em>National Population Policy</em>","sub":"Factors Affecting Fertility; Family Planning: Definition, Scope and Health Benefits; Methods of Population Control; Eligible Couples and Couple Protection; India's Population Policies from 1952 to NPP 2000 and Mission Parivar Vikas",
+"codes":["CM 9.5","CM 9.6"],
+"desc":"One-hour interactive lecture on fertility and population control in India: factors affecting fertility; a calculator showing how fewer and later births slow growth; the definition, scope and health benefits of family planning; direct and indirect methods of population control; eligible couples and couple protection with an area calculator; the NFHS-6 method mix; the history of population policy; the objectives and goals of NPP 2000 with a scorecard; Mission Parivar Vikas.",
+"notes":"60-minute plan: hook 3 min, factors 6, marriage and place 4, growth calculator 5, family planning defined 4, scope 3, health benefits 4, two routes 4, eligible couples 4, method mix 4, policy timeline 5, NPP 2000 objectives 3, goals scorecard 4, Mission Parivar Vikas 3, check and close 4.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M90 130 L470 130 L280 460 Z' fill='none' stroke='#BE651F' stroke-width='10' stroke-linejoin='round'/><g fill='#0C5E4E'><circle cx='225' cy='215' r='26'/><circle cx='335' cy='215' r='26'/><rect x='203' y='247' width='44' height='60' rx='18'/><rect x='313' y='247' width='44' height='60' rx='18'/><circle cx='255' cy='300' r='15'/><circle cx='305' cy='300' r='15'/><rect x='241' y='320' width='28' height='40' rx='12'/><rect x='291' y='320' width='28' height='40' rx='12'/></g></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (fertility; family planning; eligible couples; couple protection rate; National Population Policy 2000; family welfare programme).",
+"Ministry of Health and Family Welfare. <i>National Population Policy 2000</i>. New Delhi: Government of India; 2000.",
+"International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>; and NFHS-5, 2019–21.",
+"Office of the Registrar General, India. <i>Sample Registration System Statistical Report 2023</i>; SRS bulletins (2010); <i>Special Bulletins on Maternal Mortality in India</i> (2007–09 and 2021–23).",
+"Ministry of Health and Family Welfare. <i>Mission Parivar Vikas</i>: operational guidelines. New Delhi; 2016. <i>National Health Policy 2017</i>.",
+"Bongaarts J, Potter RG. <i>Fertility, Biology and Behavior</i>. New York: Academic Press; 1983 (stable-population approximation used in the growth calculator).",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 9."]}
+-->
+
+<style>
+.tline{position:relative}
+.tline::before{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:var(--teal-tint)}
+.tline .btn{position:relative;z-index:1;padding-left:0;padding-right:0;justify-content:center;text-align:center;background:var(--paper,#F4F5F1)}
+.tline .btn.solid,.tline .btn:hover{background:var(--teal)}
+.scope{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.scope span{background:#fff;border:2px solid var(--teal-tint);border-radius:14px;padding:12px 16px;font-size:23px;line-height:1.2}
+.scope span.k{border-color:var(--teal);background:var(--teal-tint);font-weight:600}
+.kv{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--teal-tint);padding:10px 0;font-size:24px}
+.kv b{font-family:var(--font-mono);font-size:32px;color:var(--teal)}
+.kv b.am{color:var(--amber)}
+</style>
+
+<section data-title="Married at 16" data-run="Opening Question" data-tab="Think · Pair · Share" data-src="Park 27e, Ch 8: Fertility (age at marriage)">
+  <h2 class="s">Married at 16, <em>or at 21?</em></h2>
+  <p class="lede">Two sisters grow up in the same village. One is married at 16. The other finishes college and marries at 21.</p>
+  <p class="frag" style="font-family:var(--font-display);font-size:42px;font-style:italic;color:var(--amber);margin-top:26px">Who is likely to have more children,<br>and how much difference does it make?</p>
+  <p class="frag small mt30">If marriage moved from 16 to 20–21, "the number of births would decrease by 20–30 per cent".</p>
+  <aside class="notes"><p>0:00–0:03. Park: "In India some demographers have estimated that if marriages were postponed from the age of 16 to 20-21, the number of births would decrease by 20-30 per cent." Let pairs list the routes: fewer years exposed to pregnancy, more schooling, more say in decisions, later first birth. The calculator on page 5 adds a route students rarely think of: later births also mean longer generations.</p></aside>
+</section>
+
+<section data-title="Factors" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Fertility (factors)">
+  <h2 class="xs">What Drives <em>Fertility</em>?</h2>
+  <div class="cols c3 g20">
+    <button class="reveal" style="min-height:128px"><span class="q">Age at marriage</span><span class="a"><b>Girls married before 18 go on to have more children</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Duration of married life</span><span class="a"><b>Most births come in the first 15 years of marriage</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Spacing of children</span><span class="a"><b>Postponing every birth by a year lowers total fertility</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Education</span><span class="a"><b>More schooling, fewer children</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Economic status</span><span class="a"><b>Births fall as household spending rises</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Religion and caste</span><span class="a"><b>Differences exist and have narrowed over three decades</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Nutrition</span><span class="a"><b>Well-fed societies have low fertility; the effect is indirect</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Family planning</span><span class="a"><b>Quick to start, needs limited resources</b></span></button>
+    <button class="reveal" style="min-height:128px"><span class="q">Everything else</span><span class="a"><b>Status of women, value of children, breastfeeding, customs, urbanisation</b></span></button>
+  </div>
+  <aside class="notes"><p>0:03–0:09. Park defines fertility as "the actual bearing of children" and lists these nine factors. On education: "There is an inverse association between fertility and educational status. Education provides knowledge; increased exposure to information and media; builds skill for gainful employment; increases female participation in family decision making; and raises the opportunity costs of women's time." NFHS-5 found the TFR 1.02 children higher among women with no schooling than among those with at least high school education. On religion, NFHS-5 gave TFR 2.36 among Muslims, 1.94 among Hindus and 1.88 among Christians; the Hindu–Muslim gap was about 1.1 children in NFHS-1 (1992–93). Keep this discussion on data, not communities. On nutrition: "The effect of nutrition on fertility is largely indirect."</p></aside>
+</section>
+
+<section data-title="Marriage and Place" data-src="NFHS-6 (2023–24) India fact sheet; Park 27e, Ch 8 (duration of married life)">
+  <h2 class="xs">Early Marriage, Early Motherhood, <em>Rural Homes</em></h2>
+  <div class="cols c3 g28">
+    <div class="stat"><span class="n">20.1%</span><span class="l">of women aged 20–24 were <b>married before 18</b> (urban 11.4%, rural 23.3%)</span></div>
+    <div class="stat"><span class="n">6.7%</span><span class="l">of girls aged 15–19 were already <b>mothers or pregnant</b></span></div>
+    <div class="stat"><span class="n am">1.6 · 2.1</span><span class="l">Total fertility rate, <b>urban · rural</b> (India 2.0)</span></div>
+  </div>
+  <div class="panel tl frag mt40"><p style="font-size:26px">10–25% of births come in the first five years of marriage and 50–55% in years 5 to 15. So family planning efforts "should be concentrated in the first few years of married life".</p></div>
+  <aside class="notes"><p>0:09–0:13. NFHS-6 India fact sheet (2023–24); NFHS-5 values were 23.3% (married before 18), 6.8% (teenage pregnancy) and TFR 2.0. Park: "Studies indicate that 10-25 per cent of all births occur within 1-5 years of married life: 50-55 per cent of all births within 5-15 years of married life. Births after 25 years of married life are very few." The legal minimum age at marriage is 18 for women and 21 for men; child marriage is now dealt with under the Prohibition of Child Marriage Act, 2006. [INSERT: your district's figure for women 20–24 married before 18, from the NFHS-6 district fact sheet]</p></aside>
+</section>
+
+<section data-title="Fewer and Later" data-tab="Move the Sliders" data-src="Teaching calculator: stable-population approximation r = ln(NRR) ÷ T">
+  <h2 class="xs">Fewer Children, <em>Later</em> Children</h2>
+  <div class="cols c2 g28">
+    <div>
+      <div class="ctl"><label for="gT">Children per woman (TFR) <b id="gTv"></b></label><input type="range" id="gT" min="1.5" max="5" step="0.1" value="3"></div>
+      <div class="ctl"><label for="gA">Mother's average age at childbirth <b id="gAv"></b></label><input type="range" id="gA" min="20" max="32" step="0.5" value="22"></div>
+      <div id="gBtns" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
+        <button class="btn sm" data-t="3" data-a="22">Early and many</button>
+        <button class="btn sm" data-t="3" data-a="28">Same family, later</button>
+        <button class="btn sm" data-t="2" data-a="28">Late and few</button>
+      </div>
+    </div>
+    <div class="panel tl" style="text-align:center"><span class="kicker">Start with 100 People. After a Century:</span><div class="big-num" id="gN"></div><p id="gR" style="font-size:24px;margin-top:10px"></p><p id="gG" style="font-size:24px;margin-top:6px"></p></div>
+  </div>
+  <p class="small mt20 frag">Same number of children, born later: slower growth, because each generation takes longer to arrive.</p>
+  <aside class="notes"><p>0:13–0:18. Method: NRR ≈ TFR × share of births that are girls × survival of girls to the mother's age, here 0.478 (sex ratio at birth 917) × 0.97 = 0.464. Long-run annual growth r ≈ ln(NRR) ÷ T, where T is the mean age of mothers at childbirth (the length of a generation). Replacement TFR on these assumptions is about 2.15; the usual round figure is 2.1. The model ignores momentum (page 17 of F03) and assumes the pattern holds for a century, so treat outputs as illustrations. Point to make: raising the age at marriage and spacing births slows growth twice over, by reducing births and by stretching generations.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Family Planning">
+  <div class="big-n">2</div>
+  <h2>Family Planning and<br><em>Population Control</em></h2>
+  <p>A way of thinking and living, a set of services, and a basic human right.</p>
+  <aside class="notes"><p>0:18.</p></aside>
+</section>
+
+<section data-title="Family Planning Defined" data-src="Park 27e, Ch 8: Family planning (WHO Expert Committees, 1971; Tehran 1968; Bucharest 1974)">
+  <h2 class="xs">What Is Family <em>Planning</em>?</h2>
+  <div class="cols c55 g28 top">
+    <div class="clip sm"><blockquote style="font-size:30px">"a way of thinking and living that is adopted voluntarily, upon the basis of knowledge, attitudes and responsible decisions by individuals and couples, in order to promote the health and welfare of the family group and thus contribute effectively to the social development of a country"</blockquote><p class="who">WHO Expert Committee, 1971</p></div>
+    <div class="panel tl"><span class="kicker">It Helps Couples to</span><ol class="steps" style="font-size:24px;gap:4px"><li><span>Avoid unwanted births</span></li><li><span>Bring about wanted births</span></li><li><span>Regulate the intervals between pregnancies</span></li><li><span>Time births in relation to the parents' ages</span></li><li><span>Decide the number of children</span></li></ol></div>
+  </div>
+  <p class="small mt20 frag">A basic human right since Tehran, 1968: couples and individuals may "decide freely and responsibly the number and spacing of their children".</p>
+  <aside class="notes"><p>0:18–0:22. The five objectives come from a second WHO Expert Committee as quoted in Park. The United Nations Conference on Human Rights at Tehran (1968) recognised family planning as a basic human right; the World Population Conference at Bucharest (1974) stated that "all couples and individuals have the basic human right to decide freely and responsibly the number and spacing of their children, and to have the information, education, and means to do so". Ask: which of the five objectives is about infertility? (Bringing about wanted births.)</p></aside>
+</section>
+
+<section data-title="Scope" data-tab="Step Through" data-src="Park 27e, Ch 8: Scope of family planning services (WHO Expert Committee, 1970)">
+  <h2 class="xs">More Than <em>Birth Control</em></h2>
+  <div class="scope">
+    <span class="k">Spacing and limiting births</span><span>Advice on infertility</span><span>Education for parenthood</span><span>Sex education</span>
+    <span>Screening, e.g., cervical cancer</span><span>Genetic counselling</span><span>Premarital consultation and examination</span><span>Pregnancy tests</span>
+    <span>Marriage counselling</span><span>Preparing couples for their first child</span><span>Services for unmarried mothers</span><span>Home economics and nutrition</span>
+    <span>Adoption services</span>
+  </div>
+  <p class="small mt30 frag">Family planning is "not synonymous with birth control". That wider idea is why the programme was renamed <b>Family Welfare</b> in 1977.</p>
+  <aside class="notes"><p>0:22–0:25. These 13 items are the WHO Expert Committee (1970) list quoted in Park, which calls it "the modern concept of family planning". Park on the welfare concept: "The concept of welfare is very comprehensive and is basically related to quality of life. The Family Welfare Programme aims at achieving a higher end that is, to improve the quality of life of the people." Ask which of the 13 your own college's family welfare clinic actually offers.</p></aside>
+</section>
+
+<section data-title="Health Benefits" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Health aspects of family planning (WHO Scientific Group)">
+  <h2 class="xs">Family Planning Is a <em>Health</em> Intervention</h2>
+  <div class="cols c3 g20">
+    <button class="reveal" style="min-height:230px"><span class="q">For women</span><span class="a"><b>Fewer unwanted pregnancies and unsafe abortions; less risk from pregnancies beyond the third, and below 20 or above 30–35 years</b></span></button>
+    <button class="reveal" style="min-height:230px"><span class="q">For the foetus</span><span class="a"><b>Timing births avoids anomalies linked to maternal age, such as Down's syndrome</b></span></button>
+    <button class="reveal" style="min-height:230px"><span class="q">For children</span><span class="a"><b>A birth interval of 2 to 3 years lowers child mortality and helps growth and nutrition</b></span></button>
+  </div>
+  <div class="panel am frag mt30"><p style="font-size:27px">"Family planning alone could reduce the number of maternal deaths by 25 per cent, and child mortality by 20 per cent."</p></div>
+  <aside class="notes"><p>0:25–0:29. Park: "Family planning and health have a two-way relationship." On parity: "These risks rise with each pregnancy beyond the third, and increase significantly with each pregnancy beyond the fifth." On timing: "Generally mothers face greater risk of dying below the age of 20 and above the age of 30-35." On children: "A birth interval of 2 to 3 years is considered desirable to reduce child mortality." Current WHO advice is to wait at least 24 months after a live birth before the next pregnancy, and at least 6 months after a miscarriage or induced abortion.</p></aside>
+</section>
+
+<section data-title="Two Routes" data-tab="Step Through" data-src="Park 27e, Ch 8: Family planning and social change; Bucharest 1974">
+  <h2 class="xs">Two Routes to Population <em>Control</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><span class="kicker">Direct: Services</span><ul class="clean" style="font-size:24px"><li>Spacing methods: condom, pills, IUD, injectables</li><li>Terminal methods: vasectomy, tubectomy</li><li>Safe abortion under the MTP Act</li><li>Counselling, follow-up, compensation for wage loss</li></ul></div>
+    <div class="panel am frag"><span class="kicker">Indirect: Social Change</span><ul class="clean" style="font-size:24px"><li>Raise the age at marriage</li><li>Improve the status of women</li><li>Education and jobs, especially for girls</li><li>Child survival and old-age security</li><li>Economic development</li></ul></div>
+  </div>
+  <div class="clip sm frag mt30"><blockquote>"economic development is the best contraceptive"</blockquote><p class="who">World Population Conference, Bucharest, 1974</p></div>
+  <aside class="notes"><p>0:29–0:33. Park: "The problem of family planning is, therefore, essentially the problem of social change. Contraceptive technology is no short cut to the problem. What is more important is to stimulate social changes affecting fertility such as raising the age of marriage, increasing the status of women, education and employment opportunities, old age security, compulsory education of children, accelerating economic changes designed to increase the per capita income, etc." Debate briefly: incentives, disincentives (such as two-child rules for local elections in some states) or coercion? The 1976 sterilisation drive showed how coercion destroys trust; India has kept the programme voluntary since 1977.</p></aside>
+</section>
+
+<section data-title="Eligible Couples" data-tab="Move the Sliders" data-src="Park 27e, Ch 8: Eligible couples; couple protection rate. NFHS-6 (CPR, unmet need); SRS 2023 (birth rate)">
+  <h2 class="xs">Your Area: Couples, <em>Protection</em> and Births</h2>
+  <p class="small" style="margin:-8px 0 16px">An <b>eligible couple</b> is a currently married couple with the wife aged 15–45: about 150–180 per 1,000 people.</p>
+  <div class="cols c2 g28">
+    <div>
+      <div class="ctl"><label for="ePop">Population served <b id="ePopv"></b></label><input type="range" id="ePop" min="1000" max="50000" step="500" value="5000"></div>
+      <div class="ctl"><label for="eCpr">Couples using a method <b id="eCprv"></b></label><input type="range" id="eCpr" min="30" max="85" step="0.5" value="69"></div>
+      <div class="ctl"><label for="eUn">Unmet need <b id="eUnv"></b></label><input type="range" id="eUn" min="2" max="20" step="0.5" value="8.5"></div>
+    </div>
+    <div class="panel tl">
+      <div class="kv"><span>Eligible couples</span><b id="eEC"></b></div>
+      <div class="kv"><span>Couples protected</span><b id="ePr"></b></div>
+      <div class="kv"><span>Couples with unmet need</span><b class="am" id="eNd"></b></div>
+      <div class="kv" style="border:0"><span>Births expected in a year</span><b id="eB"></b></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:33–0:37. Park: "An 'eligible couple' refers to a currently married couple wherein the wife is in the reproductive age, which is generally assumed to lie between the ages of 15 and 45. There will be at least 150 to 180 such couples per 1000 population in India." The Eligible Couple Register is "a basic document for organizing family planning work" (Park), updated by the ANM and ASHA. The couple protection rate is the per cent of eligible couples effectively protected by an approved method; Park notes demographers' view that NRR = 1 needs a CPR above 60 per cent. Defaults: NFHS-6 any method 69.1% and unmet need 8.5% (currently married women 15–49); births from the SRS 2023 birth rate of 18.4. A sub-centre serves 5,000 people in the plains and 3,000 in hilly and tribal areas.</p></aside>
+</section>
+
+<section data-title="Method Mix" data-tab="Tap to Reveal" data-src="NFHS-5 (2019–21) and NFHS-6 (2023–24) India fact sheets; currently married women 15–49">
+  <h2 class="xs">What Indian Couples <em>Use</em></h2>
+  <svg viewBox="0 0 1300 335" style="width:1300px;height:335px" aria-label="Contraceptive method mix among currently married women, NFHS-5 and NFHS-6">
+<defs><pattern id="hU" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#F6E3D2"/><line x1="0" y1="0" x2="0" y2="12" stroke="#BE651F" stroke-width="4" opacity=".5"/></pattern></defs>
+<g font-family="IBM Plex Sans" font-weight="600" font-size="24" text-anchor="end" fill="#15201B"><text x="135" y="84">NFHS-5</text><text x="135" y="204">NFHS-6</text></g>
+<g font-family="IBM Plex Mono" font-size="16" text-anchor="end" fill="#4B5A52"><text x="135" y="108">2019–21</text><text x="135" y="228">2023–24</text></g>
+<rect x="150" y="50" width="424.5" height="72" fill="#0C5E4E"/><rect x="574.5" y="50" width="3.4" height="72" fill="#15201B"/><rect x="577.9" y="50" width="203.8" height="72" fill="#8DBFB2"/><rect x="781.7" y="50" width="115.4" height="72" fill="#BE651F"/><rect x="897.1" y="50" width="105.3" height="72" fill="url(#hU)"/><rect x="1002.4" y="50" width="267.6" height="72" fill="#E3E7DF"/>
+<rect x="150" y="170" width="408.8" height="72" fill="#0C5E4E"/><rect x="558.8" y="170" width="5.6" height="72" fill="#15201B"/><rect x="564.4" y="170" width="175.8" height="72" fill="#8DBFB2"/><rect x="740.2" y="170" width="183.7" height="72" fill="#BE651F"/><rect x="923.9" y="170" width="95.2" height="72" fill="url(#hU)"/><rect x="1019.1" y="170" width="250.9" height="72" fill="#E3E7DF"/>
+<g font-family="IBM Plex Mono" font-size="24" text-anchor="middle">
+<text x="362" y="94" fill="#fff">37.9</text><text x="680" y="94" fill="#15201B">18.2</text><text x="839" y="94" fill="#fff">10.3</text><text x="950" y="94" fill="#15201B" font-weight="700">9.4</text><text x="1136" y="94" fill="#4B5A52">23.9</text>
+<text x="354" y="214" fill="#fff">36.5</text><text x="652" y="214" fill="#15201B">15.7</text><text x="832" y="214" fill="#fff">16.4</text><text x="972" y="214" fill="#15201B" font-weight="700">8.5</text><text x="1145" y="214" fill="#4B5A52">22.4</text></g>
+<g font-family="IBM Plex Mono" font-size="16" fill="#15201B" text-anchor="middle"><line x1="576" y1="50" x2="576" y2="36" stroke="#15201B" stroke-width="2"/><text x="576" y="29">Male 0.3</text><line x1="562" y1="170" x2="562" y2="156" stroke="#15201B" stroke-width="2"/><text x="562" y="149">Male 0.5</text></g>
+<g font-family="IBM Plex Sans" font-size="18" fill="#15201B">
+<rect x="150" y="275" width="22" height="22" fill="#0C5E4E"/><text x="182" y="293">Female sterilisation</text>
+<rect x="430" y="275" width="22" height="22" fill="#15201B"/><text x="462" y="293">Male sterilisation</text>
+<rect x="690" y="275" width="22" height="22" fill="#8DBFB2"/><text x="722" y="293">Other modern: pill, IUD, condom, injectable</text>
+<rect x="150" y="308" width="22" height="22" fill="#BE651F"/><text x="182" y="326">Traditional methods</text>
+<rect x="430" y="308" width="22" height="22" fill="url(#hU)"/><text x="462" y="326">Unmet need</text>
+<rect x="690" y="308" width="22" height="22" fill="#E3E7DF"/><text x="722" y="326">Not using, no unmet need</text></g></svg>
+  <div class="cols c3 g20" style="margin-top:8px">
+    <button class="hot"><span class="h">Which method dominates?</span><span class="v">Female sterilisation, at 73 times the level of male sterilisation</span></button>
+    <button class="hot"><span class="h">What changed?</span><span class="v">Traditional methods rose from 10.3% to 16.4%; modern methods fell from 56.4% to 52.7%</span></button>
+    <button class="hot"><span class="h">Who still needs help?</span><span class="v">8.5% of couples: 4.5% want to space births, 4.0% want to stop</span></button>
+  </div>
+  <aside class="notes"><p>0:37–0:41. Percentages of currently married women aged 15–49. The NFHS-6 fact sheet shows only female and male sterilisation separately; "other modern" here is modern minus sterilisation (52.7 − 36.5 − 0.5 = 15.7; NFHS-5: 56.4 − 37.9 − 0.3 = 18.2). Female sterilisation is higher in rural (38.1%) than urban areas (32.6%). Do not over-read the rise in traditional methods until the full NFHS-6 report explains it; ask students what might drive it (side-effect fears, supply gaps, preference for spacing without hormones). Unmet need: fecund women who want to space or stop but use no method.</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Population Policy">
+  <div class="big-n">3</div>
+  <h2>Population<br><em>Policy</em></h2>
+  <p>From the world's first national programme to NPP 2000 and beyond.</p>
+  <aside class="notes"><p>0:41.</p></aside>
+</section>
+
+<section data-title="Policy Timeline" data-tab="Tap a Year" data-src="Park 27e, Ch 8: Family welfare programme; NPP 2000; MoHFW: Mission Parivar Vikas; National Health Policy 2017">
+  <h2 class="xs">Seven Decades of Population <em>Policy</em></h2>
+  <div id="ptBtns" class="cols tline" style="grid-template-columns:repeat(10,1fr);gap:10px;margin-top:10px">
+    <button class="btn sm" data-i="0">1952</button><button class="btn sm" data-i="1">1966</button><button class="btn sm" data-i="2">1972</button><button class="btn sm" data-i="3">1976</button><button class="btn sm" data-i="4">1977</button><button class="btn sm" data-i="5">1983</button><button class="btn sm" data-i="6">1997</button><button class="btn sm" data-i="7">2000</button><button class="btn sm" data-i="8">2016</button><button class="btn sm" data-i="9">2017</button>
+  </div>
+  <div class="panel tl" style="min-height:330px;margin-top:30px;padding:30px 36px"><p id="ptTxt" style="font-size:31px;line-height:1.45">Tap a year.</p></div>
+  <aside class="notes"><p>0:41–0:46. Park: India launched a nation-wide family planning programme in 1952, "making it the first country in the world to do so". The 1976 policy was followed by a forced sterilisation campaign that cost the government the 1977 election; the new government's policy ruled out "compulsion and coercion for all times to come". The 42nd Amendment made "Population control and Family Planning" a concurrent subject from January 1977. The National Health Policy of 1983 set NRR = 1 by 2000, implying a birth rate of 21, a death rate of 9 and a couple protection rate of 60 per cent; it was not achieved. After the Cairo conference (1994), India dropped method-specific targets (1996) and launched the Reproductive and Child Health programme (1997).</p></aside>
+</section>
+
+<section data-title="NPP 2000" data-tab="Step Through" data-src="MoHFW: National Population Policy 2000; Park 27e, Ch 8">
+  <h2 class="xs">National Population Policy 2000: <em>Three Objectives</em></h2>
+  <div class="cols c3 g20 top">
+    <div class="panel tl"><span class="kicker">Immediate</span><p style="font-size:24px">"to address the unmet needs for contraception, health care infrastructure, and health personnel, and to provide integrated service delivery for basic reproductive and child health care"</p></div>
+    <div class="panel tl frag"><span class="kicker">Medium-Term</span><p style="font-size:24px">"to bring the TFR to replacement levels by 2010, through vigorous implementation of inter-sectoral operational strategies"</p></div>
+    <div class="panel am frag"><span class="kicker">Long-Term</span><p style="font-size:24px">"to achieve a stable population by 2045, at a level consistent with the requirements of sustainable economic growth, social development, and environmental protection"</p></div>
+  </div>
+  <p class="small mt30 frag">A target-free, voluntary approach with informed choice, carried out through panchayats and nagar palikas.</p>
+  <aside class="notes"><p>0:46–0:49. Park: NPP 2000 "reaffirms the commitment of the government towards target free approach in administering family planning services. It gives informed choice to the people to voluntarily avail the reproductive health care services." It reaches beyond fertility to women's education and empowerment, child survival, unmet need, under-served groups (urban slums, tribal, hill, displaced and migrant populations), adolescents, men's participation and NGOs. Park adds that the provisional 2011 census count (1,210 million) was about 110 million above the NPP target for 2010.</p></aside>
+</section>
+
+<section data-title="Goals Scorecard" data-tab="Tap to Reveal" data-src="NPP 2000 goals for 2010; SRS 2010 and 2023; SRS MMR bulletins 2007–09 and 2021–23; NFHS-6 (2023–24)">
+  <h2 class="xs">The 2010 Goals: <em>How Did India Do?</em></h2>
+  <div class="cols c4 g20">
+    <button class="reveal" style="min-height:166px"><span class="q">Infant mortality below 30</span><span class="a"><b>Met: 25 in 2023 (47 in 2010)</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">Maternal mortality below 100</span><span class="a"><b>Met: 88 in 2021–23 (212 in 2007–09)</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">Replacement-level TFR</span><span class="a"><b>Met: 1.9 in 2023 (2.5 in 2010)</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">80% institutional deliveries</span><span class="a"><b>Met: 90.6%</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">100% deliveries by trained persons</span><span class="a"><b>Not yet: 91.3%</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">Universal immunisation</span><span class="a"><b>Not yet: 82.6% fully immunised</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">No marriage of girls before 18</span><span class="a"><b>Not yet: 20.1% of women aged 20–24</b></span></button>
+    <button class="reveal" style="min-height:166px"><span class="q">Universal access to contraception</span><span class="a"><b>Not yet: unmet need 8.5%</b></span></button>
+  </div>
+  <p class="small mt20 frag">Most goals met were met <b>after</b> 2010. Which ones are still open in your district?</p>
+  <aside class="notes"><p>0:49–0:53. Eight of the 14 national socio-demographic goals for 2010 are scored here. The others: free and compulsory schooling to age 14 with drop-outs below 20 per cent; 100 per cent registration of births, deaths, marriage and pregnancy; containing AIDS and integrating RTI/STI care with NACO; preventing and controlling communicable diseases; integrating Indian Systems of Medicine into RCH services; and convergence of social sector programmes. Delivery figures and full immunisation (card or recall; 87.1% by card) are from NFHS-6. Mortality and TFR are from the SRS. [INSERT: your district's NFHS-6 values for the same eight goals]</p></aside>
+</section>
+
+<section data-title="Mission Parivar Vikas" data-tab="Tap to Reveal" data-src="MoHFW: Mission Parivar Vikas (2016); Park 27e, Ch 8">
+  <h2 class="xs">Mission Parivar Vikas, <em>2016</em></h2>
+  <p class="small" style="margin:-8px 0 16px">Launched in 146 districts with a TFR of 3 or more in seven high-focus states; later extended to all districts of those states and six north-eastern states.</p>
+  <div class="cols c2 g20">
+    <button class="reveal" style="min-height:150px"><span class="q">Nayi Pahel</span><span class="a"><b>A kit for newly married couples: contraceptives, information and personal care items</b></span></button>
+    <button class="reveal" style="min-height:150px"><span class="q">Saas Bahu Sammelan</span><span class="a"><b>Meetings where mothers-in-law and daughters-in-law talk about spacing and family size</b></span></button>
+    <button class="reveal" style="min-height:150px"><span class="q">Saarthi</span><span class="a"><b>Awareness vans that carry messages and supplies to villages</b></span></button>
+    <button class="reveal" style="min-height:150px"><span class="q">New methods in the basket</span><span class="a"><b>Injectable MPA (Antara) and centchroman (Chhaya)</b></span></button>
+  </div>
+  <div class="panel am frag mt20"><span class="kicker">A Five-Pronged Strategy</span><p style="font-size:24px">Assured services · more trained staff · commodity security · new promotional schemes · an enabling environment</p></div>
+  <aside class="notes"><p>0:53–0:56. Park words the five prongs as: delivering assured services; building additional capacity and human resources; ensuring commodity security; implementing new promotional schemes; and creating an enabling environment. The original 146 districts were in Uttar Pradesh, Bihar, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and Assam. National Health Policy 2017 set a TFR of 2.1 at national and sub-national level by 2025. [INSERT: whether your state is an MPV state, and current status of the scheme]</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 8, and NPP 2000">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="1"><p style="font-size:29px">The medium-term objective of the National Population Policy 2000 was to:</p>
+      <button class="opt"><span class="l">A</span>Achieve a stable population by 2045</button><button class="opt"><span class="l">B</span>Bring the TFR to replacement level by 2010</button><button class="opt"><span class="l">C</span>Meet the unmet need for contraception</button><button class="opt"><span class="l">D</span>Reach a couple protection rate of 60% by 1990</button>
+      <p class="fb" data-fb="Medium-term: replacement TFR by 2010. Immediate: unmet need. Long-term: stable population by 2045."></p></div>
+    <div class="mcq" data-ans="1"><p style="font-size:29px">A PHC area has a population of 30,000. About how many eligible couples will it have?</p>
+      <button class="opt"><span class="l">A</span>1,500–2,000</button><button class="opt"><span class="l">B</span>4,500–5,400</button><button class="opt"><span class="l">C</span>9,000–10,000</button><button class="opt"><span class="l">D</span>15,000</button>
+      <p class="fb" data-fb="150–180 per 1,000 population: 4,500–5,400 couples."></p></div>
+  </div>
+  <aside class="notes"><p>0:56–0:58.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:31px;max-width:1300px;margin-top:20px">
+    <li><span>Fertility falls with <b>later marriage</b>, spacing, schooling and income.</span></li>
+    <li><span>Family planning is wider than birth control: a health measure and a <b>basic right</b>.</span></li>
+    <li><span>Population control needs <b>services and social change</b>; coercion backfires.</span></li>
+    <li><span>NPP 2000: unmet need now, replacement TFR by 2010, <b>stable population by 2045</b>.</span></li>
+    <li><span>Replacement came a decade late; <b>child marriage</b> and unmet need remain.</span></li>
+  </ol>
+  <aside class="notes"><p>0:58–0:60. Next: contraception, starting with barrier methods and IUDs.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+function G(){const t=+$('gT').value,a=+$('gA').value;$('gTv').textContent=t.toFixed(1);$('gAv').textContent=a.toFixed(1)+' years';
+const nrr=t*0.464,r=Math.log(nrr)/a,n=100*Math.exp(100*r);
+$('gN').textContent=Math.round(n).toLocaleString('en-IN');
+$('gR').innerHTML='NRR <b>'+nrr.toFixed(2)+'</b> · growth <b>'+(r*100).toFixed(2)+'%</b> a year';
+$('gG').innerHTML='<b>'+(100/a).toFixed(1)+'</b> generations in a century';}
+['gT','gA'].forEach(i=>$(i).addEventListener('input',G));
+$('gBtns').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('gT').value=b.dataset.t;$('gA').value=b.dataset.a;
+$('gBtns').querySelectorAll('button').forEach(x=>x.classList.toggle('solid',x===b));G();}));G();
+function E(){const p=+$('ePop').value,c=+$('eCpr').value,u=+$('eUn').value,f=x=>Math.round(x).toLocaleString('en-IN');
+$('ePopv').textContent=f(p);$('eCprv').textContent=c.toFixed(1)+'%';$('eUnv').textContent=u.toFixed(1)+'%';
+const lo=p*0.15,hi=p*0.18;$('eEC').textContent=f(lo)+'–'+f(hi);$('ePr').textContent=f(lo*c/100)+'–'+f(hi*c/100);
+$('eNd').textContent=f(lo*u/100)+'–'+f(hi*u/100);$('eB').textContent=f(p*18.4/1000);}
+['ePop','eCpr','eUn'].forEach(i=>$(i).addEventListener('input',E));E();
+const T=[['1952','The first national programme','India launches a nation-wide family planning programme, the first country in the world to do so. Early work is clinic-based; from 1961–66 it shifts to an "extension education approach".'],
+['1966','A department of its own','The Lippes Loop (1965) needs a larger programme, so a separate Department of Family Planning is created in the Ministry of Health.'],
+['1972','Postpartum care and safe abortion','The All India Hospital Postpartum Programme starts in 1970; the Medical Termination of Pregnancy Act, passed in 1971, comes into force.'],
+['1976','The first National Population Policy','April 1976: raise the legal age at marriage to 18 for girls and 21 for boys. A forced sterilisation campaign the same year turns people against the programme.'],
+['1977','Family Welfare, never compulsion','A new policy rules out "compulsion and coercion for all times to come". Family Planning is renamed Family Welfare; population control becomes a concurrent subject.'],
+['1983','NRR = 1 by 2000','The National Health Policy sets a birth rate of 21, a death rate of 9 and a couple protection rate of 60 per cent by 2000. The goal is missed.'],
+['1997','Rights, not targets','After the Cairo conference (1994), method-specific targets are dropped (1996) and the Reproductive and Child Health programme begins.'],
+['2000','National Population Policy 2000','Immediate, medium-term and long-term objectives, and 14 national socio-demographic goals for 2010.'],
+['2016','Mission Parivar Vikas','Intensive family planning in 146 high-fertility districts; injectable MPA (Antara) and centchroman (Chhaya) join the basket.'],
+['2017','National Health Policy 2017','Goal: TFR of 2.1 at national and sub-national level by 2025.']];
+$('ptBtns').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();const d=T[+b.dataset.i];
+$('ptBtns').querySelectorAll('button').forEach(x=>x.classList.toggle('solid',x===b));
+$('ptTxt').innerHTML='<b style="color:var(--teal);font-family:var(--font-display);font-size:36px">'+d[0]+' · '+d[1]+'</b><br>'+d[2];}));})();
+</script>

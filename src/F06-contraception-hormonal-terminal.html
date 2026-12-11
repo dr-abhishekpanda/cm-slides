@@ -1,0 +1,420 @@
+<!--meta
+{"short":"Contraception II: Hormonal, Emergency, Terminal","part":"Demography, Family Planning and RMNCH+A","title":"Contraception II: Hormonal Methods, <em>Emergency Pills</em> and Sterilisation","sub":"The Basket of Choice; Combined and Progestogen-Only Pills; Centchroman; Injectables and Implants; Emergency Contraception; Vasectomy and Tubectomy",
+"codes":["CM 10.6"],
+"desc":"One-hour interactive lecture on hormonal and terminal contraception: myths; the public basket of choice; the combined pill with a missed-pill helper; risks and benefits; the health worker's pill checklist; progestogen-only pills and centchroman with a schedule finder; injectable MPA with a re-injection window; implants; emergency contraception with an hours-since-exposure slider; sterilisation in India, eligibility cases, no-scalpel vasectomy and female sterilisation.",
+"notes":"60-minute plan: myths 4 min, basket 3, combined pill and missed pills 6, risks and benefits 4, checklist 4, POP and centchroman 4, injectables 4, at a glance 3, emergency contraception 4, seventy-three to one 3, eligibility 4, vasectomy 5, female sterilisation 4, check and close 4.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><rect x='110' y='120' width='340' height='320' rx='40' fill='#ECEEE7' stroke='#0C5E4E' stroke-width='5'/><g fill='#FAFBF7' stroke='#0C5E4E' stroke-width='5'><circle cx='170' cy='185' r='20'/><circle cx='240' cy='185' r='20'/><circle cx='310' cy='185' r='20'/><circle cx='380' cy='185' r='20'/><circle cx='170' cy='255' r='20'/><circle cx='240' cy='255' r='20'/><circle cx='310' cy='255' r='20'/><circle cx='380' cy='255' r='20'/><circle cx='170' cy='325' r='20'/><circle cx='240' cy='325' r='20'/><circle cx='310' cy='325' r='20'/></g><circle cx='380' cy='325' r='20' fill='#BE651F'/><g fill='#8B5A3C'><circle cx='170' cy='395' r='20'/><circle cx='240' cy='395' r='20'/><circle cx='310' cy='395' r='20'/><circle cx='380' cy='395' r='20'/></g></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (hormonal contraceptives; Table 21; post-coital contraception; injectables; implants; centchroman; terminal methods).",
+"Ministry of Health and Family Welfare, Family Planning Division. <i>Standards and Quality Assurance in Sterilization Services</i>. New Delhi: Government of India; November 2014.",
+"Ministry of Health and Family Welfare, Family Planning Division. <i>Family Planning: Guidance Booklet for Community Health Officers</i>. New Delhi; 2022.",
+"World Health Organization. <i>Selected Practice Recommendations for Contraceptive Use</i>, 3rd ed. Geneva: WHO; 2016. <i>Medical Eligibility Criteria for Contraceptive Use</i>, 5th ed. Geneva: WHO; 2015.",
+"World Health Organization and Johns Hopkins Bloomberg School of Public Health. <i>Family Planning: A Global Handbook for Providers</i>, 2022 update.",
+"International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.bask{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
+.bask div{background:#fff;border:2px solid var(--teal-tint);border-radius:14px;padding:16px 18px;min-height:150px}
+.bask div.p{border-color:var(--amber-tint);background:var(--amber-tint)}
+.bask b{display:block;font-size:26px;line-height:1.15;color:var(--teal)}
+.bask div.p b{color:var(--amber)}
+.bask span{display:block;font-size:21px;color:var(--ink-soft);margin-top:8px;line-height:1.25}
+.pl{cursor:pointer}
+.chk{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.chk button{font:inherit;font-size:24px;text-align:left;padding:14px 18px;border-radius:10px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;line-height:1.2}
+.chk button.on{border-color:var(--amber);background:var(--amber-tint);font-weight:600}
+</style>
+
+<section data-title="Myth or Fact" data-run="Opening" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Hormonal contraceptives; terminal methods. WHO/JHU Global Handbook 2022">
+  <h2 class="s">Myth or <em>Fact?</em></h2>
+  <div class="cols c2 g20">
+    <button class="reveal" style="min-height:170px"><span class="q">"The pill makes a woman infertile."</span><span class="a"><b>Myth: fertility returns after stopping, sometimes after a short delay</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">"Vasectomy makes a man weak."</span><span class="a"><b>Myth: hormones, erection and ejaculation are unchanged</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">"The emergency pill is an abortion pill."</span><span class="a"><b>Myth: it prevents pregnancy, mainly by delaying ovulation; it does not end one</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">"The pill causes cancer."</span><span class="a"><b>Mostly myth: it lowers ovarian cancer risk; long use may slightly raise cervical cancer risk</b></span></button>
+  </div>
+  <aside class="notes"><p>0:00–0:04. Ask for a show of hands before each reveal. Park: "The proportion of women becoming pregnant within 2 months of discontinuing the pill may range from 15-35 per cent." On vasectomy, Park notes that adverse psychological effects "are seen in men who have undergone vasectomy under emotional pressure". On cancer: a WHO review found "no clear evidence of a relationship, either, positive or negative between the use of combined pill and the risk of any form of cancer", while a WHO multicentre study showed "a trend towards increased risk of cervical cancer with increasing duration of use". Long-term studies show protection against ovarian cancer.</p></aside>
+</section>
+
+<section data-title="Basket of Choice" data-src="MoHFW Family Planning Division: CHO guidance booklet (2022); Park 27e, Ch 8">
+  <h2 class="xs">The Public <em>Basket of Choice</em></h2>
+  <div class="bask">
+    <div><b>Condom (Nirodh)</b><span>Every act</span></div>
+    <div><b>Combined pill (Mala-N)</b><span>Daily</span></div>
+    <div><b>Centchroman (Chhaya)</b><span>Twice weekly, then weekly</span></div>
+    <div><b>Progestogen-only pill</b><span>Daily; suits breastfeeding mothers</span></div>
+    <div><b>Emergency pill</b><span>Once, within 72 hours</span></div>
+    <div><b>Injectable MPA (Antara)</b><span>Every 3 months</span></div>
+    <div><b>Copper IUCD 380A · 375</b><span>10 years · 5 years</span></div>
+    <div><b>Subdermal implant</b><span>3 years; selected states since 2023</span></div>
+    <div class="p"><b>Female sterilisation</b><span>Minilaparotomy or laparoscopic</span></div>
+    <div class="p"><b>No-scalpel vasectomy</b><span>Permanent; outpatient</span></div>
+  </div>
+  <p class="small mt30 frag">Spacing methods in teal, permanent methods in amber. This lecture covers the hormonal pills, injectables, implants, the emergency pill and sterilisation.</p>
+  <aside class="notes"><p>0:04–0:07. Park classifies hormonal contraceptives as oral pills (combined, progestogen-only, post-coital, once-a-month, male pill) and depot formulations (injectables, subcutaneous implants, vaginal rings). Centchroman is non-steroidal but is usually taught with the pills. The once-a-month pill was abandoned for its high pregnancy rate; the gossypol male pill caused permanent azoospermia in up to 10 per cent of men. The single-rod etonogestrel implant entered the public programme in 2023 in selected states. [INSERT: whether implants and DMPA-SC are available in your state]</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Pills">
+  <div class="big-n">2</div>
+  <h2>Oral<br><em>Pills</em></h2>
+  <p>Daily, effective, and only as good as the habit behind them.</p>
+  <aside class="notes"><p>0:07.</p></aside>
+</section>
+
+<section data-title="Combined Pill" data-tab="Tap the Missed Pills" data-src="Park 27e, Ch 8: Combined pill; Mala-N and Mala-D. WHO Selected Practice Recommendations, 3rd ed., 2016 (missed pills)">
+  <h2 class="xs">The Combined Pill: <em>Mala-N</em></h2>
+  <div class="cols c55 g28 top">
+    <div>
+      <svg id="pack" viewBox="0 0 600 300" style="width:100%;height:auto" aria-label="A 28-pill pack: 21 hormone pills and 7 iron pills; tap the pills she missed">
+<rect x="6" y="4" width="588" height="292" rx="24" fill="#ECEEE7"/>
+<g class="pl" data-w="1" role="button" aria-label="Pill 1"><circle cx="45" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="45" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">1</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 2"><circle cx="109" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="109" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">2</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 3"><circle cx="173" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="173" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">3</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 4"><circle cx="237" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="237" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">4</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 5"><circle cx="301" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="301" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">5</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 6"><circle cx="365" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="365" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">6</text></g>
+<g class="pl" data-w="1" role="button" aria-label="Pill 7"><circle cx="429" cy="40" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="429" y="46" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">7</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 8"><circle cx="45" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="45" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">8</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 9"><circle cx="109" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="109" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">9</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 10"><circle cx="173" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="173" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">10</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 11"><circle cx="237" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="237" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">11</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 12"><circle cx="301" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="301" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">12</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 13"><circle cx="365" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="365" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">13</text></g>
+<g class="pl" data-w="2" role="button" aria-label="Pill 14"><circle cx="429" cy="110" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="429" y="116" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">14</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 15"><circle cx="45" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="45" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">15</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 16"><circle cx="109" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="109" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">16</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 17"><circle cx="173" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="173" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">17</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 18"><circle cx="237" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="237" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">18</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 19"><circle cx="301" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="301" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">19</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 20"><circle cx="365" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="365" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">20</text></g>
+<g class="pl" data-w="3" role="button" aria-label="Pill 21"><circle cx="429" cy="180" r="24" fill="#FAFBF7" stroke="#0C5E4E" stroke-width="3"/><text x="429" y="186" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#0C5E4E">21</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 22"><circle cx="45" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="45" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">22</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 23"><circle cx="109" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="109" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">23</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 24"><circle cx="173" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="173" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">24</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 25"><circle cx="237" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="237" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">25</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 26"><circle cx="301" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="301" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">26</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 27"><circle cx="365" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="365" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">27</text></g>
+<g class="pl" data-w="4" role="button" aria-label="Pill 28"><circle cx="429" cy="250" r="24" fill="#8B5A3C" stroke="none" stroke-width="3"/><text x="429" y="256" text-anchor="middle" font-family="IBM Plex Mono" font-size="16" fill="#fff">28</text></g>
+<text x="490" y="46" font-family="IBM Plex Mono" font-size="18" fill="#4B5A52">Week 1</text>
+<text x="490" y="116" font-family="IBM Plex Mono" font-size="18" fill="#4B5A52">Week 2</text>
+<text x="490" y="186" font-family="IBM Plex Mono" font-size="18" fill="#4B5A52">Week 3</text>
+<text x="490" y="256" font-family="IBM Plex Mono" font-size="18" fill="#4B5A52">Iron</text>
+</svg>
+      <p id="mpT" style="font-size:24px;margin-top:10px;min-height:96px"></p>
+    </div>
+    <div class="panel tl"><ul class="clean" style="font-size:23px">
+      <li>Levonorgestrel 0.15 mg + ethinyl oestradiol 0.03 mg</li>
+      <li>21 hormone pills, then 7 iron pills; bleeding comes in the iron week</li>
+      <li>Start within the first 5 days of a period; one pill daily at a fixed time</li>
+      <li>Blocks the pituitary gonadotropins, so <b>no ovulation</b></li>
+      <li>"almost 100 per cent effective" when taken as prescribed</li></ul></div>
+  </div>
+  <aside class="notes"><p>0:07–0:13. Park: Mala-N and Mala-D each contain levonorgestrel 0.15 mg and ethinyl estradiol 0.03 mg; Mala-D comes as 21 pills plus 7 brown ferrous fumarate tablets through social marketing, and Mala-N is free at public facilities. Park advises starting "strictly on the 5th day"; current WHO and programme guidance allows a start on any of the first 5 days of the period, or any day if pregnancy is reasonably ruled out (with 7 days of back-up). Missed-pill advice on the slide follows WHO Selected Practice Recommendations (2016) for pills with 30–35 µg ethinyl oestradiol: one or two missed, take one as soon as possible and carry on; three or more missed, also use condoms or abstain until 7 days of hormone pills in a row, skip the iron week if the misses were in week 3, and consider emergency contraception if they were in week 1. Rifampicin and some anti-epileptics reduce effectiveness.</p></aside>
+</section>
+
+<section data-title="Risks and Benefits" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Adverse and beneficial effects of oral pills">
+  <h2 class="xs">The Pill: Risk or <em>Benefit</em>?</h2>
+  <div class="cols c4 g20">
+    <button class="reveal" style="min-height:170px"><span class="q">Ovarian cancer</span><span class="a"><b>Benefit: lower risk</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Heart attack, stroke, venous thrombosis</span><span class="a"><b>Risk: rises with age and smoking</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Iron-deficiency anaemia</span><span class="a"><b>Benefit: lighter, regular bleeding</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Breast milk</span><span class="a"><b>Risk: less milk; avoid in the first 6 months of breastfeeding</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Ectopic pregnancy</span><span class="a"><b>Benefit: lower risk</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Blood pressure, lipids, blood sugar</span><span class="a"><b>Risk: small adverse changes</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Pelvic inflammatory disease</span><span class="a"><b>Benefit: lower risk</b></span></button>
+    <button class="reveal" style="min-height:170px"><span class="q">Gall bladder, liver adenoma</span><span class="a"><b>Risk: rare</b></span></button>
+  </div>
+  <aside class="notes"><p>0:13–0:17. Park: long-term British studies "have shown that using the pill may give protection against at least 6 diseases: benign breast disorders including fibrocystic disease and fibroadenoma, ovarian cysts, iron-deficiency anaemia, pelvic inflammatory disease, ectopic pregnancy and ovarian cancer." Cardiovascular complications "were positively associated with the oestrogen content of the pill" and the risk "increased substantially with age and cigarette smoking". In a WHO study, combined-pill users had "a 42 per cent decline in milk volume after 18 weeks, compared with a decline of 12 per cent for users of progestogen-only minipills". Park: "Beyond 40 years of age, the pill is not to be prescribed or continued". Current WHO criteria are less strict about age alone; smoking after 35 remains a key exclusion.</p></aside>
+</section>
+
+<section data-title="Pill Checklist" data-tab="Tap What Applies" data-src="Park 27e, Ch 8, Table 21: Check-list for prescription of oral contraceptives">
+  <h2 class="xs">The Health Worker's Pill <em>Checklist</em></h2>
+  <div class="chk" id="chk">
+    <button>Over 40 years</button><button>Over 35 and a heavy smoker</button><button>Seizures</button>
+    <button>Severe pain in calves or thighs</button><button>Symptomatic varicose veins</button><button>Severe chest pain</button>
+    <button>Unusual breathlessness on exertion</button><button>Severe headaches or visual disturbance</button><button>Breastfeeding, baby under 6 months</button>
+    <button>Bleeding between periods or after sex</button><button>Amenorrhoea</button><button>Yellow skin or eyes</button>
+    <button>BP 140/90 mm Hg or more</button><button>Lump in the breast</button><button>Swollen legs</button>
+  </div>
+  <div class="panel tl mt20" id="chkOut" style="font-size:26px"></div>
+  <aside class="notes"><p>0:17–0:21. Park's instruction with the checklist: "If all the above are negative, the woman may be given oral contraceptives. If any are positive, she must first be seen by a doctor." Absolute contraindications in Park: "Cancer of the breast and genitals; liver disease; previous or present history of thromboembolism; cardiac abnormalities; congenital hyperlipidaemia; undiagnosed abnormal uterine bleeding." Conditions needing medical surveillance include age over 40, smoking with age over 35, mild hypertension, chronic renal disease, epilepsy, migraine, nursing mothers in the first 6 months, diabetes and gall bladder disease. Park advises annual examination of pill users.</p></aside>
+</section>
+
+<section data-title="POP and Centchroman" data-tab="Choose a Start Day" data-src="Park 27e, Ch 8: Progestogen-only pill; centchroman (Chhaya). WHO Selected Practice Recommendations 2016 (late POP)">
+  <h2 class="xs">Progestogen-Only Pill and <em>Centchroman</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><span class="kicker">Progestogen-Only Pill</span><ul class="clean" style="font-size:23px">
+      <li>A small daily dose of progestogen, with no break</li>
+      <li>Makes cervical mucus "thick and scanty"</li>
+      <li>For breastfeeding mothers and women who cannot take oestrogen</li>
+      <li>Same time every day: over 3 hours late counts as missed</li></ul></div>
+    <div class="panel am"><span class="kicker">Centchroman (Chhaya)</span><p style="font-size:22px;margin-bottom:10px">Non-steroidal, developed in India. Start on day 1 of a period, on the day of an abortion, or within 4 weeks of childbirth.</p>
+      <div class="form"><label>She starts on <select id="chD"><option value="0">Sunday</option><option value="1" selected>Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option><option value="6">Saturday</option></select></label></div>
+      <p id="chT" style="font-size:24px;margin-top:12px"></p></div>
+  </div>
+  <aside class="notes"><p>0:21–0:25. Park on the POP: it "never gained widespread use because of poor cycle control and an increased pregnancy rate", but has a place for older women for whom the combined pill is contraindicated. Ectopic pregnancies "are more likely to occur in women taking progestogen-only pills". WHO (2016): a POP taken more than 3 hours late needs back-up for the next 2 days. Centchroman (ormeloxifene 30 mg) was developed at the Central Drug Research Institute, Lucknow. Park: "To start with, take one pill at the correct time (mentioned above) and take another pill three days later (2 pills in a week). Then the schedule of these 2 pills per week to be followed for three months. From fourth month onwards, only one pill per week to be taken (the first pill day to be repeated every week)." It can delay periods in some women; rule out pregnancy if a period is missed. Check the programme guidance for its contraindications.</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Long-Acting and Emergency">
+  <div class="big-n">3</div>
+  <h2>Injectables, Implants<br>and <em>Emergency Pills</em></h2>
+  <p>Fewer decisions for the user, and a back-up when things go wrong.</p>
+  <aside class="notes"><p>0:25.</p></aside>
+</section>
+
+<section data-title="Antara" data-tab="Move the Slider" data-src="Park 27e, Ch 8: DMPA; WHO Selected Practice Recommendations, 3rd ed., 2016 (re-injection window)">
+  <h2 class="xs">Injectable MPA: <em>Antara</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><ul class="clean" style="font-size:23px">
+      <li>DMPA 150 mg, deep intramuscular, <b>every 3 months</b></li>
+      <li>First dose in the first 7 days of a period; if breastfeeding, from 6 weeks after delivery</li>
+      <li>Mainly stops ovulation; does not reduce breast milk</li>
+      <li>Irregular bleeding or no periods, weight gain; pregnancy comes about 5.5 months after stopping, on average</li></ul></div>
+    <div>
+      <div class="ctl"><label for="aW">Weeks since her last injection <b id="aWv"></b></label><input type="range" id="aW" min="0" max="24" value="13"></div>
+      <div class="panel" id="aOut" style="font-size:25px;min-height:190px"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:25–0:29. Park: DMPA "gives protection from pregnancy in 99 per cent of women for at least 3 months"; "Studies showed that women discontinuing DMPA became pregnant some 5.5 months (average) after the treatment period. At 2 years, more than 90 per cent of previous users became pregnant." Park also says a woman "breast-feeding a baby less than 6 weeks old should not use progestin-only injectables". Re-injection window: Park allows two weeks early or two weeks late; WHO (2016) allows DMPA up to 2 weeks early and up to 4 weeks late without back-up, as the slider shows. NET-EN 200 mg is given every 2 months; DMPA-SC 104 mg is a subcutaneous form given every 3 months, which can be self-injected. Bone density falls during use, so WHO rates DMPA category 2 for women under 18. [INSERT: the Antara follow-up card or register used in your district]</p></aside>
+</section>
+
+<section data-title="At a Glance" data-src="Park 27e, Ch 8; WHO/JHU Global Handbook 2022 (implants); MoHFW (implant, 2023)">
+  <h2 class="xs">Hormonal Methods <em>at a Glance</em></h2>
+  <table class="t" style="font-size:22px">
+    <tr><th>Method</th><th>How Used</th><th>Main Action</th><th>Remember</th></tr>
+    <tr><td>Combined pill</td><td>Daily, 21 + 7</td><td>Stops ovulation</td><td>Not in early breastfeeding, not for smokers over 35</td></tr>
+    <tr><td>Progestogen-only pill</td><td>Daily, no break</td><td>Thickens cervical mucus</td><td>Same time daily; suits breastfeeding</td></tr>
+    <tr><td>Centchroman</td><td>Twice weekly for 3 months, then weekly</td><td>Endometrium not ready for implantation</td><td>Non-steroidal; periods may be delayed</td></tr>
+    <tr><td>Injectable MPA</td><td>Every 3 months</td><td>Stops ovulation</td><td>Bleeding changes; slow return of fertility</td></tr>
+    <tr><td>Single-rod implant</td><td>Under the skin of the upper arm, 3 years</td><td>Stops ovulation; thick mucus</td><td>Most effective reversible method; quick return of fertility</td></tr>
+    <tr><td>Emergency pill</td><td>Once, as soon as possible</td><td>Delays ovulation</td><td>A back-up, not a regular method</td></tr>
+  </table>
+  <aside class="notes"><p>0:29–0:32. Park describes Norplant (six levonorgestrel capsules, over 5 years) and its two-rod successor; the single-rod etonogestrel implant (68 mg, 3 years) now used in the national programme has a first-year pregnancy rate of about 0.1 per 100 women or lower. Vaginal rings and combined monthly injectables exist but are not in the public basket. Centchroman is a selective oestrogen receptor modulator: it acts on the endometrium so that it is out of step with ovulation.</p></aside>
+</section>
+
+<section data-title="Emergency Pill" data-tab="Move the Slider" data-src="Park 27e, Ch 8: Post-coital contraception; WHO/JHU Global Handbook 2022">
+  <h2 class="xs">Emergency Contraception: <em>How Late Is Too Late?</em></h2>
+  <svg viewBox="0 0 1300 170" style="width:1300px;height:170px" aria-label="Time windows for emergency contraception">
+<defs><pattern id="hE" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="12" height="12" fill="#DCEBE6"/><line x1="0" y1="0" x2="0" y2="12" stroke="#0C5E4E" stroke-width="4" opacity=".35"/></pattern></defs>
+<rect x="260" y="18" width="504" height="36" rx="8" fill="#0C5E4E"/><rect x="764" y="18" width="336" height="36" rx="8" fill="url(#hE)"/>
+<rect x="260" y="72" width="840" height="36" rx="8" fill="#BE651F"/>
+<g font-family="IBM Plex Sans" font-size="22" fill="#15201B" text-anchor="end"><text x="245" y="44">Levonorgestrel pill</text><text x="245" y="98">Copper IUD</text></g>
+<g font-family="IBM Plex Sans" font-size="18" fill="#fff"><text x="274" y="42">Best within 72 hours</text><text x="274" y="96">Within 5 days (120 hours)</text></g>
+<text x="776" y="42" font-family="IBM Plex Sans" font-size="18" fill="#0C5E4E">Less effective</text>
+<line x1="260" y1="122" x2="1268" y2="122" stroke="#8A958F"/>
+<g font-family="IBM Plex Mono" font-size="16" fill="#4B5A52" text-anchor="middle"><text x="260" y="144">0</text><text x="428" y="144">24</text><text x="596" y="144">48</text><text x="764" y="144">72</text><text x="932" y="144">96</text><text x="1100" y="144">120</text><text x="1268" y="144">144</text></g>
+<text x="1268" y="166" text-anchor="end" font-family="IBM Plex Mono" font-size="15" fill="#4B5A52">hours since unprotected sex</text>
+<line id="ecM" x1="428" y1="8" x2="428" y2="118" stroke="#15201B" stroke-width="4"/>
+</svg>
+  <div class="ctl" style="max-width:900px"><label for="eH">Hours since unprotected sex <b id="eHv"></b></label><input type="range" id="eH" min="0" max="144" step="6" value="24"></div>
+  <p id="eT" style="font-size:26px;min-height:80px;margin-top:4px"></p>
+  <aside class="notes"><p>0:32–0:36. Park: "Post-coital (or 'morning after') contraception is recommended within 72 hours of an unprotected intercourse." The IUD method: insert "especially a copper device within 5 days". The hormonal method: "In India Levonorgestrel 0.75 mg tablet is approved for emergency contraception. It is used as one tablet of 0.75 mg within 72 hours of unprotected sex and the 2nd tablet after 12 hours of 1st dose." A single 1.5 mg dose works as well and is now the usual regimen. WHO notes that levonorgestrel can be used up to 120 hours, with falling effectiveness after 72. Uses: unprotected intercourse, contraceptive failure (a burst condom, missed pills) and rape. Emergency pills do not harm an established pregnancy. [INSERT: how ASHAs in your district supply emergency pills]</p></aside>
+</section>
+
+<section class="section" data-title="Part 4: Sterilisation">
+  <div class="big-n">4</div>
+  <h2>Terminal<br><em>Methods</em></h2>
+  <p>One-time, highly effective, and meant to be permanent.</p>
+  <aside class="notes"><p>0:36.</p></aside>
+</section>
+
+<section data-title="Seventy-Three to One" data-tab="Tap to Reveal" data-src="NFHS-6 (2023–24) India fact sheet; Park 27e, Ch 8: Terminal methods">
+  <h2 class="xs">Seventy-Three to <em>One</em></h2>
+  <div class="cols c55 g28 mid">
+    <div><svg viewBox="0 0 770 250" style="width:100%;height:auto" aria-label="73 couples relying on female sterilisation for each one relying on male sterilisation">
+<circle cx="22" cy="18" r="8" fill="#0C5E4E"/><rect x="14" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="58" cy="18" r="8" fill="#0C5E4E"/><rect x="50" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="94" cy="18" r="8" fill="#0C5E4E"/><rect x="86" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="130" cy="18" r="8" fill="#0C5E4E"/><rect x="122" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="166" cy="18" r="8" fill="#0C5E4E"/><rect x="158" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="202" cy="18" r="8" fill="#0C5E4E"/><rect x="194" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="238" cy="18" r="8" fill="#0C5E4E"/><rect x="230" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="274" cy="18" r="8" fill="#0C5E4E"/><rect x="266" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="310" cy="18" r="8" fill="#0C5E4E"/><rect x="302" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="346" cy="18" r="8" fill="#0C5E4E"/><rect x="338" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="382" cy="18" r="8" fill="#0C5E4E"/><rect x="374" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="418" cy="18" r="8" fill="#0C5E4E"/><rect x="410" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="454" cy="18" r="8" fill="#0C5E4E"/><rect x="446" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="490" cy="18" r="8" fill="#0C5E4E"/><rect x="482" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="526" cy="18" r="8" fill="#0C5E4E"/><rect x="518" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="562" cy="18" r="8" fill="#0C5E4E"/><rect x="554" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="598" cy="18" r="8" fill="#0C5E4E"/><rect x="590" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="634" cy="18" r="8" fill="#0C5E4E"/><rect x="626" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="670" cy="18" r="8" fill="#0C5E4E"/><rect x="662" y="29" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="22" cy="76" r="8" fill="#0C5E4E"/><rect x="14" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="58" cy="76" r="8" fill="#0C5E4E"/><rect x="50" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="94" cy="76" r="8" fill="#0C5E4E"/><rect x="86" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="130" cy="76" r="8" fill="#0C5E4E"/><rect x="122" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="166" cy="76" r="8" fill="#0C5E4E"/><rect x="158" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="202" cy="76" r="8" fill="#0C5E4E"/><rect x="194" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="238" cy="76" r="8" fill="#0C5E4E"/><rect x="230" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="274" cy="76" r="8" fill="#0C5E4E"/><rect x="266" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="310" cy="76" r="8" fill="#0C5E4E"/><rect x="302" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="346" cy="76" r="8" fill="#0C5E4E"/><rect x="338" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="382" cy="76" r="8" fill="#0C5E4E"/><rect x="374" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="418" cy="76" r="8" fill="#0C5E4E"/><rect x="410" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="454" cy="76" r="8" fill="#0C5E4E"/><rect x="446" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="490" cy="76" r="8" fill="#0C5E4E"/><rect x="482" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="526" cy="76" r="8" fill="#0C5E4E"/><rect x="518" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="562" cy="76" r="8" fill="#0C5E4E"/><rect x="554" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="598" cy="76" r="8" fill="#0C5E4E"/><rect x="590" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="634" cy="76" r="8" fill="#0C5E4E"/><rect x="626" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="670" cy="76" r="8" fill="#0C5E4E"/><rect x="662" y="87" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="22" cy="134" r="8" fill="#0C5E4E"/><rect x="14" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="58" cy="134" r="8" fill="#0C5E4E"/><rect x="50" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="94" cy="134" r="8" fill="#0C5E4E"/><rect x="86" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="130" cy="134" r="8" fill="#0C5E4E"/><rect x="122" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="166" cy="134" r="8" fill="#0C5E4E"/><rect x="158" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="202" cy="134" r="8" fill="#0C5E4E"/><rect x="194" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="238" cy="134" r="8" fill="#0C5E4E"/><rect x="230" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="274" cy="134" r="8" fill="#0C5E4E"/><rect x="266" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="310" cy="134" r="8" fill="#0C5E4E"/><rect x="302" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="346" cy="134" r="8" fill="#0C5E4E"/><rect x="338" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="382" cy="134" r="8" fill="#0C5E4E"/><rect x="374" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="418" cy="134" r="8" fill="#0C5E4E"/><rect x="410" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="454" cy="134" r="8" fill="#0C5E4E"/><rect x="446" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="490" cy="134" r="8" fill="#0C5E4E"/><rect x="482" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="526" cy="134" r="8" fill="#0C5E4E"/><rect x="518" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="562" cy="134" r="8" fill="#0C5E4E"/><rect x="554" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="598" cy="134" r="8" fill="#0C5E4E"/><rect x="590" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="634" cy="134" r="8" fill="#0C5E4E"/><rect x="626" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="670" cy="134" r="8" fill="#0C5E4E"/><rect x="662" y="145" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="22" cy="192" r="8" fill="#0C5E4E"/><rect x="14" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="58" cy="192" r="8" fill="#0C5E4E"/><rect x="50" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="94" cy="192" r="8" fill="#0C5E4E"/><rect x="86" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="130" cy="192" r="8" fill="#0C5E4E"/><rect x="122" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="166" cy="192" r="8" fill="#0C5E4E"/><rect x="158" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="202" cy="192" r="8" fill="#0C5E4E"/><rect x="194" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="238" cy="192" r="8" fill="#0C5E4E"/><rect x="230" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="274" cy="192" r="8" fill="#0C5E4E"/><rect x="266" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="310" cy="192" r="8" fill="#0C5E4E"/><rect x="302" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="346" cy="192" r="8" fill="#0C5E4E"/><rect x="338" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="382" cy="192" r="8" fill="#0C5E4E"/><rect x="374" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="418" cy="192" r="8" fill="#0C5E4E"/><rect x="410" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="454" cy="192" r="8" fill="#0C5E4E"/><rect x="446" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="490" cy="192" r="8" fill="#0C5E4E"/><rect x="482" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="526" cy="192" r="8" fill="#0C5E4E"/><rect x="518" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="562" cy="192" r="8" fill="#0C5E4E"/><rect x="554" y="203" width="16" height="24" rx="6" fill="#0C5E4E"/>
+<circle cx="598" cy="192" r="8" fill="#BE651F"/><rect x="590" y="203" width="16" height="24" rx="6" fill="#BE651F"/>
+<text x="622" y="214" font-family="IBM Plex Sans" font-weight="600" font-size="20" fill="#BE651F">1 vasectomy</text>
+</svg>
+      <p class="small">Couples relying on female sterilisation (36.5%) and on male sterilisation (0.5%), NFHS-6.</p></div>
+    <div style="display:flex;flex-direction:column;gap:16px">
+      <button class="reveal" style="min-height:150px"><span class="q">Why so few men?</span><span class="a"><b>Fear of weakness and lost wages; programmes aimed at women; men left out of counselling</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">Why should it change?</span><span class="a"><b>Vasectomy is simpler, safer and cheaper: about five cost as much as one tubectomy</b></span></button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:36–0:39. Park reports that female sterilisations make up about 85 per cent of all sterilisations in India and male sterilisations 10–15 per cent, "in spite of the fact that" vasectomy is simpler, safer and cheaper. NFHS-6 shows a much wider gap in current use: 36.5% of currently married women report female sterilisation and 0.5% male sterilisation. Park: each sterilisation "averts 1.5 to 2.5 births per woman". [INSERT: your district's vasectomy and tubectomy numbers from HMIS for the last year]</p></aside>
+</section>
+
+<section data-title="Eligibility" data-tab="Tap to Reveal" data-src="MoHFW: Standards and Quality Assurance in Sterilization Services (2014); CHO guidance booklet (2022)">
+  <h2 class="xs">Who Can Be <em>Sterilised</em>?</h2>
+  <div class="cols c46 g28 top">
+    <div class="panel tl"><ul class="clean" style="font-size:23px">
+      <li>Ever married</li>
+      <li>Woman 22–49 years; man 22–60 years</li>
+      <li>At least one child over 1 year old, unless medically indicated</li>
+      <li>Neither partner already sterilised</li>
+      <li>Informed written consent, free of pressure or inducement</li></ul></div>
+    <div class="cols c2 g20">
+      <button class="reveal" style="min-height:150px"><span class="q">She is 21 and has two children</span><span class="a"><b>Not eligible: under 22</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">He is 35; one child aged 3</span><span class="a"><b>Eligible</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">She is 28; one child aged 6 months</span><span class="a"><b>Not yet: the child should be over 1 year</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">He is 58; his wife had a tubectomy</span><span class="a"><b>Not eligible: she is already sterilised</b></span></button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:39–0:43. These are the Government of India standards (2014). Park still prints an older guideline: husband 25–50 years, wife 20–45 years, two living children, with the lower age limit relaxable for three or more children. Consent: the client signs the standard consent form after counselling; she or he can withdraw at any time before the operation. Counselling must make clear that the operation is meant to be permanent, that it can fail, and that other methods exist. Sterilisation is free in public facilities, with compensation for wage loss; the indemnity scheme is covered with the family welfare programme.</p></aside>
+</section>
+
+<section data-title="Vasectomy" data-tab="Tap to Reveal" data-src="Park 27e, Ch 8: Vasectomy; no-scalpel vasectomy. MoHFW sterilisation standards (2014)">
+  <h2 class="xs">No-Scalpel <em>Vasectomy</em></h2>
+  <div class="cols c2 g28 top">
+    <div class="panel tl"><ul class="clean" style="font-size:23px">
+      <li>Local anaesthesia, one small puncture, no stitches; he walks home</li>
+      <li>Sperm production and hormones continue; sperm are absorbed</li>
+      <li><b>Not sterile at once:</b> condoms until a semen test at 3 months shows no sperm</li>
+      <li>Failure about 0.15 per 100 person-years</li></ul></div>
+    <div class="cols c2 g20">
+      <button class="reveal" style="min-height:150px"><span class="q">Early problems</span><span class="a"><b>Pain, scrotal haematoma, wound infection (about 3%)</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">Sperm granuloma</span><span class="a"><b>Painful lump at 10–14 days; settles</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">Recanalisation</span><span class="a"><b>0–6%: the reason for the semen test and follow-up</b></span></button>
+      <button class="reveal" style="min-height:150px"><span class="q">After the operation</span><span class="a"><b>Scrotal support; no cycling or heavy lifting for a few days</b></span></button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:43–0:48. Park: "the acceptor is not immediately sterile after the operation, usually until approximately 30 ejaculations have taken place. During this intermediate period, another method of contraception must be used." "The most common cause of failure is due to the mistaken identification of the vas." Conventional vasectomy removes at least 1 cm of vas and folds the ends back. Park's advice after conventional vasectomy includes no bath for 24 hours, a scrotal support, no cycling or heavy lifting for 15 days and removal of stitches on the 5th day. No-scalpel vasectomy, introduced with UNFPA support, needs no stitches and has fewer complications. Up to 54 per cent of vasectomised men develop antibodies to their own sperm, which do not harm health but can lower fertility after reversal.</p></aside>
+</section>
+
+<section data-title="Female Sterilisation" data-src="Park 27e, Ch 8: Female sterilisation; laparoscopy; minilaparotomy. MoHFW sterilisation standards (2014)">
+  <h2 class="xs">Female <em>Sterilisation</em></h2>
+  <table class="t" style="font-size:23px">
+    <tr><th></th><th>Minilaparotomy</th><th>Laparoscopic</th></tr>
+    <tr><td>Access</td><td>2.5–3 cm incision, local anaesthesia</td><td>Gas inflates the abdomen; a laparoscope shows the tubes</td></tr>
+    <tr><td>Tubes closed by</td><td>Modified Pomeroy: ligation and excision</td><td>Falope rings or clips</td></tr>
+    <tr><td>When</td><td>Interval, within 7 days of delivery, or with an abortion</td><td>Interval, or with an MTP up to 12 weeks; not within 42 days of delivery</td></tr>
+    <tr><td>Who, where</td><td>Trained doctor; suits PHCs and camps</td><td>Doctor trained in laparoscopy; equipped centres</td></tr>
+  </table>
+  <p class="small mt20 frag">Haemoglobin below 7 g/dL: refer, do not operate. Failure is under 1 per 100 women in the first year (5 per 1,000). She should return for a missed period, fever or abdominal pain: suspect pregnancy, including <b>ectopic</b>.</p>
+  <aside class="notes"><p>0:48–0:52. Park: female sterilisation "can be done as an interval procedure, postpartum or at the time of abortion". Laparoscopy "should be undertaken only in those centres where specialist obstetrician-gynaecologists are available"; it "is not advisable for postpartum patients for 6 weeks following delivery; however, it can be done as a concurrent procedure to MTP". Park calls the minilap (Pomeroy) technique "a revolutionary procedure" and finds it suitable for postpartum tubal sterilisation. Park's follow-up: health workers visit "once between 7-10 days after the operation, and once again between 12 and 18 months". A pregnancy after sterilisation is more likely to be ectopic. The MoHFW Standards (2014) add three rules: clients with haemoglobin below 7 g/dL are not accepted but "referred to higher centres for management"; laparoscopic occlusion is not done with a second-trimester abortion or "in the early post-partum period up to 42 days"; and failure is "less than one pregnancy per 100 women over the first year" (5 per 1,000), about 2 per 100 over 10 years.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 8, and MoHFW sterilisation standards (2014)">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="0"><p style="font-size:29px">Mala-N contains:</p>
+      <button class="opt"><span class="l">A</span>Levonorgestrel 0.15 mg + ethinyl oestradiol 0.03 mg</button><button class="opt"><span class="l">B</span>Norethisterone 1 mg + ethinyl oestradiol 0.05 mg</button><button class="opt"><span class="l">C</span>Levonorgestrel 0.75 mg alone</button><button class="opt"><span class="l">D</span>Ormeloxifene 30 mg</button>
+      <p class="fb" data-fb="Levonorgestrel 0.15 mg with ethinyl oestradiol 0.03 mg: a low-dose combined pill."></p></div>
+    <div class="mcq" data-ans="2"><p style="font-size:29px">After vasectomy, the couple should use another method until:</p>
+      <button class="opt"><span class="l">A</span>The stitches are removed</button><button class="opt"><span class="l">B</span>One week has passed</button><button class="opt"><span class="l">C</span>A semen test shows no sperm, at about 3 months</button><button class="opt"><span class="l">D</span>One year has passed</button>
+      <p class="fb" data-fb="Sperm remain beyond the cut; at least 30 ejaculations or about 3 months, confirmed by semen analysis."></p></div>
+  </div>
+  <aside class="notes"><p>0:52–0:56.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:31px;max-width:1300px;margin-top:20px">
+    <li><span>Mala-N works if taken <b>daily</b>; screen every new user with the checklist.</span></li>
+    <li><span>Breastfeeding: POP, centchroman or (from 6 weeks) <b>Antara</b>, not the combined pill.</span></li>
+    <li><span>Antara every <b>3 months</b>; up to 4 weeks late still protects.</span></li>
+    <li><span>Emergency pill within <b>72 hours</b>; copper IUD within <b>5 days</b>.</span></li>
+    <li><span>Vasectomy is simpler and safer, yet tubectomy outnumbers it <b>73 to 1</b>.</span></li>
+  </ol>
+  <aside class="notes"><p>0:56–0:60. Next: organisation and operation of the family welfare programme, including MTP and the indemnity scheme.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const pills=[...document.querySelectorAll('#pack .pl')];
+function MP(){const miss=pills.filter(p=>p.classList.contains('miss'));const act=miss.filter(p=>+p.dataset.w<4);const n=act.length;
+const wk=act.map(p=>+p.dataset.w);let t;
+if(!miss.length)t='Tap the pills she missed.';
+else if(!n)t='<b>Iron pills only:</b> missing them does not reduce protection.';
+else if(n<3)t='<b>'+n+' hormone pill'+(n>1?'s':'')+' missed:</b> take one as soon as she remembers (two in one day is fine), then carry on. No back-up needed.';
+else{t='<b>'+n+' hormone pills missed:</b> take one now and carry on; use condoms or avoid sex until she has taken 7 hormone pills in a row.';
+if(wk.includes(3))t+=' Finish the hormone pills and start a new pack at once, <b>skipping the iron pills</b>.';
+if(wk.includes(1))t+=' Unprotected sex in the past 5 days? Consider <b>emergency contraception</b>.';}
+$('mpT').innerHTML=t;}
+pills.forEach(p=>p.addEventListener('click',e=>{e.stopPropagation();p.classList.toggle('miss');const on=p.classList.contains('miss'),iron=+p.dataset.w===4;
+p.querySelector('circle').setAttribute('fill',on?'#BE651F':(iron?'#8B5A3C':'#FAFBF7'));p.querySelector('text').setAttribute('fill',on||iron?'#fff':'#0C5E4E');MP();}));MP();
+const cb=[...document.querySelectorAll('#chk button')];
+function CK(){const k=cb.filter(b=>b.classList.contains('on')).length;
+$('chkOut').innerHTML=k?'<b class="am">'+k+' positive:</b> she must first be seen by a doctor.':'<b style="color:var(--teal)">All negative:</b> she may be given oral contraceptives.';}
+cb.forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');CK();}));CK();
+const D=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+function CH(){const d=+$('chD').value;$('chT').innerHTML='Weeks 1–12: <b>'+D[d]+' and '+D[(d+3)%7]+'</b>.<br>From week 13: every <b>'+D[d]+'</b>, for as long as she needs protection.';}
+$('chD').addEventListener('change',CH);$('chD').addEventListener('click',e=>e.stopPropagation());CH();
+function AW(){const w=+$('aW').value;$('aWv').textContent=w+' weeks';let t;
+if(w<11)t='<b>Too early.</b> The next dose is due at 13 weeks; it can be given from 11 weeks.';
+else if(w<=13)t='<b style="color:var(--teal)">Give the injection.</b> This is on time.';
+else if(w<=17)t='<b style="color:var(--teal)">Give the injection.</b> She is late, but within the 4-week grace period: still protected, no back-up needed.';
+else t='<b class="am">Too late for the grace period.</b> Give it only if you are reasonably sure she is not pregnant; she needs condoms or abstinence for 7 days. Unprotected sex in the past 5 days? Consider emergency contraception.';
+$('aOut').innerHTML=t;}
+$('aW').addEventListener('input',AW);AW();
+function EH(){const h=+$('eH').value;$('eHv').textContent=h+' hours';const x=260+7*h;$('ecM').setAttribute('x1',x);$('ecM').setAttribute('x2',x);let t;
+if(h<=72)t='<b style="color:var(--teal)">Levonorgestrel 1.5 mg now</b> (or 0.75 mg twice, 12 hours apart): the sooner, the better. A <b>copper IUD</b> is even more effective and keeps working.';
+else if(h<=120)t='<b class="am">Past 72 hours</b> the pill works less well. Offer a <b>copper IUD</b>, which still works up to 5 days after sex.';
+else t='<b class="am">Too late for emergency contraception.</b> Advise a pregnancy test if the next period is late, and start a regular method now.';
+$('eT').innerHTML=t;}
+$('eH').addEventListener('input',EH);EH();})();
+</script>
