@@ -1,0 +1,701 @@
+<!--meta
+{"short":"Adolescent Health and School Health","part":"Demography, Family Planning and RMNCH+A","title":"Adolescent Health, RKSK and <em>School Health</em>","sub":"Who Adolescents Are; The Growth Spurt; Why Adolescents Matter; Six Priorities of RKSK; The 7Cs; Community, Facility and Convergence; Peer Educators; Adolescent Friendly Health Clinics; Weekly IFA and Anaemia; History of School Health; Objectives and Aspects; The Healthful Classroom; Health and Wellness Ambassadors; The School Health Calendar",
+"codes":["CM 10.8"],
+"desc":"One-hour interactive lecture on adolescent and school health: who adolescents are and which programmes reach them at each age, the second growth spurt and the changes of adolescence, why adolescents matter (NFHS-6), the Rashtriya Kishor Swasthya Karyakram (six priorities, the 7Cs, community, facility and convergence strategies, peer educators, Adolescent Health Days and Adolescent Friendly Health Clinics), weekly iron and folic acid and the anaemia test-and-treat pathway of 2026, and the school health service (history, objectives and aspects, standards for a healthful classroom, Health and Wellness Ambassadors under Ayushman Bharat and the school health calendar).",
+"notes":"60-minute plan: opening 3 min, one age many programmes 3, growth spurt 4, why adolescents 3, six priorities 4, 7Cs 3, four ways to reach 4, peer educators 4, fix this clinic 5, weekly blue 4, Baroda to Ayushman Bharat 3, objectives and aspects 4, the classroom 4, two teachers 3, school calendar 4, quick check 3, take-home 2.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M80 476 H480' fill='none' stroke='#0C5E4E' stroke-width='14' stroke-linecap='round'/><path d='M150 476 V378 M280 476 V306 M410 476 V232' fill='none' stroke='#0C5E4E' stroke-width='14' stroke-linecap='round'/><circle cx='150' cy='340' r='24' fill='none' stroke='#0C5E4E' stroke-width='14'/><circle cx='280' cy='266' r='26' fill='none' stroke='#0C5E4E' stroke-width='14'/><circle cx='410' cy='186' r='30' fill='#BE651F'/><path d='M150 286 L280 210 L404 120' fill='none' stroke='#BE651F' stroke-width='8' stroke-linecap='round' stroke-dasharray='4 22'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Ch 9: School health service; physical growth. Ch 7: RKSK; adolescent health under RMNCH+A (ARSH, WIFS, Menstrual Hygiene Scheme). Ch 8: Contraception and adolescence.",
+"Ministry of Health and Family Welfare. <i>Rashtriya Kishor Swasthya Karyakram: Operational Framework</i>, and <i>Strategy Handbook</i>. New Delhi: MoHFW; January 2014.",
+"Ministry of Health and Family Welfare. <i>Anemia Mukt Bharat Abhiyaan: Operational Guidelines</i>. New Delhi: MoHFW, National Health Mission; 2026.",
+"Ministry of Health and Family Welfare. <i>RBSK 2.0: Operational Guidelines</i>. New Delhi: MoHFW, National Health Mission; 2026.",
+"MoHFW and MHRD. <i>Operational Guidelines on School Health Programme under Ayushman Bharat</i>. New Delhi; April 2018.",
+"NCERT. <i>Curriculum on Health and Wellness of School Going Children</i> (School Health Programme, Ayushman Bharat). New Delhi: NCERT; released 12 February 2020 (PIB, PRID 1603022).",
+"IIPS and MoHFW. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>. Mumbai: IIPS. <i>The Prohibition of Child Marriage Act, 2006</i> (Act No. 6 of 2007).",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.who4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.wt{font:inherit;position:relative;border:2px solid #C9D1CC;border-radius:16px;background:#fff;padding:16px 18px 18px;cursor:pointer;text-align:left;color:var(--ink);min-height:268px}
+.wt svg{width:88px;height:88px;display:block;margin-bottom:10px}
+.wt b{display:block;font-size:29px;line-height:1.2}
+.wt span{display:block;font-size:23px;color:var(--ink-soft);line-height:1.3;margin-top:8px}
+.wt.on{border-color:var(--amber);background:var(--amber-tint)}
+.wt i{position:absolute;top:16px;right:16px;font-style:normal;font-size:20px;font-weight:600;padding:3px 14px;border-radius:999px;background:#DCEFE0;color:#1F5C38;display:none}
+.chk .wt{cursor:default;border-color:#2F7D4E;background:#F1F8F3}
+.chk .wt i{display:block}
+.w4c{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:18px}
+#w4F{font-size:25px;line-height:1.38;min-height:70px;padding:12px 20px}
+#w4F b{color:var(--teal)}
+#agV .ab.off{opacity:.3}
+#agV .ab.on rect{stroke:#BE651F;stroke-width:4}
+#agP{font-size:24px;line-height:1.45;padding:12px 22px;min-height:118px;margin-top:6px}
+#agP b{color:var(--teal)}
+#spV .sp.off{opacity:.25}
+#spT{font-size:24px;line-height:1.4;margin:6px 0 0;min-height:66px}
+#spT b{color:var(--teal)}
+.chg .reveal{min-height:132px}
+.chg .reveal .q{font-size:27px}
+.chg .reveal.open .a b{font-size:22px;line-height:1.35}
+.st4 .reveal{min-height:236px;padding:14px 18px}
+.st4 .reveal .q{font-size:22px;line-height:1.3}
+.st4 .reveal .q .n{display:block;font-family:var(--font-display);font-size:62px;line-height:1.05;color:var(--teal);margin-bottom:6px}
+.st4 .reveal.open .a b{font-size:21px}
+.spool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px;margin-bottom:14px}
+.sc{font:inherit;font-size:23px;font-weight:600;padding:9px 16px;border-radius:10px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.2;text-align:left}
+.sc.sel{border-color:var(--amber);background:var(--amber-tint)}
+.sc.wrong{animation:shk .5s}
+.sc.ok{cursor:default;border-color:rgba(21,32,27,.12);background:rgba(255,255,255,.85);font-size:20px;padding:5px 11px}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.szs{display:grid;gap:14px}
+.sz{border:2px dashed #B9C2BC;border-radius:14px;padding:10px 14px;cursor:pointer;background:#fff}
+.sz h4{margin:0;font-size:26px;font-family:var(--font-body);color:var(--teal);line-height:1.2}
+.sz .sub{font-size:20px;color:var(--ink-soft);margin:2px 0 8px;line-height:1.25}
+.szl{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.sfb{font-size:23px;min-height:34px;margin-top:12px;line-height:1.35}
+.sfb b{color:var(--teal)}
+.srs{margin-left:12px}
+#prS .sz{min-height:150px}
+#prS .spool{min-height:110px}
+#wyS .sz{min-height:300px}
+#clS .sz{min-height:262px;padding:10px 10px}
+#clS .sz h4{font-size:24px}
+#clS .sc.ok{font-size:19px}
+.c7 .reveal{min-height:200px;padding:14px 18px}
+.c7 .reveal .q{font-size:31px}
+.c7 .reveal.open .a b{font-size:23px;line-height:1.35}
+.c7 .shift{font-size:23px;line-height:1.4;padding:14px 18px}
+.c7 .shift b{color:var(--teal)}
+.pe3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:6px 0 14px}
+.pe3 div{border:2px solid #D5DBD7;border-radius:14px;background:#fff;padding:10px 14px}
+.pe3 b{display:block;font-family:var(--font-display);font-size:52px;line-height:1.05;color:var(--teal)}
+.pe3 span{display:block;font-size:22px;line-height:1.3;color:var(--ink-soft)}
+.pebar{height:40px;border-radius:10px;background:#E6EBE8;overflow:hidden;position:relative}
+#peF{height:100%;background:linear-gradient(90deg,#0C5E4E 0%,#0C5E4E var(--lo,30%),#7FB3A5 var(--lo,30%),#7FB3A5 100%);width:40%}
+#peT{font-size:24px;line-height:1.4;margin:10px 0 0;min-height:66px}
+#peT b{color:var(--teal)}
+.pew{font-size:23px;line-height:1.38;padding:16px 22px}
+.pew h3{margin:0 0 6px}
+.pew ul{margin:0 0 10px;padding-left:26px}
+.pew li{margin:3px 0}
+.fxg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.fxb{font:inherit;font-size:25px;font-weight:600;min-height:172px;padding:12px 14px;border-radius:14px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.28;text-align:left}
+.fxb .fx{display:none;font-weight:400;font-size:19px;line-height:1.3;margin-top:8px;color:#1F5C38}
+.fxb.on{border-color:var(--amber);background:var(--amber-tint)}
+.chk .fxb{cursor:default}
+.chk .fxb.yes{border-color:#C2416B;background:#FBE3EA}
+.chk .fxb.yes .fx{display:block}
+.chk .fxb.no{opacity:.55}
+.chk .fxb.no.on{opacity:1;border-style:dashed;border-color:var(--amber)}
+#fxF{font-size:24px;line-height:1.35;min-height:66px;padding:12px 18px}
+#fxF b{color:var(--teal)}
+.tg{display:flex;gap:10px;flex-wrap:wrap}
+.tg button{font:inherit;font-size:22px;font-weight:600;padding:9px 18px;border-radius:999px;cursor:pointer;border:2px solid var(--teal-tint);background:#fff;color:var(--teal)}
+.tg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.ifb button{font-size:24px;padding:12px 22px}
+.ifw{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;margin-top:20px}
+#ifP{font-size:28px;line-height:1.45;padding:20px 28px;min-height:280px}
+#ifP b{color:var(--teal)}
+.tlr{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 16px}
+.tlr button{font:inherit;font-family:var(--font-display);font-size:32px;padding:10px 22px;border-radius:14px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer}
+.tlr button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+#tlP{font-size:30px;line-height:1.45;padding:20px 28px;min-height:250px}
+#tlP h3{margin:0 0 8px;color:var(--teal)}
+.obj{margin:0;padding-left:30px;font-size:24px;line-height:1.32}
+.obj li{margin:7px 0}
+.asp{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.asp .reveal{min-height:118px;padding:10px 12px}
+.asp .reveal .q{font-size:23px;line-height:1.2}
+.asp .reveal.open .a b{font-size:20px;line-height:1.3}
+.crw{display:grid;grid-template-columns:1fr 600px;gap:30px;align-items:start}
+.crw .ctl{margin:0 0 6px}
+.crl{display:flex;gap:10px;align-items:center;font-size:23px;margin:2px 0 6px}
+.crl .tg button{font-size:21px;padding:6px 16px}
+.vdl{list-style:none;margin:6px 0 0;padding:0;font-size:23px;line-height:1.35}
+.vdl li{padding:4px 12px;border-radius:10px;margin:4px 0;background:#F1F8F3;border:2px solid #CFE6D7}
+.vdl li.bad{background:#FBE3EA;border-color:#E9B4C5}
+.vdl li b{display:inline-block;min-width:34px}
+#crV{width:100%;height:auto;display:block}
+.crs{font-size:22px;line-height:1.38;padding:10px 16px;margin-top:10px}
+.crs b{color:var(--teal)}
+.ambw{display:grid;grid-template-columns:1fr 1.15fr;gap:30px}
+.amb{font-size:24px;line-height:1.4;padding:16px 22px}
+.amb ul{margin:4px 0 0;padding-left:26px}
+.amb li{margin:6px 0}
+.amb b{color:var(--teal)}
+.thm{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;counter-reset:th;margin:0;padding:0;list-style:none}
+.thm li{counter-increment:th;font-size:22px;line-height:1.25;padding:8px 12px 8px 50px;border-radius:10px;background:#fff;border:2px solid #D5DBD7;position:relative}
+.thm li::before{content:counter(th);position:absolute;left:12px;top:7px;font-family:var(--font-display);font-size:24px;color:var(--amber)}
+.qc3 .mcq p{font-size:26px;line-height:1.3}
+.qc3 .mcq .opt{font-size:23px}
+</style>
+
+<section data-title="Four Sixteen-Year-Olds" data-run="Opening Question" data-tab="Tap to Choose" data-src="RKSK Operational Framework (MoHFW, 2014): target groups and universal coverage; teaching examples">
+  <h2 class="xs">Four Sixteen-Year-Olds. <em>Whom Does RKSK Cover?</em></h2>
+  <div id="w4">
+    <div class="who4">
+      <button class="wt"><i>Covered</i><svg viewBox="0 0 88 88" aria-hidden="true"><path d="M10 24 h26 a7 7 0 0 1 7 7 v40 a7 7 0 0 0 -7 -7 h-26z M78 24 h-26 a7 7 0 0 0 -7 7 v40 a7 7 0 0 1 7 -7 h26z" fill="none" stroke="#0C5E4E" stroke-width="4.5" stroke-linejoin="round"/></svg><b>A girl in Class 11</b><span>in a town school</span></button>
+      <button class="wt"><i>Covered</i><svg viewBox="0 0 88 88" aria-hidden="true"><path d="M14 74 H74 M44 74 V44 M44 48 C44 33 31 26 17 26 C17 41 28 48 44 48 M44 42 C44 27 57 18 71 18 C71 33 60 42 44 42" fill="none" stroke="#0C5E4E" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></svg><b>A boy who left school</b><span>works on the family farm</span></button>
+      <button class="wt"><i>Covered</i><svg viewBox="0 0 88 88" aria-hidden="true"><circle cx="33" cy="48" r="18" fill="none" stroke="#0C5E4E" stroke-width="4.5"/><circle cx="55" cy="48" r="18" fill="none" stroke="#0C5E4E" stroke-width="4.5"/><path d="M27 22 l6 -8 l6 8 z" fill="#BE651F"/></svg><b>A girl married last year</b><span>lives with her in-laws</span></button>
+      <button class="wt"><i>Covered</i><svg viewBox="0 0 88 88" aria-hidden="true"><path d="M10 74 H78 M16 74 V40 l15 -11 l15 11 V74 M46 74 V20 h26 V74 M53 30 h4 M61 30 h4 M53 42 h4 M61 42 h4 M53 54 h4 M61 54 h4 M27 52 h8 v12 h-8z" fill="none" stroke="#0C5E4E" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></svg><b>A boy in Class 10</b><span>in a city slum</span></button>
+    </div>
+    <div class="w4c">
+      <div><button class="btn" id="w4C">Check</button> <button class="btn sm" id="w4R">Reset</button></div>
+      <div class="panel" id="w4F">Tap everyone the programme covers, then check.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:00–0:03. Ask for a show of hands on each of the four before anyone taps; most groups leave out the married girl or the boy out of school. The RKSK Operational Framework: the strategy "focuses on age groups 10-14 years and 15-19 years with universal coverage, i.e. males and females; urban and rural; in school and out of school; married and unmarried; and vulnerable and under-served." The married adolescent has her own column in the RKSK programme matrix, with antenatal care, contraception and birth preparedness. The farm boy is reached through peer educators and Adolescent Health Days, not schools. The point to land: an adolescent programme that works only through schools misses the adolescents at highest risk.</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: Adolescence">
+  <h2>Adolescence:<br><em>The Second Decade</em></h2>
+  <p>Who adolescents are, how they grow,<br>and why they matter now.</p>
+  <aside class="notes"><p>0:03.</p></aside>
+</section>
+
+<section data-title="One Age, Many Programmes" data-tab="Move the Slider" data-src="RKSK Operational Framework (MoHFW, 2014): adolescents and young people; Anemia Mukt Bharat Abhiyaan Operational Guidelines (MoHFW, 2026); RBSK; Prohibition of Child Marriage Act, 2006">
+  <h2 class="xs">One Age, <em>Many Programmes</em></h2>
+  <div class="ctl"><label for="agS">Age <b id="agSv"></b></label><input type="range" id="agS" min="5" max="24" step="1" value="12"></div>
+  <svg viewBox="0 0 1500 356" id="agV" style="width:100%;height:auto" aria-label="Age bands from 5 to 25 years: adolescents 10 to 19 (early 10 to 14, late 15 to 19); young people 10 to 24; RBSK from birth to 18; RKSK 10 to 19; weekly iron and folic acid, pink tablet 5 to 9 and blue tablet 10 to 19; deworming 1 to 19; peer educators chosen at 15 to 19.">
+<text x="20" y="37" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Adolescents</text>
+<g class="ab" id="agE" data-lo="10" data-hi="15"><rect x="612" y="12" width="276" height="34" rx="8" fill="#DDEEE9"/><text x="750" y="36" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">Early, 10–14</text></g>
+<g class="ab" id="agL" data-lo="15" data-hi="20"><rect x="892" y="12" width="276" height="34" rx="8" fill="#C7E2DA"/><text x="1030" y="36" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">Late, 15–19</text></g>
+<text x="20" y="79" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Young People</text>
+<g class="ab" id="agY" data-lo="10" data-hi="25"><rect x="612" y="54" width="836" height="34" rx="8" fill="#E6EBE8"/><text x="1030" y="78" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">10–24</text></g>
+<text x="20" y="121" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">RBSK</text>
+<g class="ab" id="agR" data-lo="5" data-hi="19"><rect x="332" y="96" width="780" height="34" rx="8" fill="#E6EBE8"/><text x="722" y="120" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">from birth to 18 years</text></g>
+<path d="M316,113 l12,-9 v18 z" fill="#9AA59F"/>
+<text x="20" y="163" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">RKSK</text>
+<g class="ab" id="agK" data-lo="10" data-hi="20"><rect x="612" y="138" width="556" height="34" rx="8" fill="#DDEEE9"/><text x="890" y="162" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">10–19, every adolescent</text></g>
+<text x="20" y="205" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Weekly IFA</text>
+<g class="ab" id="agPk" data-lo="5" data-hi="10"><rect x="332" y="180" width="276" height="34" rx="8" fill="#F6D5DF"/><text x="470" y="204" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">Pink, 5–9</text></g>
+<g class="ab" id="agB" data-lo="10" data-hi="20"><rect x="612" y="180" width="556" height="34" rx="8" fill="#D3E1F5"/><text x="890" y="204" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">Blue, 10–19</text></g>
+<text x="20" y="247" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Deworming</text>
+<g class="ab" id="agD" data-lo="5" data-hi="20"><rect x="332" y="222" width="836" height="34" rx="8" fill="#E6EBE8"/><text x="750" y="246" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">twice a year, 1–19 years</text></g>
+<path d="M316,239 l12,-9 v18 z" fill="#9AA59F"/>
+<text x="20" y="289" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Peer Educators</text>
+<g class="ab" id="agQ" data-lo="15" data-hi="20"><rect x="892" y="264" width="276" height="34" rx="8" fill="#F6E3D3"/><text x="1030" y="288" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">chosen at 15–19</text></g>
+<line x1="330" y1="312" x2="1462" y2="312" stroke="#15201B" stroke-width="3"/>
+<line x1="330" y1="306" x2="330" y2="320" stroke="#15201B" stroke-width="3"/>
+<text x="330" y="344" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">5</text>
+<line x1="386" y1="309" x2="386" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="442" y1="309" x2="442" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="498" y1="309" x2="498" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="554" y1="309" x2="554" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="610" y1="306" x2="610" y2="320" stroke="#15201B" stroke-width="3"/>
+<text x="610" y="344" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">10</text>
+<line x1="666" y1="309" x2="666" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="722" y1="309" x2="722" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="778" y1="309" x2="778" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="834" y1="309" x2="834" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="890" y1="306" x2="890" y2="320" stroke="#15201B" stroke-width="3"/>
+<text x="890" y="344" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">15</text>
+<line x1="946" y1="309" x2="946" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1002" y1="309" x2="1002" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1058" y1="309" x2="1058" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1114" y1="309" x2="1114" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1170" y1="306" x2="1170" y2="320" stroke="#15201B" stroke-width="3"/>
+<text x="1170" y="344" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">20</text>
+<line x1="1226" y1="309" x2="1226" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1282" y1="309" x2="1282" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1338" y1="309" x2="1338" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1394" y1="309" x2="1394" y2="315" stroke="#15201B" stroke-width="1.5"/>
+<line x1="1450" y1="306" x2="1450" y2="320" stroke="#15201B" stroke-width="3"/>
+<text x="1450" y="344" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">25 years</text>
+<g id="agM" transform="translate(0,0)"><line x1="0" y1="4" x2="0" y2="312" stroke="#BE651F" stroke-width="4"/><circle cx="0" cy="312" r="10" fill="#BE651F"/></g>
+</svg>
+  <div class="panel tl" id="agP"></div>
+  <aside class="notes"><p>0:03–0:06. The RKSK framework: "Adolescents (10–19 years) constitute about one-fifth of India's population and young people (10–24 years) about one-third of the population." RKSK splits adolescents into 10–14 and 15–19 because needs differ: puberty and nutrition dominate early, marriage, sex, work and substance use later. Bars are drawn to the 20th birthday for "10–19". IFA doses are from the Anaemia Mukt Bharat Abhiyaan guidelines (2026): children 5–9, weekly pink tablet (45 mg iron, 400 µg folic acid); adolescents 10–19, weekly blue tablet (60 mg iron, 500 µg folic acid); non-pregnant, non-lactating women 20–49, weekly red tablet. Deworming covers 1–19 years. The Prohibition of Child Marriage Act, 2006 defines a child as a male under 21 or a female under 18. Ask the class to stop the slider at their own age and read what still reaches them.</p></aside>
+</section>
+
+<section data-title="A Second Growth Spurt" data-tab="Tap Girls or Boys" data-src="Park 27e, Ch 9: Physical growth (growth spurt; height); NCERT Curriculum on Health and Wellness (2020), Theme 1: Growing Up Healthy">
+  <h2 class="xs">A Second <em>Growth Spurt</em></h2>
+  <div class="cols c55 g40 top">
+    <div>
+      <div class="tg"><button id="spGb">Girls</button><button id="spBb">Boys</button></div>
+      <svg viewBox="0 0 770 360" id="spV" style="width:100%;height:auto" aria-label="During the growth spurt girls add about 16 centimetres and boys about 20. Indian girls reach 98 per cent of final height at about 16.5 years, boys at about 17.75 years.">
+<g class="sp" id="spG">
+<rect x="70" y="282" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="271" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="260" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="249" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="238" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="227" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="216" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="205" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="194" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="183" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="172" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="161" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="150" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="139" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="128" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<rect x="70" y="117" width="70" height="8" rx="2" fill="#0C5E4E"/>
+<text x="105" y="108" text-anchor="middle" font-family="Fraunces" font-size="30" fill="#0C5E4E">16 cm</text>
+<text x="105" y="318" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Girls</text></g>
+<g class="sp" id="spB">
+<rect x="210" y="282" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="271" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="260" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="249" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="238" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="227" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="216" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="205" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="194" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="183" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="172" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="161" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="150" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="139" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="128" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="117" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="106" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="95" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="84" width="70" height="8" rx="2" fill="#BE651F"/>
+<rect x="210" y="73" width="70" height="8" rx="2" fill="#BE651F"/>
+<text x="245" y="64" text-anchor="middle" font-family="Fraunces" font-size="30" fill="#BE651F">20 cm</text>
+<text x="245" y="318" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Boys</text></g>
+<text x="175" y="350" text-anchor="middle" font-family="IBM Plex Sans" font-size="19" fill="#4B5A52">Added during the spurt (about)</text>
+<line x1="400" y1="250" x2="700" y2="250" stroke="#15201B" stroke-width="3"/>
+<line x1="400" y1="244" x2="400" y2="256" stroke="#15201B" stroke-width="2.5"/>
+<text x="400" y="282" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#15201B">10</text>
+<line x1="430" y1="246" x2="430" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="460" y1="246" x2="460" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="490" y1="246" x2="490" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="520" y1="246" x2="520" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="550" y1="244" x2="550" y2="256" stroke="#15201B" stroke-width="2.5"/>
+<text x="550" y="282" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#15201B">15</text>
+<line x1="580" y1="246" x2="580" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="610" y1="246" x2="610" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="640" y1="246" x2="640" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="670" y1="246" x2="670" y2="254" stroke="#15201B" stroke-width="1.5"/>
+<line x1="700" y1="244" x2="700" y2="256" stroke="#15201B" stroke-width="2.5"/>
+<text x="700" y="282" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#15201B">20</text>
+<g class="sp" id="spG2"><line x1="595.0" y1="126" x2="595.0" y2="250" stroke="#0C5E4E" stroke-width="4"/><circle cx="595.0" cy="250" r="8" fill="#0C5E4E"/><text x="587.0" y="132" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="21" fill="#0C5E4E">Girls 16.5</text></g>
+<g class="sp" id="spB2"><line x1="632.5" y1="160" x2="632.5" y2="250" stroke="#BE651F" stroke-width="4"/><circle cx="632.5" cy="250" r="8" fill="#BE651F"/><text x="640.5" y="166" text-anchor="start" font-family="IBM Plex Sans" font-weight="600" font-size="21" fill="#BE651F">Boys 17.75</text></g>
+<text x="550" y="318" text-anchor="middle" font-family="IBM Plex Sans" font-size="19" fill="#4B5A52">Age at 98% of final height</text>
+<text x="550" y="342" text-anchor="middle" font-family="IBM Plex Sans" font-size="19" fill="#4B5A52">(years)</text>
+</svg>
+      <p id="spT"></p>
+      <p class="lede" style="font-size:25px;margin:8px 0 0">Every change brings a health need: iron, correct information, and someone safe to talk to.</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Three Kinds of Change</h3>
+      <div class="cols g20 chg" style="grid-template-columns:1fr">
+        <div class="reveal"><div class="q">The Body</div><div class="a"><b>The growth spurt, then puberty: menstruation in girls, nocturnal emissions in boys, secondary sexual characteristics.</b></div></div>
+        <div class="reveal"><div class="q">The Mind</div><div class="a"><b>New emotions and attraction; worry about body image: complexion, height, what the media shows.</b></div></div>
+        <div class="reveal"><div class="q">The Social World</div><div class="a"><b>Friends matter more than family. Shame, myths and taboos around menstruation. For some, early marriage and adult roles.</b></div></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:06–0:10. Park: "During growth spurt, boys add something like 20 cm in their height, and girls gain about 16 cm. The spurt is followed by a rapid slowing of growth. Indian girls reach 98 per cent of their final height on an average by the age of 16.5 years, and boys reach the same stage by the age of 17.75 years." Park counts secondary sexual characteristics as part of growth. The three kinds of change follow the NCERT school health curriculum (Theme 1, Growing Up Healthy, upper primary stage): physical changes in girls and boys "including onset of puberty, menstruation and nocturnal emission", psycho-social and emotional changes, body image, and the shame, myths and taboos around them. The curriculum's sources of help are the bridge to the programmes that follow. Menstruating girls are named as a vulnerable group in the Anaemia Mukt Bharat Abhiyaan guidelines.</p></aside>
+</section>
+
+<section data-title="Why Adolescents?" data-tab="Tap a Figure" data-src="RKSK Operational Framework (MoHFW, 2014); NFHS-6 (2023–24) India fact sheet, with NFHS-5 (2019–21) for comparison">
+  <h2 class="xs">Why <em>Adolescents?</em></h2>
+  <p class="lede" style="font-size:27px;margin:0 0 16px">"Adolescents (10–19 years) constitute about one-fifth of India's population."</p>
+  <div class="cols c4 g20 st4">
+    <div class="reveal"><div class="q"><span class="n">20.1%</span>of women aged 20–24 were married before 18</div><div class="a"><b>NFHS-5: 23.3%. Urban 11.4%, rural 23.3%.</b></div></div>
+    <div class="reveal"><div class="q"><span class="n">15.9%</span>of men aged 25–29 were married before 21</div><div class="a"><b>NFHS-5: 17.7%.</b></div></div>
+    <div class="reveal"><div class="q"><span class="n">6.7%</span>of women aged 15–19 were already mothers or pregnant</div><div class="a"><b>NFHS-5: 6.8%. Almost no change.</b></div></div>
+    <div class="reveal"><div class="q"><span class="n">79.2%</span>of women aged 15–24 use a hygienic method in menstruation</div><div class="a"><b>NFHS-5: 77.6%. One in five still does not.</b></div></div>
+  </div>
+  <p class="small mt10">NFHS-6 (2023–24), India.</p>
+  <p class="lede" style="font-size:26px">Child marriage and teenage pregnancy are falling slowly.<br>The window to act is the second decade itself.</p>
+  <aside class="notes"><p>0:10–0:13. The RKSK framework continues: the large share of adolescents "represents a huge opportunity that can transform the social and economic fortunes of the country", but many face "structural poverty, social discrimination, negative social norms, inadequate education, and early marriage and child-bearing". Park gives the figure behind RKSK's launch: "253 million adolescents". The four tiles are NFHS-6 (2023–24) India figures with NFHS-5 for comparison; the urban and rural split is given only for child marriage. NFHS-6's fact sheet carries no anaemia figures, so anaemia is not on this page; use the NFHS-6 national report when it appears. Ask: which of the four would change fastest if girls stayed in school until 18?</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: RKSK">
+  <h2>RKSK:<br><em>Reaching Adolescents Where They Are</em></h2>
+  <p>Six priorities, seven Cs,<br>peers and friendly clinics.</p>
+  <aside class="notes"><p>0:13. Launched in January 2014 (Park).</p></aside>
+</section>
+
+<section data-title="Six Priorities" data-tab="Tap a Card, Then a Box" data-src="RKSK Operational Framework (MoHFW, 2014): six strategic priorities and objectives; Park 27e, Ch 7: Rashtriya Kishor Swasthya Karyakram">
+  <h2 class="xs">Beyond Reproductive Health: <em>Six Priorities</em></h2>
+  <div class="srt" id="prS">
+    <div class="spool">
+      <button class="sc" data-z="n" data-fb="Nutrition: reduce iron-deficiency anaemia in girls and boys.">Anaemia in girls and boys</button>
+      <button class="sc" data-z="s" data-fb="Sexual and reproductive health: reduce teenage pregnancies.">Teenage pregnancy</button>
+      <button class="sc" data-z="u" data-fb="Substance misuse: awareness of the effects of tobacco, alcohol and drugs.">Tobacco and gutkha</button>
+      <button class="sc" data-z="v" data-fb="Injuries and violence, including gender-based violence.">Gender-based violence</button>
+      <button class="sc" data-z="m" data-fb="Mental health: address the mental health concerns of adolescents.">Depression</button>
+      <button class="sc" data-z="c" data-fb="NCDs: behaviour change now, against hypertension and diabetes later.">Habits that lead to diabetes</button>
+      <button class="sc" data-z="n" data-fb="Nutrition: malnutrition includes overweight and obesity.">Overweight and obesity</button>
+      <button class="sc" data-z="v" data-fb="Injuries and violence: road traffic injuries.">Road traffic injuries</button>
+      <button class="sc" data-z="s" data-fb="Sexual and reproductive health: birth preparedness and early parenting support for adolescent parents.">Support for adolescent parents</button>
+      <button class="sc" data-z="u" data-fb="Substance misuse.">Alcohol and drugs</button>
+      <button class="sc" data-z="c" data-fb="NCDs: inactivity is a risk factor to change early.">Physical inactivity</button>
+      <button class="sc" data-z="m" data-fb="Mental health.">Stress and anxiety</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(3,1fr)">
+      <div class="sz" data-z="n"><h4>Nutrition</h4><div class="szl"></div></div>
+      <div class="sz" data-z="s"><h4>Sexual and Reproductive Health</h4><div class="szl"></div></div>
+      <div class="sz" data-z="c"><h4>Non-Communicable Diseases</h4><div class="szl"></div></div>
+      <div class="sz" data-z="u"><h4>Substance Misuse</h4><div class="szl"></div></div>
+      <div class="sz" data-z="v"><h4>Injuries and Violence</h4><div class="szl"></div></div>
+      <div class="sz" data-z="m"><h4>Mental Health</h4><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then its priority.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:13–0:17. Park: RKSK "broadens the focus of the adolescent health programme beyond reproductive and sexual health and brings in focus on life skills, nutrition, injuries and violence (including gender based violence), non-communicable diseases, mental health and substance misuse." The earlier ARSH programme (RCH II) was mainly reproductive and sexual health. The objectives, from the Operational Framework: reduce malnutrition (including overweight and obesity) and iron-deficiency anaemia; improve knowledge, attitudes and behaviour on sexual and reproductive health, reduce teenage pregnancies, and give birth preparedness and early parenting support to adolescent parents; address mental health concerns; promote attitudes that prevent injuries and violence, including gender-based violence; raise awareness of the effects of substance misuse; and promote behaviour change to prevent NCDs. Ask which two priorities the students have never seen addressed in a PHC.</p></aside>
+</section>
+
+<section data-title="The 7Cs" data-tab="Tap to Reveal" data-src="RKSK Operational Framework (MoHFW, 2014): 7Cs; RKSK Strategy Handbook (MoHFW, 2014): the 7Cs at a glance">
+  <h2 class="xs">The <em>7Cs</em></h2>
+  <div class="cols c4 g20 c7">
+    <div class="reveal"><div class="q">Coverage</div><div class="a"><b>Every 10–19-year-old, including vulnerable and under-served groups.</b></div></div>
+    <div class="reveal"><div class="q">Content</div><div class="a"><b>The six priorities, chosen by who is at risk.</b></div></div>
+    <div class="reveal"><div class="q">Communities</div><div class="a"><b>Regular outreach where adolescents live, led by peer educators.</b></div></div>
+    <div class="reveal"><div class="q">Clinics</div><div class="a"><b>Dedicated spaces for adolescents in existing health facilities.</b></div></div>
+    <div class="reveal"><div class="q">Counselling</div><div class="a"><b>At every level: peers, teachers, ASHA, ANM, medical officer, trained counsellor.</b></div></div>
+    <div class="reveal"><div class="q">Communication</div><div class="a"><b>Messages for adolescents and on their behalf: mass media, events, online.</b></div></div>
+    <div class="reveal"><div class="q">Convergence</div><div class="a"><b>Across health programmes, and with education, women and child development, and youth affairs.</b></div></div>
+    <div class="panel tl shift"><b>The shift:</b> from clinic-based curative care to community-based promotion and prevention, with stronger services at every level of the health system.</div>
+  </div>
+  <aside class="notes"><p>0:17–0:20. The Operational Framework names the seven critical components: "coverage, content, communities, clinics (health facilities), counselling, communication and convergence." The one-line meanings follow the Strategy Handbook's "7Cs at a glance". On counselling, the handbook reaches "every level of the adolescent universe, for instance, peers, nodal/school teachers, ground-level health service providers such as ASHA, AWW, multipurpose health worker (male), ANM, staff nurses and Medical Officers (MOs), in addition to professional Adolescent Health counsellors", and families as gatekeepers. The framework calls the strategy a paradigm shift that "realigns the existing clinic-based curative approaches" towards community-based health promotion and preventive care. A memory hook: two Cs say who and what (coverage, content), four say where and how (communities, clinics, counselling, communication), and one says with whom (convergence).</p></aside>
+</section>
+
+<section data-title="Four Ways to Reach" data-tab="Tap a Card, Then a Box" data-src="RKSK Operational Framework (MoHFW, 2014): strategies (community-based, facility-based, convergence, SBCC); Park 27e, Ch 7: adolescent health programme">
+  <h2 class="xs">How RKSK <em>Reaches Adolescents</em></h2>
+  <div class="srt" id="wyS">
+    <div class="spool">
+      <button class="sc" data-z="c" data-fb="Community: peer education.">Weekly peer educator session</button>
+      <button class="sc" data-z="f" data-fb="Facility: counsellors at AFHCs.">Counsellor at the CHC clinic</button>
+      <button class="sc" data-z="v" data-fb="Convergence within the health department: RBSK.">RBSK screening in schools</button>
+      <button class="sc" data-z="c" data-fb="Community: the Adolescent Health Day, every quarter in every village.">Adolescent Health Day</button>
+      <button class="sc" data-z="v" data-fb="Convergence with education: the Adolescence Education Programme.">Adolescence Education Programme</button>
+      <button class="sc" data-z="c" data-fb="Community: WIFS is counted as a community-based intervention.">Weekly blue IFA tablet</button>
+      <button class="sc" data-z="f" data-fb="Facility: clinical care at the AFHC.">RTI and STI treatment</button>
+      <button class="sc" data-z="v" data-fb="Convergence with youth affairs: NSS and Nehru Yuva Kendra volunteers.">NSS and NYKS volunteers</button>
+      <button class="sc" data-z="c" data-fb="Community: the Menstrual Hygiene Scheme.">Sanitary napkins through the ASHA</button>
+      <button class="sc" data-z="v" data-fb="Convergence with women and child development: schemes for adolescent girls.">Schemes for adolescent girls (WCD)</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(3,1fr)">
+      <div class="sz" data-z="c"><h4>A. Community-Based</h4><div class="sub">In the village or slum</div><div class="szl"></div></div>
+      <div class="sz" data-z="f"><h4>B. Facility-Based</h4><div class="sub">Adolescent Friendly Health Clinics</div><div class="szl"></div></div>
+      <div class="sz" data-z="v"><h4>C. Convergence</h4><div class="sub">Other programmes and departments</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then the strategy. <b>D. Behaviour change communication</b> runs through all three.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:20–0:24. The Operational Framework groups strategies as: "A. Community based interventions: Peer Education (PE); Quarterly Adolescent Health Day (AHD); Weekly Iron and Folic Acid Supplementation Programme (WIFS); Menstrual Hygiene Scheme (MHS). B. Facility based interventions: Strengthening of Adolescent Friendly Health Clinics (AFHC). C. Convergence", within health (family planning, maternal health including VHND, RBSK, NACP, tobacco control, mental health, NCDs, IEC) and with other departments (WCD: ICDS, Kishori Shakti Yojana, Balika Samriddhi Yojana, SABLA; HRD: Adolescence Education Programme, mid-day meal; Youth Affairs and Sports: NSS, NYKS and others), and "D. Social and Behaviour Change Communication with focus on Inter Personal Communication". The Adolescent Health Day is held "in every village once every quarter on a convenient day (preferably on a Sunday) following the VHND", at the anganwadi centre, for all adolescent groups, with parents, teachers and PRI members invited. Park's numbers for ARSH (6,302 AFHCs; 881 ARSH counsellors; 1,439 ICTC counsellors in 23 states) are undated: check current figures before quoting.</p></aside>
+</section>
+
+<section data-title="Peer Educators" data-tab="Move the Slider" data-src="RKSK Operational Framework (MoHFW, 2014): peer education (norms, selection criteria, Adolescent Health Club); an illustration, not a planning tool">
+  <h2 class="xs">Peer Educators: <em>Do the Maths</em></h2>
+  <div class="cols c55 g40 top">
+    <div>
+      <div class="ctl"><label for="peS">Population of the Village <b id="peSv"></b></label><input type="range" id="peS" min="500" max="5000" step="500" value="1000"></div>
+      <div class="pe3">
+        <div><b id="peN"></b><span>peer educators: half boys, half girls; half in school, half out</span></div>
+        <div><b id="peR"></b><span>adolescents in their groups, every week</span></div>
+        <div><b id="peA"></b><span>adolescents in the village (about one in five)</span></div>
+      </div>
+      <div class="pebar"><div id="peF"></div></div>
+      <p id="peT"></p>
+    </div>
+    <div class="panel tl pew">
+      <h3>A Good Peer Educator</h3>
+      <ul>
+        <li>A <b>volunteer</b>, aged <b>15–19</b></li>
+        <li>Like the group: same sex, similar schooling</li>
+        <li>Has the time, the drive, and some leadership</li>
+        <li>Poorer groups fairly represented</li>
+      </ul>
+      <h3>What They Do</h3>
+      <ul>
+        <li>A group of <b>15–20</b>, one to two hours <b>every week</b>, with a peer educator kit</li>
+        <li>Refer to the AFHC, the helpline and the Adolescent Health Day</li>
+        <li>Meet <b>monthly</b> as the Adolescent Health Club at the sub-centre, with the ANM</li>
+      </ul>
+    </div>
+  </div>
+  <aside class="notes"><p>0:24–0:28. The norm: "at least four peer educators i.e. Two male and two female peer educators will be selected per village/1000 population/ASHA habitation", two working with adolescents in school and two with those out of school; states can vary it. Each forms "a group of 15-20 boys and girls respectively from their community and conduct weekly one to two hour participatory sessions using PE kits". Peer educators "will constitute Adolescent Health Club at sub-centre level, under the overall guidance of ANM", meeting monthly, and keep a diary of sessions. Selection criteria are the framework's; VHNSCs facilitate selection and the ASHA coordinates it. The calculator assumes one set of four per 1,000 population, and adolescents as one-fifth of the population (Census 2011 level; the share is falling). The bar shows the point to discuss: even a full complement of peer educators reaches about a third of a village's adolescents, which is why the Adolescent Health Day, schools and clinics are needed too.</p></aside>
+</section>
+
+<section data-title="Fix This Clinic" data-tab="Tap the Problems" data-src="RKSK Operational Framework (MoHFW, 2014), Annexure III: operating guidelines for AFHCs (barriers, benchmarks, infrastructure); Park 27e, Ch 7: ARSH">
+  <h2 class="xs">Fix This <em>Adolescent Clinic</em></h2>
+  <p style="font-size:26px;margin:0 0 12px">A PHC's adolescent clinic. Tap everything that would keep adolescents away, then check.</p>
+  <div id="fxW">
+    <div class="fxg">
+      <button class="fxb" data-d="1">Held in the general OPD, during OPD hours<span class="fx">Separate room, or after general OPD hours. Never during them.</span></button>
+      <button class="fxb" data-d="0">A separate room, bright walls, posters in the local language<span class="fx"></span></button>
+      <button class="fxb" data-d="1">The clerk asks each girl, aloud, what her problem is<span class="fx">Privacy, confidentiality and a welcoming desk.</span></button>
+      <button class="fxb" data-d="0">Medicines and sanitary napkins handed out at the registration desk<span class="fx"></span></button>
+      <button class="fxb" data-d="1">Open 10 am to 1 pm on weekdays: school hours<span class="fx">Hours, distance and cost that suit adolescents.</span></button>
+      <button class="fxb" data-d="1">The doctor scolds a boy who asks about wet dreams<span class="fx">Non-judgemental, competent providers.</span></button>
+      <button class="fxb" data-d="0">A counsellor sees adolescents on fixed days<span class="fx"></span></button>
+      <button class="fxb" data-d="1">Nobody in the village knows the clinic exists<span class="fx">Peer educators, Adolescent Health Days and the community spread the word.</span></button>
+    </div>
+    <div class="cols g20 mt20" style="grid-template-columns:auto 1fr;align-items:center">
+      <div><button class="btn" id="fxC">Check</button> <button class="btn sm" id="fxR">Reset</button></div>
+      <div class="panel" id="fxF">Five of these eight would keep adolescents away.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:28–0:33. The RKSK guidelines name five reasons adolescents fail to use services: not knowing that services exist or how to reach them, social and cultural deterrents, a perceived lack of privacy or confidentiality, services too far away or too expensive, and staff who appear unfriendly. On the clinic: "Under no circumstances should the adolescent clinic be conducted during general OPD hours." At a PHC, a Health Assistant (Female) runs the registration desk, which "can also be used to provide medicines and contraceptives"; at a CHC or district hospital a staff nurse does this. Adolescents want two things: "they want to be treated with respect" and "confidentiality is protected". Benchmarks: clean, bright and colourful; easily accessed (distance, convenient hours, cost); adolescents and the community aware of the clinic; non-judgemental, competent providers; privacy and confidentiality. Services, the guidelines' "friendly" standard: equitable, accessible, acceptable, appropriate, effective and comprehensive. Park on why contraception is hard to ask for: adolescents "are ambivalent about family planning: to request contraception is to 'reveal' one's sexuality." What an AFHC offers: commodities (IFA, albendazole, sanitary napkins, contraceptives), counselling, and treatment of RTI/STI, menstrual disorders, depression, substance misuse and sexual abuse.</p></aside>
+</section>
+
+<section data-title="Weekly Blue" data-tab="Tap a Student" data-src="Anemia Mukt Bharat Abhiyaan Operational Guidelines (MoHFW, 2026): prophylaxis, test and treatment protocol for adolescents; Park 27e, Ch 7: WIFS; Ch 9: school health services (deworming)">
+  <h2 class="xs">Weekly Blue, <em>Daily When Anaemic</em></h2>
+  <div class="tg ifb" id="ifB">
+    <button data-i="0">Age 7, Class 2</button>
+    <button data-i="1">Age 13, haemoglobin normal</button>
+    <button data-i="2">Age 15, mild anaemia</button>
+    <button data-i="3">Age 17, out of school, severe anaemia</button>
+  </div>
+  <div class="ifw">
+    <svg viewBox="0 0 230 230" id="ifT" aria-label="Tablet"><circle id="ifC" cx="115" cy="104" r="86" fill="#D3E1F5" stroke="#15201B" stroke-width="3"/><text id="ifL" x="115" y="116" text-anchor="middle" font-family="Fraunces" font-size="38" fill="#15201B">Weekly</text><text id="ifS" x="115" y="222" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#4B5A52"></text></svg>
+    <div class="panel tl" id="ifP"></div>
+  </div>
+  <p class="small mt10">Weekly tablets: on a fixed day, after the mid-day meal, given by teachers. Out of school: through the ASHA or the anganwadi centre.</p>
+  <aside class="notes"><p>0:33–0:37. Doses and pathway are from the Anaemia Mukt Bharat Abhiyaan Operational Guidelines (2026). Adolescents 10–19: "Weekly, one Blue WIFS-IFA tablet (Each sugar coated tablet contains 60 mg elemental Iron + 500 mcg Folic Acid)", through teachers after the mid-day meal (government and aided schools) or after lunch (private schools); out-of-school adolescents through the ASHA at home or at the anganwadi centre. Park's WIFS text gives 100 mg of elemental iron with 500 µg folic acid: that was the WIFS dose of 2012, and the guidelines record that in 2018 the "Dosage amount decreased from 100 mg to 60mg elemental iron for adolescents". Testing: annual, by the RBSK Mobile Health Team in schools and anganwadi centres. Treatment for mild and moderate anaemia: one blue tablet daily for 3 months, retesting after 3 months (mild) or 2 months (moderate); target reached, return to weekly; improving but not reached, 3 more months; no improvement, refer. Severe anaemia: refer to the FRU or district hospital. WIFS aims "to break the intergenerational cycle of anaemia" (Park). National Deworming Day: albendazole 400 mg on 10 February and 10 August. The full 7×7×7 framework is in the Micronutrients deck.</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: School Health">
+  <h2>School Health:<br><em>Every Child a Health Worker</em></h2>
+  <p>From Baroda in 1909<br>to two teachers in every school.</p>
+  <aside class="notes"><p>0:37. Park: "every school child is a health worker", because children carry what they learn home, and later into their own families.</p></aside>
+</section>
+
+<section data-title="Baroda to Ayushman Bharat" data-tab="Tap a Year" data-src="Park 27e, Ch 9: School health service, historical development; Operational Guidelines on School Health Programme under Ayushman Bharat (2018); NCERT curriculum (2020); PIB, 12 February 2020">
+  <h2 class="xs">From Baroda <em>to Ayushman Bharat</em></h2>
+  <p class="lede" style="font-size:26px;margin:0 0 10px">"An economical and powerful means of raising community health,<br>and more important, in future generations."</p>
+  <div class="tlr" id="tlB">
+    <button data-i="0">1909</button><button data-i="1">1946</button><button data-i="2">1953</button><button data-i="3">1961</button><button data-i="4">2018</button><button data-i="5">2020</button>
+  </div>
+  <div class="panel tl" id="tlP"><h3 id="tlH"></h3><div id="tlT"></div></div>
+  <aside class="notes"><p>0:37–0:40. Park: "The beginning of School Health Service in India dates back to 1909, when for the first time medical examination of school children was carried out in Baroda city. The Bhore Committee (1946) reported that School Health Services were practically non-existent in India". In 1953 the Secondary Education Committee emphasised medical examination and school feeding; the School Health Committee, set up in 1960, reported in 1961. Park describes school health as having grown "from the narrower concept of medical examination of children to the present-day broader concept of comprehensive care of the health and well-being of children throughout the school years". The 2018 operational guidelines are a joint initiative of the health ministry and the Department of School Education and Literacy, for all government and government-aided schools; the curriculum was released on 12 February 2020 (PIB). The mid-day meal itself (PM-POSHAN) is in the Nutrition Programmes deck.</p></aside>
+</section>
+
+<section data-title="Objectives and Aspects" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: School health service (health problems of the school child; objectives; aspects of school health service)">
+  <h2 class="xs">Five Objectives, <em>Twelve Aspects</em></h2>
+  <div class="cols g40 top" style="grid-template-columns:0.62fr 1.38fr">
+    <div>
+      <h3 style="margin-top:0">Objectives</h3>
+      <ol class="obj">
+        <li>Promotion of positive health</li>
+        <li>Prevention of diseases</li>
+        <li>Early diagnosis, treatment and follow-up of defects</li>
+        <li>Awakening health consciousness in children</li>
+        <li>Provision of a healthful environment</li>
+      </ol>
+    </div>
+    <div class="asp">
+      <div class="reveal"><div class="q">Health Appraisal</div><div class="a"><b>At entry, then every 4 years; the teacher's daily morning inspection.</b></div></div>
+      <div class="reveal"><div class="q">Remedial Measures</div><div class="a"><b>School clinics at PHCs; in towns, one for about 5,000 children.</b></div></div>
+      <div class="reveal"><div class="q">Communicable Diseases</div><div class="a"><b>Immunisation, with a record that leaves school with the child.</b></div></div>
+      <div class="reveal"><div class="q">Healthful Environment</div><div class="a"><b>Site, classrooms, light, water, toilets: next page.</b></div></div>
+      <div class="reveal"><div class="q">Nutrition</div><div class="a"><b>School meal: a third of daily calories, half of daily protein.</b></div></div>
+      <div class="reveal"><div class="q">First Aid</div><div class="a"><b>The teacher's duty. A first-aid post in every school.</b></div></div>
+      <div class="reveal"><div class="q">Mental Health</div><div class="a"><b>Rest between periods of hard work; watch for maladjustment.</b></div></div>
+      <div class="reveal"><div class="q">Dental Health</div><div class="a"><b>Dental examination at least once a year.</b></div></div>
+      <div class="reveal"><div class="q">Eye Health</div><div class="a"><b>Refractive errors, squint, amblyopia, trachoma.</b></div></div>
+      <div class="reveal"><div class="q">Health Education</div><div class="a"><b>"The most important element": knowledge, attitudes, practice.</b></div></div>
+      <div class="reveal"><div class="q">Handicapped Children</div><div class="a"><b>Early detection and help to reach full potential.</b></div></div>
+      <div class="reveal"><div class="q">Health Records</div><div class="a"><b>One cumulative record per child, from entry to leaving.</b></div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:40–0:44. Park's main health problems of the school child in India: "(1) malnutrition; (2) infectious diseases; (3) intestinal parasites; (4) diseases of skin, eye and ear; and (5) dental caries." The five objectives and twelve aspects are Park's; the one-line contents are summaries. Medical examination: "at the time of entry and thereafter every 4 years" (School Health Committee, 1961), with tests of vision, hearing and speech, and the teacher recording height and weight quarterly and testing vision annually. Park's clues for the teacher's daily morning inspection: unusually flushed face, rash or spots, acute cold, coughing and sneezing, sore throat, rigid neck, nausea and vomiting, red or watery eyes, headache, chills or fever, listlessness or sleepiness, disinclination to play, diarrhoea, pains in the body, scabies or ringworm, and pediculosis. Remedial clinics: "for a group of about 5,000 children in the urban areas". School meal: "at least one-third of the daily calorie requirement and about half of daily protein requirement of the child." Health education: "The most important element of the school health programme is health education."</p></aside>
+</section>
+
+<section data-title="A Healthful Classroom" data-tab="Move the Sliders" data-src="Park 27e, Ch 9: Healthful school environment (minimum standards for sanitation of the school and its environs); plan drawn to scale from the sliders">
+  <h2 class="xs">Would This <em>Classroom Pass?</em></h2>
+  <div class="crw">
+    <div>
+      <div class="ctl"><label for="crN">Students <b id="crNv"></b></label><input type="range" id="crN" min="20" max="60" step="1" value="48"></div>
+      <div class="ctl"><label for="crA">Floor Area <b id="crAv"></b></label><input type="range" id="crA" min="300" max="800" step="20" value="420"></div>
+      <div class="ctl"><label for="crW">Doors and Windows <b id="crWv"></b></label><input type="range" id="crW" min="10" max="40" step="1" value="16"></div>
+      <div class="crl">Light From <div class="tg" id="crL"><button data-l="l">Left</button><button data-l="r">Right</button><button data-l="f">Front</button></div></div>
+      <ul class="vdl" id="crV2"></ul>
+      <div class="panel tl crs"><div class="ctl" style="margin:0"><label for="crE">Whole School <b id="crEv"></b></label><input type="range" id="crE" min="100" max="1200" step="20" value="480"></div><div id="crT"></div></div>
+    </div>
+    <svg viewBox="0 0 600 560" id="crV" aria-label="Classroom plan drawn to scale from the sliders"></svg>
+  </div>
+  <aside class="notes"><p>0:44–0:48. Park's minimum standards: "No classroom should accommodate more than 40 students. Per capita space for students in a classroom should not be less than 10 sq. ft."; "combined door and window area should be at least 25 per cent of the floor space; windows should be placed on different walls for cross-ventilation; the ventilators should not be less than 2 per cent of the floor area"; light "preferably from the left, and should not be from the front"; "one urinal for 60 students and one latrine for 100 students", separately for boys and girls. Also: a site on high land, away from busy roads, markets and railway tracks; 5 acres for primary and 10 acres for higher elementary schools, plus one acre per 100 students; single desks of the "minus" type; inside walls white; safe, continuous, piped water; a separate room for mid-day meals. Light from the left keeps the writing hand's shadow off the page for right-handed writers. Ask the class to measure their own lecture hall against these numbers.</p></aside>
+</section>
+
+<section data-title="Two Teachers, Eleven Themes" data-src="Operational Guidelines on School Health Programme under Ayushman Bharat (MoHFW and MHRD, 2018); NCERT Curriculum on Health and Wellness (2020); Park 27e, Ch 9">
+  <h2 class="xs">Two Teachers, <em>Eleven Themes</em></h2>
+  <div class="ambw">
+    <div class="panel tl amb">
+      <ul>
+        <li><b>Two teachers</b> in every school, preferably one woman and one man: <b>Health and Wellness Ambassadors</b></li>
+        <li><b>One hour every week</b> of activities; Tuesday may be the Health and Wellness Day</li>
+        <li>Two students in each class help as <b>Health and Wellness Messengers</b></li>
+        <li>An anonymous <b>question box</b></li>
+        <li>Links to WIFS, deworming, menstrual hygiene and RBSK; referral to AFHCs and Ayushman Arogya Mandirs</li>
+      </ul>
+    </div>
+    <ol class="thm">
+      <li>Growing Up Healthy</li>
+      <li>Emotional Well-Being and Mental Health</li>
+      <li>Interpersonal Relationships</li>
+      <li>Values and Citizenship</li>
+      <li>Gender Equality</li>
+      <li>Nutrition, Health and Sanitation</li>
+      <li>Prevention and Management of Substance Misuse</li>
+      <li>Promotion of Healthy Lifestyle</li>
+      <li>Reproductive Health and HIV Prevention</li>
+      <li>Safety and Security against Violence and Injuries</li>
+      <li style="grid-column:1/-1">Promotion of Safe Use of Internet and Social Media</li>
+    </ol>
+  </div>
+  <aside class="notes"><p>0:48–0:51. The 2018 guidelines: "Two teachers, preferably one male and one female, in every school designated as 'Health and Wellness Ambassadors' will be trained to transact health promotion and disease prevention information in the form of interesting activities for one hour every week", and "Every Tuesday may be dedicated as Health and Wellness Day in the schools." Two students of each class "will be termed as 'Health and Wellness Messengers'"; peer educators (Saathiyas) and ANMs support them. Teachers are trained in a cascade (national, state, district, block), five days per batch of 30. The programme covers all government and government-aided schools; the guidelines estimate a reach of about 26 crore children. The eleven themes are from the NCERT curriculum's foreword, which builds on the Adolescence Education Programme materials; Park's age-appropriate topics (primary, middle and high school) fit inside them. RBSK screening and spectacles for refractive errors sit in the same package. Health and wellness centres are now called Ayushman Arogya Mandirs.</p></aside>
+</section>
+
+<section data-title="The School Health Calendar" data-tab="Tap a Card, Then a Box" data-src="Park 27e, Ch 9: School health programme under Ayushman Bharat (activities in school); Anemia Mukt Bharat Abhiyaan Operational Guidelines (MoHFW, 2026); RBSK 2.0 Operational Guidelines (MoHFW, 2026)">
+  <h2 class="xs">The School <em>Health Calendar</em></h2>
+  <div class="srt" id="clS">
+    <div class="spool">
+      <button class="sc" data-z="w" data-fb="Weekly: the Ambassadors' session in class.">Health and wellness session in class</button>
+      <button class="sc" data-z="b" data-fb="Twice a year: National Deworming Day, 10 February and 10 August.">Albendazole on Deworming Day</button>
+      <button class="sc" data-z="m" data-fb="Fortnightly or monthly: the thematic assembly.">Thematic school assembly</button>
+      <button class="sc" data-z="y" data-fb="Once a year: the Mobile Health Team screens every school at least once each academic year.">RBSK screening</button>
+      <button class="sc" data-z="q" data-fb="Quarterly: a thematic Adolescent Health Day.">Adolescent Health Day</button>
+      <button class="sc" data-z="w" data-fb="Weekly: the blue tablet on a fixed day.">Blue IFA tablet</button>
+      <button class="sc" data-z="m" data-fb="Fortnightly or monthly: answers to the question box.">Question box answers</button>
+      <button class="sc" data-z="q" data-fb="Quarterly: parent-teacher meetings.">Parent-teacher meeting</button>
+      <button class="sc" data-z="y" data-fb="Once a year: haemoglobin testing by the RBSK team.">Haemoglobin test</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(5,1fr)">
+      <div class="sz" data-z="w"><h4>Every Week</h4><div class="szl"></div></div>
+      <div class="sz" data-z="m"><h4>Every 2–4 Weeks</h4><div class="szl"></div></div>
+      <div class="sz" data-z="q"><h4>Every Quarter</h4><div class="szl"></div></div>
+      <div class="sz" data-z="b"><h4>Twice a Year</h4><div class="szl"></div></div>
+      <div class="sz" data-z="y"><h4>Once a Year</h4><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then how often it happens.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:51–0:55. Park's table of activities in school: weekly, "Classroom transactions by health and wellness ambassadors" and "Administration of IFA tablets"; fortnightly or monthly, "Thematic school assembly" and "Question box responses"; quarterly, "Thematic AHDs" and "Parent teacher meetings"; biannual, albendazole on National Deworming Day. The yearly column adds RBSK: the Mobile Health Team screens government and government-aided schools at least once every academic year (RBSK 2.0), and the Anaemia Mukt Bharat Abhiyaan guidelines make the RBSK team's haemoglobin test of adolescents annual. Ask: which of these has the students' own school actually done?</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on the RKSK Operational Framework (2014), the Anemia Mukt Bharat Abhiyaan Operational Guidelines (2026) and Park 27e, Ch 9">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c3 g28 top qc3">
+    <div class="mcq" data-ans="1"><p>RKSK peer educators are chosen from adolescents aged:</p>
+      <button class="opt">10–14 years</button>
+      <button class="opt">15–19 years</button>
+      <button class="opt">18–24 years</button>
+      <button class="opt">Any age, if trained</button>
+      <p class="fb" data-fb="15–19: volunteers like their group in sex and schooling, four per village or 1,000 population."></p></div>
+    <div class="mcq" data-ans="1"><p>A 14-year-old with normal haemoglobin receives:</p>
+      <button class="opt">45 mg iron + 400 µg folic acid, weekly</button>
+      <button class="opt">60 mg iron + 500 µg folic acid, weekly</button>
+      <button class="opt">60 mg iron + 500 µg folic acid, daily</button>
+      <button class="opt">100 mg iron + 500 µg folic acid, daily</button>
+      <p class="fb" data-fb="The weekly blue tablet. Daily blue tablets for 3 months are the treatment for mild or moderate anaemia."></p></div>
+    <div class="mcq" data-ans="2"><p>A classroom of 50 students has 400 sq ft of floor. It fails on:</p>
+      <button class="opt">Class size only</button>
+      <button class="opt">Floor space only</button>
+      <button class="opt">Both</button>
+      <button class="opt">Neither</button>
+      <p class="fb" data-fb="Both: more than 40 students, and 8 sq ft each, below the minimum of 10."></p></div>
+  </div>
+  <aside class="notes"><p>0:55–0:58. Question 1 checks peer educator selection. Question 2 checks the current dose: 100 mg is the older WIFS dose still printed in many texts. Question 3 checks the classroom standards.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:27px">
+    <li>Adolescents are <b>10–19</b> (early 10–14, late 15–19): about <b>one-fifth</b> of India. RKSK covers <b>every one of them</b>, in school or not, married or not.</li>
+    <li>RKSK goes <b>beyond reproductive health</b> to six priorities, through peers, quarterly Adolescent Health Days, friendly clinics and convergence.</li>
+    <li>A friendly clinic is <b>private, non-judgemental, at hours adolescents can come</b>, and known in the village.</li>
+    <li>Weekly <b>blue tablet (60 mg + 500 µg)</b>; tested once a year; anaemic, a blue tablet daily for 3 months.</li>
+    <li>School health: examination at entry and every 4 years, <b>40 per class, 10 sq ft each</b>, and two teachers as <b>Health and Wellness Ambassadors</b>.</li>
+  </ol>
+  <aside class="notes"><p>0:58–1:00. Field task: visit the nearest Adolescent Friendly Health Clinic and score it against the six benchmarks on the "Fix This Clinic" page.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const stop=e=>e.stopPropagation();
+/* opener */
+const wt=[...document.querySelectorAll('.wt')];
+wt.forEach(b=>b.addEventListener('click',e=>{stop(e);if($('w4').classList.contains('chk'))return;b.classList.toggle('on');}));
+$('w4C').addEventListener('click',e=>{stop(e);if($('w4').classList.contains('chk'))return;const n=wt.filter(b=>b.classList.contains('on')).length;$('w4').classList.add('chk');
+$('w4F').innerHTML='You chose <b>'+n+' of 4</b>. RKSK covers <b>all four</b>: "universal coverage", boys and girls, urban and rural, in school and out of school, married and unmarried.';});
+$('w4R').addEventListener('click',e=>{stop(e);$('w4').classList.remove('chk');wt.forEach(b=>b.classList.remove('on'));$('w4F').textContent='Tap everyone the programme covers, then check.';});
+/* sorters */
+function sorter(id,done){const r=$(id),chips=[...r.querySelectorAll('.sc')],zones=[...r.querySelectorAll('.sz')],pool=r.querySelector('.spool'),fb=r.querySelector('.sfb'),btn=r.querySelector('.srs'),start=fb.innerHTML.replace(btn.outerHTML,'');let sel=null;
+const say=h=>{fb.innerHTML=h;fb.appendChild(btn);};
+chips.forEach(c=>c.addEventListener('click',e=>{if(c.classList.contains('ok'))return;stop(e);if(sel===c){c.classList.remove('sel');sel=null;return;}chips.forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel');}));
+zones.forEach(z=>z.addEventListener('click',e=>{stop(e);if(!sel)return;const c=sel;sel=null;c.classList.remove('sel');
+if(c.dataset.z===z.dataset.z){c.classList.add('ok');z.querySelector('.szl').appendChild(c);const n=chips.filter(x=>x.classList.contains('ok')).length;say((c.dataset.fb||'Right.')+(n===chips.length?' <b>'+done+'</b>':''));}
+else{c.classList.add('wrong');say('Not there. Try another box.');setTimeout(()=>c.classList.remove('wrong'),600);}}));
+btn.addEventListener('click',e=>{stop(e);sel=null;chips.forEach(c=>{c.classList.remove('ok','sel','wrong');pool.appendChild(c);});say(start);});}
+sorter('prS','All twelve placed: six priorities, far beyond contraception.');
+sorter('wyS','All ten placed. Behaviour change communication runs through every one.');
+sorter('clS','All nine placed: a year of school health.');
+/* one age, many programmes */
+const AB=[...document.querySelectorAll('#agV .ab')];
+function ag(){const a=+$('agS').value;$('agSv').textContent=a+' years';$('agM').setAttribute('transform','translate('+(330+(a+0.5-5)*56)+',0)');
+AB.forEach(g=>{const on=a>=+g.dataset.lo&&a<+g.dataset.hi;g.classList.toggle('on',on);g.classList.toggle('off',!on);});
+const who=a<10?'<b>A child</b>, not yet an adolescent.':a<15?'<b>An early adolescent</b> (10–14).':a<20?'<b>A late adolescent</b> (15–19).':'<b>A young person</b> (10–24), no longer an adolescent.';
+const ifa=a<10?'Weekly <b>pink</b> IFA tablet: 45 mg iron, 400 µg folic acid.':a<20?'Weekly <b>blue</b> IFA tablet: 60 mg iron, 500 µg folic acid.':'A woman, if not pregnant or lactating: weekly <b>red</b> IFA tablet.';
+const law=a<18?'Marriage now would be a <b>child marriage</b>, for a girl or a boy.':a<21?'A woman may now marry legally; a man must wait until <b>21</b>.':'Both may marry legally.';
+const ex=[];if(a<=18)ex.push('RBSK screening continues');if(a>=15&&a<20)ex.push('can be chosen as a <b>peer educator</b>');if(a>=10&&a<20)ex.push('rural girls: sanitary napkins under the <b>Menstrual Hygiene Scheme</b>');
+$('agP').innerHTML=who+' '+ifa+'<br>'+law+(ex.length?' '+ex.join('; ').replace(/^./,m=>m.toUpperCase())+'.':'');}
+$('agS').addEventListener('input',ag);ag();
+/* growth spurt */
+const SP={g:'Girls add about <b>16 cm</b> in the spurt, and reach 98% of final height by about <b>16.5 years</b>.',b:'Boys add about <b>20 cm</b> in the spurt, and reach 98% of final height by about <b>17.75 years</b>.'};
+function sp(k){$('spG').classList.toggle('off',k==='b');$('spG2').classList.toggle('off',k==='b');$('spB').classList.toggle('off',k==='g');$('spB2').classList.toggle('off',k==='g');$('spGb').classList.toggle('on',k==='g');$('spBb').classList.toggle('on',k==='b');$('spT').innerHTML=SP[k];}
+$('spGb').addEventListener('click',e=>{stop(e);sp('g');});$('spBb').addEventListener('click',e=>{stop(e);sp('b');});sp('g');
+/* peer educators */
+function pe(){const p=+$('peS').value,u=Math.max(1,Math.round(p/1000)),n=4*u,lo=n*15,hi=n*20,ad=Math.round(p/5);
+$('peSv').textContent=p.toLocaleString('en-IN');$('peN').textContent=n;$('peR').textContent=lo+'–'+hi;$('peA').textContent=ad;
+const fl=Math.min(100,lo/ad*100),fh=Math.min(100,hi/ad*100);$('peF').style.width=fh.toFixed(1)+'%';$('peF').style.setProperty('--lo',(fl/fh*100).toFixed(1)+'%');
+$('peT').innerHTML='Peer groups reach <b>'+Math.round(fl)+'–'+Math.round(fh)+'%</b> of the village\'s adolescents each week. The rest need Adolescent Health Days, schools and clinics.';}
+$('peS').addEventListener('input',pe);pe();
+/* fix this clinic */
+const fx=[...document.querySelectorAll('.fxb')];
+fx.forEach(b=>b.addEventListener('click',e=>{stop(e);if($('fxW').classList.contains('chk'))return;b.classList.toggle('on');}));
+$('fxC').addEventListener('click',e=>{stop(e);if($('fxW').classList.contains('chk'))return;let hit=0,fa=0;fx.forEach(b=>{const y=b.dataset.d==='1',on=b.classList.contains('on');b.classList.add(y?'yes':'no');if(y&&on)hit++;if(!y&&on)fa++;});$('fxW').classList.add('chk');
+$('fxF').innerHTML='You found <b>'+hit+' of 5</b>'+(fa?', and marked '+fa+' that '+(fa>1?'are':'is')+' fine':'')+'. Adolescents ask for two things: <b>respect</b> and <b>confidentiality</b>.';});
+$('fxR').addEventListener('click',e=>{stop(e);$('fxW').classList.remove('chk');fx.forEach(b=>b.classList.remove('on','yes','no'));$('fxF').textContent='Five of these eight would keep adolescents away.';});
+/* weekly blue */
+const IF=[['#F6C9D6','Weekly','pink tablet','<b>Weekly pink IFA tablet:</b> 45 mg iron and 400 µg folic acid, given by the teacher. <b>Albendazole</b> on National Deworming Day.'],
+['#BCD2F2','Weekly','blue tablet','<b>Weekly blue IFA tablet:</b> 60 mg iron and 500 µg folic acid, on a fixed day. Albendazole twice a year. A <b>haemoglobin test once a year</b> by the RBSK Mobile Health Team.'],
+['#BCD2F2','Daily','blue tablet, 3 months','<b>One blue tablet daily for 3 months</b>, with counselling on eating right. Retest at 3 months: target reached, back to weekly; improving, 3 more months; no better, refer.'],
+['#FBE3EA','Refer','to FRU or district hospital','<b>Refer</b> to the FRU or district hospital for investigation and treatment. Out of school, her weekly tablet comes from the <b>ASHA</b> at home or the <b>anganwadi centre</b>.']];
+const ifb=[...document.querySelectorAll('#ifB button')];
+function iff(i){const d=IF[i];ifb.forEach((b,k)=>b.classList.toggle('on',k===i));$('ifC').setAttribute('fill',d[0]);$('ifL').textContent=d[1];$('ifS').textContent=d[2];$('ifP').innerHTML=d[3];}
+ifb.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);iff(k);}));iff(1);
+/* timeline */
+const TL=[['1909: Baroda','The first medical examination of school children in India, in Baroda city.'],
+['1946: Bhore Committee','School health services were "practically non-existent", and under-developed where they existed.'],
+['1953: Secondary Education Committee','Called for medical examination of pupils and school feeding programmes.'],
+['1961: School Health Committee','Set up in 1960 to assess the health and nutrition of school children. Medical examination at entry and every 4 years; at least one nourishing meal a day.'],
+['2018: Ayushman Bharat','Operational guidelines for a school health programme in all government and government-aided schools: two teachers in each as Health and Wellness Ambassadors.'],
+['2020: The Curriculum','A curriculum on health and wellness, built around eleven themes, released in February 2020.']];
+const tlb=[...document.querySelectorAll('#tlB button')];
+function tl(i){tlb.forEach((b,k)=>b.classList.toggle('on',k===i));$('tlH').textContent=TL[i][0];$('tlT').textContent=TL[i][1];}
+tlb.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);tl(k);}));tl(0);
+/* classroom */
+let lt='f';const NS='http://www.w3.org/2000/svg';
+const el=(t,a)=>{const n=document.createElementNS(NS,t);for(const k in a)n.setAttribute(k,a[k]);return n;};
+function cr(){const N=+$('crN').value,A=+$('crA').value,W=+$('crW').value,E=+$('crE').value;
+$('crNv').textContent=N;$('crAv').textContent=A+' sq ft';$('crWv').textContent=W+'% of floor';$('crEv').textContent=E+' students';
+const pc=A/N,v=[[N<=40,'Students: '+N+(N<=40?' (40 or fewer)':' (more than 40)')],[pc>=10,'Space: '+pc.toFixed(1)+' sq ft each (10 or more)'],[W>=25,'Doors and windows: '+W+'% of floor (25% or more)'],[lt!=='f',lt==='l'?'Light from the left: best':lt==='r'?'Light from the right: acceptable, left is better':'Light from the front: never']];
+$('crV2').innerHTML=v.map(x=>'<li class="'+(x[0]?'':'bad')+'"><b>'+(x[0]?'✓':'✗')+'</b>'+x[1]+'</li>').join('');
+const nu=Math.ceil(E/60),nl=Math.ceil(E/100);$('crT').innerHTML='At least <b>'+nu+' urinal'+(nu>1?'s':'')+'</b> and <b>'+nl+' latrine'+(nl>1?'s':'')+'</b>, separate for boys and girls.';
+document.querySelectorAll('#crL button').forEach(b=>b.classList.toggle('on',b.dataset.l===lt));
+const s=$('crV');while(s.firstChild)s.removeChild(s.firstChild);
+const sc=15,w=Math.sqrt(A*4/3)*sc,h=A/Math.sqrt(A*4/3)*sc,x0=300-w/2,y0=60+(436-h)/2;
+s.appendChild(el('rect',{x:x0,y:y0,width:w,height:h,fill:'#fff',stroke:'#15201B','stroke-width':5}));
+s.appendChild(el('rect',{x:x0+w*0.25,y:y0+6,width:w*0.5,height:12,fill:'#15201B'}));
+const bt=el('text',{x:300,y:y0-12,'text-anchor':'middle','font-family':'IBM Plex Sans','font-size':20,fill:'#4B5A52'});bt.textContent='Blackboard (front)';s.appendChild(bt);
+const per=2*(w+h),wl=Math.min(per*0.9,per*W/40*0.9)/2;
+[[x0,y0+h/2,'v'],[x0+w,y0+h/2,'v']].forEach(p=>{const L=Math.min(h-20,wl);s.appendChild(el('line',{x1:p[0],y1:p[1]-L/2,x2:p[0],y2:p[1]+L/2,stroke:'#5B8FD6','stroke-width':11}));});
+if(wl>h-20){const L=Math.min(w*0.4,wl-(h-20));s.appendChild(el('line',{x1:300-L/2,y1:y0+h,x2:300+L/2,y2:y0+h,stroke:'#5B8FD6','stroke-width':11}));}
+const cols=Math.max(1,Math.round(Math.sqrt(N*w/h))),rows=Math.ceil(N/cols),gx=(w-40)/cols,gy=(h-60)/rows,r=Math.max(4,Math.min(11,Math.min(gx,gy)/2.6));
+for(let k=0;k<N;k++){const c=k%cols,rw=Math.floor(k/cols);s.appendChild(el('circle',{cx:x0+20+gx*(c+0.5),cy:y0+44+gy*(rw+0.5),r:r,fill:N>40?'#C2416B':'#0C5E4E'}));}
+const arrow=(x1,y1,x2,y2)=>{s.appendChild(el('line',{x1:x1,y1:y1,x2:x2,y2:y2,stroke:'#C98A1E','stroke-width':6}));const an=Math.atan2(y2-y1,x2-x1),hx=x2-14*Math.cos(an),hy=y2-14*Math.sin(an),px=8*Math.sin(an),py=-8*Math.cos(an);s.appendChild(el('path',{d:'M'+x2+','+y2+' L'+(hx+px)+','+(hy+py)+' L'+(hx-px)+','+(hy-py)+' Z',fill:'#C98A1E'}));};
+if(lt==='l'){s.appendChild(el('circle',{cx:x0-40,cy:y0+h/2-46,r:15,fill:'#E5A33A'}));arrow(x0-40,y0+h/2-26,x0-8,y0+h/2);}
+else if(lt==='r'){s.appendChild(el('circle',{cx:x0+w+40,cy:y0+h/2-46,r:15,fill:'#E5A33A'}));arrow(x0+w+40,y0+h/2-26,x0+w+8,y0+h/2);}
+else{const fx=x0+w*0.86;s.appendChild(el('circle',{cx:fx,cy:y0-58,r:15,fill:'#E5A33A'}));arrow(fx,y0-38,fx,y0-6);}
+const tt=el('text',{x:300,y:552,'text-anchor':'middle','font-family':'IBM Plex Sans','font-size':20,fill:'#4B5A52'});tt.textContent='Plan drawn to scale. Windows in blue.';s.appendChild(tt);}
+['crN','crA','crW','crE'].forEach(i=>$(i).addEventListener('input',cr));
+document.querySelectorAll('#crL button').forEach(b=>b.addEventListener('click',e=>{stop(e);lt=b.dataset.l;cr();}));cr();
+})();
+</script>
