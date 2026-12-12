@@ -1,0 +1,766 @@
+<!--meta
+{"short":"IMNCI, RBSK and Growth Monitoring","part":"Demography, Family Planning and RMNCH+A","title":"IMNCI, RBSK and <em>Growth Monitoring</em>","sub":"Why Integrate; Components of the Strategy; From IMCI to IMNCI; The Case Management Process; Danger Signs; Colour-Coded Triage; Delivery Levels and F-IMNCI; RBSK and the Four Ds; RBSK 2.0; Screening Platforms and the DEIC; Weighing Schedule; Reading a Growth Chart; Uses of the Growth Chart",
+"codes":["CM 10.5"],
+"desc":"One-hour interactive lecture on three child health strategies: Integrated Management of Neonatal and Childhood Illness (why integrate, the three components, what India changed, the six-step case management process, danger signs, pink-yellow-green triage, delivery levels and F-IMNCI); the Rashtriya Bal Swasthya Karyakram (the four Ds, what changed with RBSK 2.0 in 2026, screening platforms and the District Early Intervention Centre); and growth monitoring (how often to weigh, why the direction of the line matters more than the position of a dot, and the uses of the growth chart).",
+"notes":"60-minute plan: opening 3 min, why integrate 4, three components 3, IMCI to IMNCI 4, six steps 3, danger signs 3, pink yellow green 5, home to hospital 3, four Ds 4, what changed in 2026 4, who screens where 4, the DEIC 3, weigh again 4, position or direction 5, seven uses 3, quick check 3, take-home 2.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M96 96 V464 H476' fill='none' stroke='#0C5E4E' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M124 420 C196 318 268 262 448 214' fill='none' stroke='#0C5E4E' stroke-width='14' stroke-linecap='round'/><circle cx='164' cy='366' r='19' fill='#BE651F'/><circle cx='236' cy='300' r='19' fill='#BE651F'/><circle cx='322' cy='252' r='19' fill='#BE651F'/><circle cx='410' cy='224' r='19' fill='#BE651F'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 7: Integrated management of neonatal and childhood illness (Fig. 14, the integrated case management process; the Indian adaptation); pre-service and facility-based IMNCI; facility-based newborn care; Rashtriya Bal Swasthya Karyakram (Table 13, programme implementation).",
+"Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 9: Integrated management of childhood illness (components; the case management process); physical growth and weight-for-age; the growth chart (WHO Child Growth Standards; the Mother and Child Protection Card; uses of the growth chart); RBSK.",
+"World Health Organization. <i>Integrated Management of Childhood Illness: Chart Booklet</i>. Geneva: WHO; 2014.",
+"Ministry of Health and Family Welfare. <i>Rashtriya Bal Swasthya Karyakram (RBSK) 2.0: Operational Guidelines</i>. New Delhi: MoHFW, National Health Mission; 2026.",
+"Press Information Bureau. <i>Union Health Ministry Releases RBSK 2.0 Guidelines at National Summit on Best Practices</i>. New Delhi: PIB; 3 May 2026.",
+"International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i>. Mumbai: IIPS.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.case{font-size:26px;line-height:1.38;padding:16px 22px}
+.case b{color:var(--teal)}
+.ocl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ocl div{border:2px solid #D5DBD7;border-radius:12px;background:#fff;padding:12px 18px;min-height:118px}
+.ocl span{display:block;font-size:22px;color:var(--ink-soft);line-height:1.25}
+.ocl i{font-style:normal}
+.ocl b{display:block;font-size:29px;margin-top:8px;color:#A3ADA7}
+.ocl .c{display:none}
+.ocl.done .c{display:inline}
+.ocl.done .q{display:none}
+.ocl.done b{color:var(--ink)}
+.ocl.done .ky{background:#FBF1C9;border-color:#B48A00}
+.ocl.done .kg{background:#DCEFE0;border-color:#2F7D4E}
+.ocl.done .kc{background:var(--teal-tint);border-color:var(--teal)}
+.lv3 .reveal{min-height:150px}
+.spool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px;margin-bottom:14px}
+.sc{font:inherit;font-size:23px;font-weight:600;padding:9px 16px;border-radius:10px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.2;text-align:left}
+.sc.sel{border-color:var(--amber);background:var(--amber-tint)}
+.sc.wrong{animation:shk .5s}
+.sc.ok{cursor:default;border-color:rgba(21,32,27,.12);background:rgba(255,255,255,.85);font-size:21px;padding:6px 12px}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.szs{display:grid;gap:14px}
+.sz{border:2px dashed #B9C2BC;border-radius:14px;padding:10px 14px;cursor:pointer;background:#fff}
+.sz h4{margin:0;font-size:27px;font-family:var(--font-body);color:var(--teal)}
+.sz .sub{font-size:20px;color:var(--ink-soft);margin:2px 0 8px;line-height:1.25}
+.szl{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.sfb{font-size:23px;min-height:34px;margin-top:12px;line-height:1.35}
+.sfb b{color:var(--teal)}
+.srs{margin-left:12px}
+#cpS .sz{min-height:250px}
+#trS .sz{min-height:290px}
+#trS .sz.zp{background:#FBE3EA;border:2px solid #C2416B}
+#trS .sz.zy{background:#FBF1C9;border:2px solid #B48A00}
+#trS .sz.zg{background:#DCEFE0;border:2px solid #2F7D4E}
+#trS .sz h4{color:var(--ink)}
+#dS .sz{min-height:268px}
+#dS .spool{min-height:96px}
+.adl{margin:0;padding-left:30px;font-size:24px;line-height:1.3}
+.adl li{margin:6px 0}
+#wcP{font-size:25px;line-height:1.4;padding:14px 20px;min-height:120px}
+#wcP b{color:var(--teal)}
+.cmw{grid-template-columns:0.9fr 1.1fr}
+#cmR .cn{cursor:pointer}
+#cmR .cn circle{fill:#fff;stroke:#0C5E4E;stroke-width:4}
+#cmR .cn text{fill:#15201B}
+#cmR .cn.on circle{fill:#0C5E4E}
+#cmR .cn.on text{fill:#fff}
+#wcB .wb{stroke:#0C5E4E;stroke-width:3}
+#wcB .wb.hl{stroke:#BE651F;stroke-width:6}
+#wcB #wcW.off{opacity:.4}
+#wcB #wcW.hl{stroke:#0C5E4E;stroke-width:5}
+#cmP{padding:20px 26px;min-height:300px}
+#cmH{font-family:var(--font-display);font-size:38px;color:var(--teal);margin:0 0 10px}
+#cmT{font-size:27px;line-height:1.4;margin:0 0 18px}
+.dsg{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.dsb{font:inherit;font-size:27px;font-weight:600;min-height:124px;padding:12px 14px;border-radius:14px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.25}
+.dsb.on{border-color:var(--amber);background:var(--amber-tint)}
+.chk .dsb{cursor:default}
+.chk .dsb.yes{border-color:#C2416B;background:#FBE3EA}
+.chk .dsb.no{opacity:.5}
+.chk .dsb.no.on{opacity:1;border-style:dashed;border-color:var(--amber)}
+#dsF{font-size:24px;line-height:1.35;min-height:66px;padding:12px 18px}
+.tg{display:flex;gap:10px;flex-wrap:wrap}
+.tg button{font:inherit;font-size:22px;font-weight:600;padding:9px 18px;border-radius:999px;cursor:pointer;border:2px solid var(--teal-tint);background:#fff;color:var(--teal)}
+.tg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.rvg{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:16px}
+.rvc{border:2px solid #D5DBD7;border-radius:14px;padding:14px 20px;background:#fff;min-height:200px}
+.rvc h4{font-family:var(--font-body);font-size:27px;color:var(--teal);margin:0 0 6px}
+.rvc p{font-size:24px;line-height:1.34;margin:0}
+.rvc.nw{border-color:var(--amber);background:var(--amber-tint)}
+.rvc.nw h4{color:#8A4614}
+#wsF .pf rect{fill:#fff;stroke:#B9C2BC;stroke-width:3}
+#wsF .pf.on rect{fill:#DDEEE9;stroke:#0C5E4E;stroke-width:5}
+#wsF .ar{fill:none;stroke:#C9D1CC;stroke-width:4}
+#wsF .ar.on{stroke:#BE651F;stroke-width:6}
+#wsP{font-size:24px;line-height:1.38;padding:14px 20px;min-height:200px}
+#wsP b{color:var(--teal)}
+.mht{font-size:21px;line-height:1.35;padding:12px 18px;margin-top:14px}
+.mht h4{font-family:var(--font-body);font-size:23px;margin:0 0 4px;color:var(--teal)}
+.mht ul{margin:0;padding-left:24px}
+.dcw .reveal{min-height:118px;padding:10px 16px}
+.dcw .reveal:last-child{grid-column:1/-1;min-height:96px}
+.dcw .reveal .q{font-size:25px}
+.dcw .reveal.open .a b{font-size:20px}
+#wgT .wd{fill:#fff;stroke:#0C5E4E;stroke-width:3}
+#wgT .wd.on{fill:#0C5E4E}
+.wgc{display:flex;gap:30px;align-items:center;font-size:24px;margin:2px 0 10px}
+.wgc .ctl{flex:1;margin:0}
+.wgc span b{font-family:var(--font-display);font-size:38px;color:var(--teal)}
+#bwO{font-size:24px;line-height:1.45;margin-top:6px}
+#bwO b{color:var(--teal)}
+.why{font-size:25px;line-height:1.4;padding:16px 22px}
+.rdt{display:flex;gap:24px;align-items:center;flex-wrap:wrap;margin-bottom:10px}
+.rdl{display:flex;gap:16px;font-size:19px;color:var(--ink-soft);margin-left:auto}
+.rdl i{display:inline-block;width:18px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.rdg{display:grid;grid-template-columns:1fr 1fr;gap:12px 22px}
+.rdc{border:2px solid #D5DBD7;border-radius:14px;background:#fff;padding:6px 14px 2px}
+.rdc header{display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:600}
+.vd{padding:2px 14px;border-radius:999px;font-size:21px;font-weight:600}
+.vd.ok{background:#DCEFE0;color:#1F5C38}
+.vd.warn{background:#FBF1C9;color:#6E5300}
+.vd.bad{background:#FBE3EA;color:#8E2347}
+#rdS{font-size:24px;margin-top:10px;min-height:34px}
+#rdS b{color:var(--teal)}
+.use .reveal{min-height:136px;padding:12px 16px}
+.use .reveal .q{font-size:26px}
+.use .reveal.open .a b{font-size:20px}
+.use .info{font-size:20px;line-height:1.35;padding:12px 16px}
+.qc3 .mcq p{font-size:26px;line-height:1.3}
+.qc3 .mcq .opt{font-size:23px}
+</style>
+
+<section data-title="One Child, Four Problems" data-run="Opening Question" data-tab="Tap an Option" data-src="Park 27e, Ch 7: Integrated management of childhood illness; classifications as in the WHO IMCI chart booklet (2014); a teaching case">
+  <h2 class="xs">One Sick Child. <em>How Many Classifications?</em></h2>
+  <div class="cols c55 g28 top">
+    <div class="panel case">Ravi, a boy of 18 months. <b>Cough</b> for 4 days: 52 breaths a minute, no chest indrawing. <b>Loose stools</b> for 3 days, no signs of dehydration. <b>Fever</b> for 2 days; he lives in a high malaria-risk area, and the rapid test is positive. Alert, drinking well. His <b>weight line</b> has been flat since his first birthday.</div>
+    <div class="mcq" data-ans="2" id="oq" style="grid-template-columns:1fr 1fr">
+      <p style="font-size:27px;margin:0 0 4px;grid-column:1/-1"><b>Under IMNCI, Ravi gets:</b></p>
+      <button class="opt">One diagnosis: the most serious</button>
+      <button class="opt">A diagnosis once the lab reports arrive</button>
+      <button class="opt">One classification for each problem</button>
+      <button class="opt">A referral to a paediatrician</button>
+      <p class="fb" style="grid-column:1/-1" data-fb="One classification for each problem, each with its own colour, and then one treatment plan for the whole child."></p>
+    </div>
+  </div>
+  <div class="ocl mt20" id="ocl">
+    <div class="ky"><span>Cough, fast breathing</span><b><i class="q">?</i><i class="c">Pneumonia</i></b></div>
+    <div class="ky"><span>Fever, test positive</span><b><i class="q">?</i><i class="c">Malaria</i></b></div>
+    <div class="kg"><span>Loose stools, no dehydration signs</span><b><i class="q">?</i><i class="c">No Dehydration</i></b></div>
+    <div class="kc"><span>Flat weight line</span><b><i class="q">?</i><i class="c">Assess Feeding, Counsel</i></b></div>
+  </div>
+  <p class="lede frag mt10" style="font-size:27px">"A single diagnosis may not be possible or appropriate."</p>
+  <aside class="notes"><p>0:00–0:03. Take a show of hands before anyone taps. Park: "Most sick children present with signs and symptoms of more than one of these conditions. This overlap means that a single diagnosis may not be possible or appropriate", which is why the strategy classifies instead of diagnosing. The classification names follow the WHO IMCI chart booklet: fast breathing (40 or more a minute from 12 months up to 5 years) is pneumonia, yellow; fever with a positive test in a high malaria-risk area is malaria, yellow; diarrhoea without enough signs for some dehydration is no dehydration, green. The flat weight line leads to a feeding assessment and counselling; nutritional status itself is classified from weight-for-height, MUAC and oedema (Nutritional Assessment deck). Chest indrawing is deliberately absent from the case because its colour differs between chart versions. Ravi's plan: an oral antibiotic and an antimalarial, ORS and zinc at home (Plan A), feeding advice, when to return at once, and a follow-up date.</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: IMNCI">
+  <h2>IMNCI:<br><em>One Child, One Plan</em></h2>
+  <p>Why integrate, what India changed,<br>and where the colours come from.</p>
+  <aside class="notes"><p>0:03.</p></aside>
+</section>
+
+<section data-title="Why Integrate?" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Integrated management of childhood illness; NFHS-6 (2023–24) India fact sheet, children under 5">
+  <h2 class="xs">Why <em>Integrate?</em></h2>
+  <div class="cols c55 g40 top">
+    <div>
+      <p class="lede" style="font-size:27px;margin-top:0">Diarrhoea, ARI, malaria, measles, malnutrition: "Most sick children present with signs and symptoms of more than one of these conditions."</p>
+      <div class="cols c2 g20 mt20">
+        <div class="stat"><div class="n">7.9%</div><div class="l">had diarrhoea<br>in the last 2 weeks</div></div>
+        <div class="stat"><div class="n">1.9%</div><div class="l">had symptoms of ARI<br>in the last 2 weeks</div></div>
+        <div class="stat"><div class="n">31.8%</div><div class="l">underweight</div></div>
+        <div class="stat"><div class="n">29.3%</div><div class="l">stunted</div></div>
+      </div>
+      <p class="small mt10">Children under 5, NFHS-6 (2023–24).</p>
+    </div>
+    <div>
+      <h3 style="margin-top:0">Three Levels of Integration</h3>
+      <div class="cols g20 lv3" style="grid-template-columns:1fr">
+        <div class="reveal"><div class="q">At the Patient</div><div class="a"><b>Case management: the whole child, every problem, one plan.</b></div></div>
+        <div class="reveal"><div class="q">At the Point of Delivery</div><div class="a"><b>Many services through one channel: vitamin A given at the vaccination session.</b></div></div>
+        <div class="reveal"><div class="q">In the System</div><div class="a"><b>Shared management and support across sub-programmes, and links between levels of care.</b></div></div>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:03–0:07. Park: "At the patient level it means case management. At the point of delivery it means that multiple interventions are provided through one delivery channel, e.g., where vaccination is used as an opportunity to provide vitamin A to the child", and at the system level it means "bringing together management and support function of different sub- programmes and ensuring complimentarity between different levels of care." Park also states that IMCI aims at integration at all three levels at once. The textbook's Indian case for integration uses NFHS-3 (children under 3): ARI 17%, diarrhoea 13%, fever 27%, under-nutrition 43%. The tiles show NFHS-6 (2023–24) for children under 5; age groups and definitions differ, so do not read the change as a trend. NFHS-6 also reports that 68.8% of children with fever or ARI symptoms were taken to a health facility or provider: the other third is the case for the family and community component on the next page.</p></aside>
+</section>
+
+<section data-title="Three Components" data-tab="Tap a Card, Then a Box" data-src="Park 27e, Ch 9: Integrated management of childhood illness (the three components of the strategy)">
+  <h2 class="xs">Three Components <em>of the Strategy</em></h2>
+  <div class="srt" id="cpS">
+    <div class="spool">
+      <button class="sc" data-z="s" data-fb="Skills: locally adapted guidelines, and training in how to use them.">ANM trained with the chart booklet</button>
+      <button class="sc" data-z="y" data-fb="Health system: drugs and supplies where the child is seen.">Amoxicillin, ORS and zinc in stock</button>
+      <button class="sc" data-z="f" data-fb="Family practice: feeding that prevents illness.">Exclusive breastfeeding for six months</button>
+      <button class="sc" data-z="y" data-fb="Health system: referral has to work, or pink means nothing.">Referral transport to the FRU</button>
+      <button class="sc" data-z="s" data-fb="Skills: pre-service IMNCI, before doctors reach the PHC.">IMNCI taught in the MBBS course</button>
+      <button class="sc" data-z="f" data-fb="Family practice: care-seeking. A plan works only if the child is brought back in time.">Mother knows when to return at once</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(3,1fr)">
+      <div class="sz" data-z="s"><h4>1. Health Worker Skills</h4><div class="sub">Guidelines and training</div><div class="szl"></div></div>
+      <div class="sz" data-z="y"><h4>2. Health System</h4><div class="sub">What the worker needs to act</div><div class="szl"></div></div>
+      <div class="sz" data-z="f"><h4>3. Family and Community Practices</h4><div class="sub">What happens at home</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then the component it belongs to.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:07–0:10. Park lists the three components: "(1) Improvements in the case-management skills of health staff through the provision of locally adapted guidelines on IMCI and through activities to promote their use; (2) Improvements in the health system required for effective management of childhood illness; and (3) Improvements in family and community practices." The core is integrated case management of the commonest causes of death: diarrhoea, ARI, malaria, measles and malnutrition. Park on the third component: "Case management can only be effective to the extent that families bring their sick children to a trained health worker for care in a timely way." Ask which of the three is weakest in the students' field practice area, and why.</p></aside>
+</section>
+
+<section data-title="From IMCI to IMNCI" data-tab="Move the Slider" data-src="Park 27e, Ch 7: IMNCI, the Indian adaptation; Ch 9: IMCI clinical guidelines (1 week up to 5 years) and the two sets of charts">
+  <h2 class="xs">From IMCI <em>to IMNCI</em></h2>
+  <div class="ctl"><label for="wcS">Age of the Sick Child <b id="wcSv"></b></label><input type="range" id="wcS" min="0" max="9" step="1" value="0"></div>
+  <svg viewBox="0 0 1500 232" id="wcB" style="width:100%;height:auto" aria-label="Age bar, not to scale. India's IMNCI: the sick young infant chart from birth up to 2 months, including the first week, then the sick child chart from 2 months up to 5 years. The original WHO IMCI ran from 1 week up to 5 years.">
+<text x="1470" y="22" text-anchor="end" font-family="IBM Plex Sans" font-size="18" fill="#7B877E">Not to scale</text>
+<text x="40" y="22" font-family="IBM Plex Sans" font-weight="600" font-size="21" fill="#0C5E4E">IMNCI, India</text>
+<rect id="wcY" class="wb" x="40" y="32" width="600" height="72" rx="10" fill="#DDEEE9"/>
+<rect id="wcF" x="46" y="38" width="194" height="60" rx="8" fill="#F6E3D3" stroke="#BE651F" stroke-width="2.5" stroke-dasharray="7 5"/>
+<text x="142" y="62" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="21" fill="#8A4614">First week:<tspan x="142" dy="26">added by India</tspan></text>
+<text x="440" y="62" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#15201B">Sick young infant<tspan x="440" dy="27" font-weight="400" font-size="21">birth up to 2 months</tspan></text>
+<rect id="wcC" class="wb" x="640" y="32" width="760" height="72" rx="10" fill="#DDEEE9"/>
+<text x="1020" y="62" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#15201B">Sick child<tspan x="1020" dy="27" font-weight="400" font-size="21">2 months up to 5 years</tspan></text>
+<text x="142" y="150" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="20" fill="#4B5A52">WHO IMCI,<tspan x="142" dy="24">original</tspan></text>
+<rect id="wcW" x="240" y="128" width="1160" height="48" rx="10" fill="#EEF0EE" stroke="#9AA59F" stroke-width="3"/>
+<text x="820" y="160" text-anchor="middle" font-family="IBM Plex Sans" font-size="22" fill="#4B5A52">1 week up to 5 years</text>
+<line x1="40" y1="196" x2="1470" y2="196" stroke="#15201B" stroke-width="3"/>
+<line x1="40" y1="188" x2="40" y2="204" stroke="#15201B" stroke-width="3"/><text x="40" y="226" text-anchor="start" font-family="IBM Plex Mono" font-size="21" fill="#15201B">Birth</text>
+<line x1="240" y1="188" x2="240" y2="204" stroke="#15201B" stroke-width="3"/><text x="240" y="226" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">7 days</text>
+<line x1="640" y1="188" x2="640" y2="204" stroke="#15201B" stroke-width="3"/><text x="640" y="226" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">2 months</text>
+<line x1="1400" y1="188" x2="1400" y2="204" stroke="#15201B" stroke-width="3"/><text x="1400" y="226" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">5 years</text>
+<g id="wcM" transform="translate(68.6,0)"><path d="M-11,180 L11,180 L0,192 Z" fill="#BE651F"/><circle cx="0" cy="196" r="9" fill="#BE651F"/></g>
+</svg>
+  <div class="cols c55 g28 top mt20">
+    <div class="panel tl" id="wcP"></div>
+    <div>
+      <h3 style="margin:0 0 6px">What India Changed</h3>
+      <ol class="adl">
+        <li>The <b>first week of life</b> is included</li>
+        <li>National guidelines built in: <b>malaria, anaemia, vitamin A, immunisation</b></li>
+        <li>Training <b>starts with the sick young infant</b></li>
+        <li>Training time <b>almost equal</b> for young infant and child</li>
+        <li><b>Skill based</b></li>
+      </ol>
+    </div>
+  </div>
+  <aside class="notes"><p>0:10–0:14. Park: "The Indian version of IMCI has been renamed as Integrated Management of Neonatal and Childhood Illness (IMNCI). It is the central pillar of child health interventions under the RCH II strategy." The five highlights of the Indian adaptation are Park's (Ch 7). Park (Ch 9) gives the original WHO guidelines as designed "for the management of sick children aged 1 week up to 5 years", presented "on two different sets of charts: one for children age 2 months up to five years, and one for children age 1 week up to 2 months", and notes that the Indian version "includes the first 7 days of age". Why the first week matters: most neonatal deaths happen in it (Newborn Care deck). Later WHO chart booklets also start the young infant chart at birth; the contrast here is with the original strategy.</p></aside>
+</section>
+
+<section data-title="Six Steps" data-tab="Tap a Step" data-src="Park 27e, Ch 9: The complete IMCI case management process; Ch 7, Fig. 14: The integrated case management process">
+  <h2 class="xs">Six Steps, <em>One Visit</em></h2>
+  <div class="cols cmw g40 mid">
+    <div><svg viewBox="0 0 620 560" id="cmR" style="width:100%;height:auto" aria-label="Six steps in a circle: assess, classify, identify treatment, treat, counsel, follow-up. Tap a step.">
+<defs><marker id="cmA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7B877E"/></marker></defs>
+<path d="M381.7,93.3 A200,200 0 0 1 433.1,122.4" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<path d="M507.5,248.7 A200,200 0 0 1 508.1,307.8" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<path d="M435.9,435.4 A200,200 0 0 1 384.9,465.4" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<path d="M238.3,466.7 A200,200 0 0 1 186.9,437.6" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<path d="M112.5,311.3 A200,200 0 0 1 111.9,252.2" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<path d="M184.1,124.6 A200,200 0 0 1 235.1,94.6" fill="none" stroke="#7B877E" stroke-width="4" marker-end="url(#cmA)"/>
+<text x="310" y="274" text-anchor="middle" font-family="Fraunces" font-size="32" fill="#0C5E4E">One Child,<tspan x="310" dy="38">One Plan</tspan></text>
+<g class="cn" data-i="0"><circle cx="310.0" cy="80.0" r="66"/><text x="310.0" y="66.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">01</text><text x="310.0" y="96.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23">Assess</text></g>
+<g class="cn" data-i="1"><circle cx="483.2" cy="180.0" r="66"/><text x="483.2" y="166.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">02</text><text x="483.2" y="196.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23">Classify</text></g>
+<g class="cn" data-i="2"><circle cx="483.2" cy="380.0" r="66"/><text x="483.2" y="356.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">03</text><text x="483.2" y="384.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22">Identify<tspan x="483.2" dy="26">Treatment</tspan></text></g>
+<g class="cn" data-i="3"><circle cx="310.0" cy="480.0" r="66"/><text x="310.0" y="466.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">04</text><text x="310.0" y="496.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23">Treat</text></g>
+<g class="cn" data-i="4"><circle cx="136.8" cy="380.0" r="66"/><text x="136.8" y="366.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">05</text><text x="136.8" y="396.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23">Counsel</text></g>
+<g class="cn" data-i="5"><circle cx="136.8" cy="180.0" r="66"/><text x="136.8" y="166.0" text-anchor="middle" font-family="IBM Plex Mono" font-size="18">06</text><text x="136.8" y="196.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23">Follow-Up</text></g>
+</svg></div>
+    <div class="panel tl" id="cmP" data-i="0">
+      <h3 id="cmH"></h3>
+      <p id="cmT"></p>
+      <button class="btn sm" id="cmN">Next Step</button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:14–0:17. The six elements are Park's (a to f), summarised. On classification: "a combination of individual signs leads to one or more classifications, rather than to a diagnosis. IMCI classifications are action oriented". On identifying treatment: "If a child requires urgent referral, give essential treatment before the patient is transferred. If a child needs treatment at home, develop an integrated treatment plan for the child and give the first dose of drugs in the clinic." Limits: the guidelines "do not describe the management of trauma or other acute emergencies due to accidents or injuries", and a child who does not respond, becomes severely malnourished or keeps returning goes to hospital. Park: "teaching families when to seek care for a sick child is an important part of the case management process."</p></aside>
+</section>
+
+<section data-title="Danger Signs" data-tab="Tap the Danger Signs" data-src="Park 27e, Ch 7, Fig. 14: Check for danger signs; general danger signs as worded in the WHO IMCI chart booklet (2014)">
+  <h2 class="xs">Danger Signs: <em>Check These First</em></h2>
+  <p style="font-size:27px;margin:0 0 14px">A child of 2 months to 5 years. Tap every <b>general danger sign</b>, then check.</p>
+  <div id="dsW">
+    <div class="dsg">
+      <button class="dsb" data-d="1">Not able to drink or breastfeed</button>
+      <button class="dsb" data-d="0">Fever for two days</button>
+      <button class="dsb" data-d="1">Vomits everything</button>
+      <button class="dsb" data-d="0">Runny nose and cough</button>
+      <button class="dsb" data-d="0">Three loose stools today</button>
+      <button class="dsb" data-d="1">Convulsions in this illness</button>
+      <button class="dsb" data-d="0">Refuses solids, breastfeeds well</button>
+      <button class="dsb" data-d="1">Lethargic or unconscious</button>
+    </div>
+    <div class="cols g20 mt20" style="grid-template-columns:auto 1fr;align-items:center">
+      <div><button class="btn" id="dsC">Check</button> <button class="btn sm" id="dsR">Reset</button></div>
+      <div class="panel" id="dsF">Four of these eight are general danger signs.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:17–0:20. Park's Fig. 14 lists the danger signs checked first: "Convulsions, Lethargy/unconsciousness, Inability to drink/breastfeed, Vomiting". The chart booklet words them as: not able to drink or breastfeed; vomits everything; convulsions (in this illness, or convulsing now); lethargic or unconscious. A child with any one needs urgent attention: pre-referral treatment and referral, which makes the classification pink. In a young infant, the first check is for possible serious bacterial infection (Park: "or possible bacterial infection in a young infant"). Discuss the distractors: a child who refuses solids but breastfeeds well can still drink.</p></aside>
+</section>
+
+<section data-title="Pink, Yellow, Green" data-tab="Tap a Card, Then a Colour" data-src="Park 27e, Ch 7, Fig. 14 and Ch 9: colour-coded triage; classifications as in the WHO IMCI chart booklet (2014)">
+  <h2 class="xs">Pink, Yellow, <em>Green</em></h2>
+  <div class="srt" id="trS">
+    <div class="spool">
+      <button class="sc" data-z="g" data-fb="Green: no pneumonia, cough or cold. Home care and when to return.">Cough, no fast breathing, no danger sign</button>
+      <button class="sc" data-z="p" data-fb="Pink: tender swelling behind the ear is mastoiditis.">Tender swelling behind the ear</button>
+      <button class="sc" data-z="y" data-fb="Yellow: acute ear infection (pus for less than 14 days).">Pus from the ear for 5 days</button>
+      <button class="sc" data-z="p" data-fb="Pink: any general danger sign means urgent referral, after pre-referral treatment.">Convulsions in this illness</button>
+      <button class="sc" data-z="y" data-fb="Yellow: some dehydration. ORS at the clinic, Plan B.">Diarrhoea with some dehydration</button>
+      <button class="sc" data-z="g" data-fb="Green: no dehydration. Plan A at home.">Diarrhoea, no signs of dehydration</button>
+      <button class="sc" data-z="y" data-fb="Yellow: local bacterial infection in a young infant.">Young infant: red umbilicus or skin pustules</button>
+      <button class="sc" data-z="p" data-fb="Pink: very severe febrile disease.">Fever with a stiff neck</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(3,1fr)">
+      <div class="sz zp" data-z="p"><h4>Pink: Urgent Referral</h4><div class="sub">Pre-referral treatment, advise parents, refer</div><div class="szl"></div></div>
+      <div class="sz zy" data-z="y"><h4>Yellow: Treat at the Clinic</h4><div class="sub">Oral drugs, local infection, advise, follow-up</div><div class="szl"></div></div>
+      <div class="sz zg" data-z="g"><h4>Green: Home Care</h4><div class="sub">Counsel on home care, feeding, when to return</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then its colour.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:20–0:25. Park: each illness is classified according to whether it requires "urgent pre-referral treatment and referral (pink), or specific medical treatment and advice (yellow), or simple advice on home management (green)." The actions under each colour follow Park's Fig. 14. Classification names come from the chart booklet. Severe dehydration is pink (refer, unless the facility can run Plan C itself); see the Diarrhoea deck. Pneumonia classification is in the ARI deck. One child can carry several colours at once; the most urgent colour decides where the child goes today. Ask: why would two children with the same disease get different colours?</p></aside>
+</section>
+
+<section data-title="From Home to Hospital" data-tab="Tap to Reveal" data-src="Park 27e, Ch 7: IMNCI levels; pre-service IMNCI; facility-based IMNCI (F-IMNCI); facility-based newborn care">
+  <h2 class="xs">From Home <em>to Hospital</em></h2>
+  <div class="cols c3 g20">
+    <div class="reveal"><div class="q">Home</div><div class="a"><b>Families: feeding, care in illness, when to seek care. ASHA home visits for newborns and young children.</b></div></div>
+    <div class="reveal"><div class="q">Sub-Centre</div><div class="a"><b>ANMs assess, classify, treat and refer with the IMNCI charts.</b></div></div>
+    <div class="reveal"><div class="q">PHC</div><div class="a"><b>Medical officers, nurses and LHVs manage and refer.</b></div></div>
+    <div class="reveal"><div class="q">CHC and FRU</div><div class="a"><b>F-IMNCI: in-patient care for sick newborns and children. Newborn stabilisation units.</b></div></div>
+    <div class="reveal"><div class="q">District Hospital</div><div class="a"><b>F-IMNCI. Special newborn care unit, nutrition rehabilitation centre, DEIC.</b></div></div>
+    <div class="reveal"><div class="q">Medical College</div><div class="a"><b>IMNCI in the MBBS course. Paediatricians train state and district master trainers.</b></div></div>
+  </div>
+  <p class="lede mt20" style="font-size:25px">F-IMNCI: in-patient care for asphyxia, sepsis, low birth weight, pneumonia,<br>diarrhoea, malaria, meningitis and severe malnutrition.</p>
+  <aside class="notes"><p>0:25–0:28. Park: "The objective is to implement IMNCI package at the level of household, and through ANMs at sub-centre level; through medical officers, nurses and LHVs at PHCs level." Pre-service IMNCI "is being included in the curriculum of medical colleges of the country". F-IMNCI "is the integration of the facility based care package with the IMNCI package"; its master trainers "are paediatricians from tertiary hospitals and medical colleges". As more sick children are referred from the periphery, facility care matters more: newborn care corners at every delivery point, stabilisation units at CHCs, SNCUs at district hospitals. Park's table of newborn programmes dates IMNCI at community level and F-IMNCI at facilities to 2007, and reports 5.9 lakh workers trained in IMNCI and 26,800 medical officers and specialists in F-IMNCI.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: RBSK">
+  <h2>RBSK:<br><em>Screen, Refer, Treat</em></h2>
+  <p>Four Ds from birth to 18 years,<br>and what changed in 2026.</p>
+  <aside class="notes"><p>0:28.</p></aside>
+</section>
+
+<section data-title="Four Ds" data-tab="Tap a Card, Then a Box" data-src="Park 27e, Ch 7: RBSK, Table 13; RBSK 2.0 Operational Guidelines (MoHFW, 2026): health conditions for screening">
+  <h2 class="xs">Sort the <em>Four Ds</em></h2>
+  <div class="srt" id="dS">
+    <div class="spool">
+      <button class="sc" data-z="s" data-fb="Diseases, a new line in 2026: diabetes (type 1 and type 2), with hypertension.">Diabetes</button>
+      <button class="sc" data-z="d" data-fb="Defect at birth: talipes.">Club foot</button>
+      <button class="sc" data-z="v" data-fb="Developmental delay.">Language delay</button>
+      <button class="sc" data-z="f" data-fb="Deficiency: vitamin D.">Rickets</button>
+      <button class="sc" data-z="s" data-fb="Disease.">Dental caries</button>
+      <button class="sc" data-z="d" data-fb="Defect at birth, a new line in 2026: anomalies of the kidney and urinary tract.">Kidney and urinary tract anomalies</button>
+      <button class="sc" data-z="f" data-fb="Deficiency: iodine.">Goitre</button>
+      <button class="sc" data-z="v" data-fb="Developmental delay, under neurodevelopmental disorders.">Autism spectrum disorder</button>
+      <button class="sc" data-z="d" data-fb="Defect at birth.">Congenital cataract</button>
+      <button class="sc" data-z="s" data-fb="Disease, found at school screening.">Rheumatic heart disease</button>
+      <button class="sc" data-z="v" data-fb="Developmental delay, a new line in 2026: under behavioural disorders.">Anxiety disorders</button>
+      <button class="sc" data-z="f" data-fb="Deficiency.">Severe acute malnutrition</button>
+    </div>
+    <div class="szs" style="grid-template-columns:repeat(4,1fr)">
+      <div class="sz" data-z="d"><h4>Defects at Birth</h4><div class="szl"></div></div>
+      <div class="sz" data-z="f"><h4>Deficiencies</h4><div class="szl"></div></div>
+      <div class="sz" data-z="s"><h4>Diseases</h4><div class="szl"></div></div>
+      <div class="sz" data-z="v"><h4>Developmental Delays</h4><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Birth to 18 years. Tap a card, then its D.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:28–0:32. Park: RBSK, launched in February 2013, provides "Child Health Screening and Early Intervention Services through early detection and management of 4 Ds", for an estimated 27 crore children aged 0–18 years, covering 30 identified conditions (Table 13); states with high prevalence could add hypothyroidism, sickle cell anaemia and beta thalassaemia. The 2026 list (RBSK 2.0) runs to 38 lines: 35 named conditions, congenital hypothyroidism as optional, specific health concerns among adolescents, and red flags for referral. It adds CAKUT, diabetes, hypertension, kidney disorders, tuberculosis, leprosy, anxiety and sleep disorders, specific learning disorders and global developmental delay. It does not name sickle cell anaemia or beta thalassaemia; check how your state screens for them. Vision and hearing impairment sit under developmental delays; congenital deafness under defects at birth.</p></aside>
+</section>
+
+<section data-title="What Changed in 2026" data-tab="Tap a Year" data-src="RBSK 2.0 Operational Guidelines (MoHFW, 2026): new components; PIB, 3 May 2026; Park 27e, Ch 7: RBSK">
+  <h2 class="xs">What Changed <em>in 2026</em></h2>
+  <div class="tg"><button id="rvA">2013: RBSK</button><button id="rvB">2026: RBSK 2.0</button></div>
+  <div class="rvg">
+    <div class="rvc" data-a="Four Ds: defects at birth, deficiencies, diseases, developmental delays." data-b="The four Ds, widened: lifestyle, screen time, sleep, and social and climate factors."><h4>Scope</h4><p></p></div>
+    <div class="rvc" data-a="30 conditions." data-b="38 lines, adding diabetes, hypertension, kidney disease, tuberculosis, leprosy, anxiety, sleep disorders and global developmental delay."><h4>Conditions</h4><p></p></div>
+    <div class="rvc" data-a="Early detection and free treatment." data-b="Detection and treatment, plus prevention and promotion: diet, exercise, screen habits."><h4>Approach</h4><p></p></div>
+    <div class="rvc" data-a="A Mobile Health Team of four, mainly AYUSH doctors." data-b="The same core of four: two medical officers (MBBS, BDS or AYUSH), an ANM or nurse, a pharmacist. Counsellors, CHOs and interns can join."><h4>Team</h4><p></p></div>
+    <div class="rvc" data-a="Reports on the RBSK portal." data-b="A digital health card for every child screened, linked with U-WIN, Poshan Tracker, UDISE+ and RCH records."><h4>Records</h4><p></p></div>
+    <div class="rvc" data-a="Free treatment through public facilities." data-b="Package costs aligned with PM-JAY; cochlear implants covered up to 6 years of age."><h4>Money</h4><p></p></div>
+  </div>
+  <p class="small mt20">RBSK 2.0 guidelines released on 3 May 2026.</p>
+  <aside class="notes"><p>0:32–0:36. The comparison follows the guidelines' own table of new components (RBSK 2.0, section 1.4), which describes the old team as "primarily AYUSH-based, Total no: 4 persons". The core team is unchanged in size; doctors may now be MBBS, BDS or AYUSH, and states can add CHOs, health and wellness ambassadors, peer educators, adolescent health counsellors, ophthalmic assistants, mental health counsellors, interns and nursing students. Diabetes screening uses the 4Ts (toilet, thirsty, tired, thinner) with a random blood sugar on the spot, and referral to district NCD clinics. The PIB release (3 May 2026) describes the new scope as covering "non-communicable diseases, mental health conditions, and behavioural concerns". Ask: which of the new conditions would you expect most often in a school screening near you?</p></aside>
+</section>
+
+<section data-title="Who Screens Where?" data-tab="Move the Slider" data-src="RBSK 2.0 Operational Guidelines (MoHFW, 2026): screening approaches, Mobile Health Teams, referral pathway; Park 27e, Ch 7: RBSK programme implementation">
+  <h2 class="xs">Who Screens Whom, <em>Where?</em></h2>
+  <div class="ctl"><label for="wsS">Age of the Child <b id="wsSv"></b></label><input type="range" id="wsS" min="0" max="8" step="1" value="0"></div>
+  <div class="cols c64 g28 top">
+    <div><svg viewBox="0 0 880 540" id="wsF" style="width:100%;height:auto" aria-label="Four screening platforms (delivery point, home visits, anganwadi centre, school) refer children to the District Early Intervention Centre, which links to tertiary care; children come back for follow-up.">
+<defs><marker id="wsA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#7B877E"/></marker></defs>
+<path class="ar" data-p="0" d="M308,64 C346,64 338,270 366,270" marker-end="url(#wsA)"/>
+<g class="pf" data-p="0"><rect x="6" y="8" width="300" height="112" rx="14"/><text x="24" y="55" font-family="IBM Plex Sans" font-weight="600" font-size="28" fill="#15201B">Delivery Point</text><text x="24" y="94" font-family="IBM Plex Sans" font-size="23" fill="#4B5A52">Newborns, at birth</text></g>
+<path class="ar" data-p="1" d="M308,196 C346,196 338,270 366,270" marker-end="url(#wsA)"/>
+<g class="pf" data-p="1"><rect x="6" y="140" width="300" height="112" rx="14"/><text x="24" y="187" font-family="IBM Plex Sans" font-weight="600" font-size="28" fill="#15201B">Home Visits</text><text x="24" y="226" font-family="IBM Plex Sans" font-size="23" fill="#4B5A52">ASHA, up to 6 weeks</text></g>
+<path class="ar" data-p="2" d="M308,328 C346,328 338,270 366,270" marker-end="url(#wsA)"/>
+<g class="pf" data-p="2"><rect x="6" y="272" width="300" height="112" rx="14"/><text x="24" y="319" font-family="IBM Plex Sans" font-weight="600" font-size="28" fill="#15201B">Anganwadi Centre</text><text x="24" y="358" font-family="IBM Plex Sans" font-size="23" fill="#4B5A52">6 weeks to 6 years</text></g>
+<path class="ar" data-p="3" d="M308,460 C346,460 338,270 366,270" marker-end="url(#wsA)"/>
+<g class="pf" data-p="3"><rect x="6" y="404" width="300" height="112" rx="14"/><text x="24" y="451" font-family="IBM Plex Sans" font-weight="600" font-size="28" fill="#15201B">School</text><text x="24" y="490" font-family="IBM Plex Sans" font-size="23" fill="#4B5A52">6 to 18 years</text></g>
+<rect x="372" y="196" width="190" height="148" rx="16" fill="#0C5E4E"/>
+<text x="467" y="262" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="40" fill="#fff">DEIC</text>
+<text x="467" y="298" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#fff">District<tspan x="467" dy="25">hospital</tspan></text>
+<path d="M564,270 H630" stroke="#7B877E" stroke-width="4" marker-end="url(#wsA)"/>
+<rect x="636" y="196" width="238" height="148" rx="16" fill="#fff" stroke="#0C5E4E" stroke-width="3"/>
+<text x="755" y="250" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="27" fill="#0C5E4E">Tertiary Care</text>
+<text x="755" y="286" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#15201B">Medical colleges,<tspan x="755" dy="26">empanelled hospitals</tspan></text>
+<path d="M755,346 C755,456 467,456 467,350" fill="none" stroke="#7B877E" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#wsA)"/>
+<text x="611" y="486" text-anchor="middle" font-family="IBM Plex Sans" font-size="23" fill="#4B5A52">Back for follow-up</text>
+</svg></div>
+    <div>
+      <div class="panel tl" id="wsP"></div>
+      <div class="panel mht"><h4>Mobile Health Team</h4><ul><li>Two medical officers (MBBS, BDS or AYUSH)</li><li>One ANM, MPW or staff nurse</li><li>One pharmacist who can manage data</li></ul></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:36–0:40. Platforms and frequencies are from RBSK 2.0 (and match Park's description of the 2013 design). Newborns: screened for birth defects at public delivery points by gynaecologists, medical officers, staff nurses and ANMs; at home, the ASHA screens babies born at home or in institutions up to 6 weeks during newborn care visits, with a pictorial reference book (Park). Children 6 weeks to 6 years: screened at the anganwadi centre at least twice a year. Children 6 to 18 years in Government and Government-aided schools: at least once every academic year, planned from the block. Park adds that ASHAs give priority to low-birth-weight and underweight children and to households with chronic illness such as tuberculosis, HIV or haemoglobinopathy, and that each block has at least two teams; RBSK 2.0 leaves the number of teams to state norms. Each referred child carries a three-part referral card. A gap to discuss: children in private schools and children out of school.</p></aside>
+</section>
+
+<section data-title="The DEIC" data-tab="Tap to Reveal" data-src="RBSK 2.0 Operational Guidelines (MoHFW, 2026): District Early Intervention Centres, tertiary care, referral and financing; Park 27e, Ch 9: RBSK">
+  <h2 class="xs">The DEIC: <em>Where Screening Becomes Care</em></h2>
+  <div class="cols c55 g40 mid">
+    <div><svg viewBox="0 0 700 540" style="width:100%;height:auto" aria-label="The DEIC team: paediatrician, medical officer, psychologist, speech therapist, audiologist, optometrist, physiotherapist, occupational therapist, dentist and social worker">
+<line x1="230" y1="51" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="230" y1="155" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="230" y1="259" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="230" y1="363" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="230" y1="467" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="470" y1="51" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="470" y1="155" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="470" y1="259" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="470" y1="363" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<line x1="470" y1="467" x2="350" y2="270" stroke="#C9D1CC" stroke-width="3"/>
+<rect x="10" y="14" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="120" y="59" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Paediatrician</text>
+<rect x="10" y="118" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="120" y="163" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Medical Officer</text>
+<rect x="10" y="222" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="120" y="267" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Psychologist</text>
+<rect x="10" y="326" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="120" y="357" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Speech<tspan x="120" dy="26">Therapist</tspan></text>
+<rect x="10" y="430" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="120" y="475" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Audiologist</text>
+<rect x="470" y="14" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="580" y="59" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Optometrist</text>
+<rect x="470" y="118" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="580" y="163" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Physiotherapist</text>
+<rect x="470" y="222" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="580" y="253" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Occupational<tspan x="580" dy="26">Therapist</tspan></text>
+<rect x="470" y="326" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="580" y="371" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Dentist</text>
+<rect x="470" y="430" width="220" height="74" rx="14" fill="#fff" stroke="#9AA59F" stroke-width="2.5"/>
+<text x="580" y="475" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#15201B">Social Worker</text>
+<circle cx="350" cy="270" r="96" fill="#0C5E4E"/>
+<text x="350" y="272" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="40" fill="#fff">DEIC</text>
+<text x="350" y="304" text-anchor="middle" font-family="IBM Plex Sans" font-size="20" fill="#fff">Birth to 18 years</text>
+</svg></div>
+    <div class="cols g20 dcw" style="grid-template-columns:1fr 1fr">
+      <div class="reveal"><div class="q">Confirm and Treat</div><div class="a"><b>Every child referred from anganwadi, school or facility screening is assessed, confirmed and managed.</b></div></div>
+      <div class="reveal"><div class="q">Newborns Before Discharge</div><div class="a"><b>Babies in the district hospital, SNCU, postnatal and paediatric wards: hearing, vision, heart disease, birth defects.</b></div></div>
+      <div class="reveal"><div class="q">High-Risk Babies</div><div class="a"><b>Follows preterm, low-birth-weight, sick and malformed newborns, and every developmental-delay referral.</b></div></div>
+      <div class="reveal"><div class="q">Beyond the District</div><div class="a"><b>Tertiary referral with a three-part card; telemedicine and hub-and-spoke links.</b></div></div>
+      <div class="reveal"><div class="q">Who Pays?</div><div class="a"><b>No one. Services are free; surgery through RBSK, PM-JAY or state funds.</b></div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:40–0:43. RBSK 2.0: DEICs are "the primary referral and service delivery hubs", providing "multidisciplinary therapeutic care to children from birth to 18 years", with the team shown. The guiding principle: no child with a developmental delay, congenital condition or chronic health need should be lost to follow-up. Compare Park (Ch 9), describing the original design: children of 0–6 years were to be managed at the DEIC, and children of 6–18 years "through existing public health facilities", with the DEIC as the referral link for both, and treatment "at zero cost to the family". A December 2023 PIB release counted 367 functional DEICs; check the current number. If your district has a DEIC, arrange a visit.</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Growth Monitoring">
+  <h2>Growth Monitoring:<br><em>Weigh, Plot, Act</em></h2>
+  <p>One weight is a snapshot.<br>A line of weights tells a story.</p>
+  <aside class="notes"><p>0:43.</p></aside>
+</section>
+
+<section data-title="Weigh Again and Again" data-tab="Move the Sliders" data-src="Park 27e, Ch 9: Physical growth, weight-for-age (frequency of weighing; weight gain in infancy)">
+  <h2 class="xs">Weigh Again <em>and Again</em></h2>
+  <p class="lede" style="font-size:26px;margin:0 0 8px">"A single weight record only indicates the child's size at the moment."</p>
+  <div class="wgc"><div class="ctl"><label for="wgS">Age <b id="wgSv"></b></label><input type="range" id="wgS" min="0" max="60" step="1" value="0"></div><span>Weighings so far: <b id="wgN"></b></span></div>
+  <svg viewBox="0 0 1500 172" id="wgT" style="width:100%;height:auto" aria-label="Weighing schedule: every month to 1 year, every 2 months in the second year, every 3 months up to 5 years">
+<rect x="50.0" y="48" width="280.0" height="80" fill="#DDEEE9"/>
+<text x="190.0" y="36" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#0C5E4E">Every month</text>
+<rect x="330.0" y="48" width="280.0" height="80" fill="#EAF3F0"/>
+<text x="470.0" y="36" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#0C5E4E">Every 2 months</text>
+<rect x="610.0" y="48" width="840.0" height="80" fill="#F0F2EE"/>
+<text x="1030.0" y="36" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#0C5E4E">Every 3 months</text>
+<line x1="50" y1="88" x2="1450" y2="88" stroke="#15201B" stroke-width="3"/>
+<text x="50.0" y="162" text-anchor="start" font-family="IBM Plex Mono" font-size="21" fill="#15201B">Birth</text>
+<text x="330.0" y="162" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">1 year</text>
+<text x="610.0" y="162" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">2 years</text>
+<text x="890.0" y="162" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">3 years</text>
+<text x="1170.0" y="162" text-anchor="middle" font-family="IBM Plex Mono" font-size="21" fill="#15201B">4 years</text>
+<text x="1450.0" y="162" text-anchor="end" font-family="IBM Plex Mono" font-size="21" fill="#15201B">5 years</text>
+<g id="wgM" transform="translate(50,0)"><line x1="0" y1="50" x2="0" y2="128" stroke="#BE651F" stroke-width="4"/></g>
+<circle class="wd" data-m="0" cx="50.0" cy="88" r="8"/>
+<circle class="wd" data-m="1" cx="73.3" cy="88" r="8"/>
+<circle class="wd" data-m="2" cx="96.7" cy="88" r="8"/>
+<circle class="wd" data-m="3" cx="120.0" cy="88" r="8"/>
+<circle class="wd" data-m="4" cx="143.3" cy="88" r="8"/>
+<circle class="wd" data-m="5" cx="166.7" cy="88" r="8"/>
+<circle class="wd" data-m="6" cx="190.0" cy="88" r="8"/>
+<circle class="wd" data-m="7" cx="213.3" cy="88" r="8"/>
+<circle class="wd" data-m="8" cx="236.7" cy="88" r="8"/>
+<circle class="wd" data-m="9" cx="260.0" cy="88" r="8"/>
+<circle class="wd" data-m="10" cx="283.3" cy="88" r="8"/>
+<circle class="wd" data-m="11" cx="306.7" cy="88" r="8"/>
+<circle class="wd" data-m="12" cx="330.0" cy="88" r="8"/>
+<circle class="wd" data-m="14" cx="376.7" cy="88" r="8"/>
+<circle class="wd" data-m="16" cx="423.3" cy="88" r="8"/>
+<circle class="wd" data-m="18" cx="470.0" cy="88" r="8"/>
+<circle class="wd" data-m="20" cx="516.7" cy="88" r="8"/>
+<circle class="wd" data-m="22" cx="563.3" cy="88" r="8"/>
+<circle class="wd" data-m="24" cx="610.0" cy="88" r="8"/>
+<circle class="wd" data-m="27" cx="680.0" cy="88" r="8"/>
+<circle class="wd" data-m="30" cx="750.0" cy="88" r="8"/>
+<circle class="wd" data-m="33" cx="820.0" cy="88" r="8"/>
+<circle class="wd" data-m="36" cx="890.0" cy="88" r="8"/>
+<circle class="wd" data-m="39" cx="960.0" cy="88" r="8"/>
+<circle class="wd" data-m="42" cx="1030.0" cy="88" r="8"/>
+<circle class="wd" data-m="45" cx="1100.0" cy="88" r="8"/>
+<circle class="wd" data-m="48" cx="1170.0" cy="88" r="8"/>
+<circle class="wd" data-m="51" cx="1240.0" cy="88" r="8"/>
+<circle class="wd" data-m="54" cx="1310.0" cy="88" r="8"/>
+<circle class="wd" data-m="57" cx="1380.0" cy="88" r="8"/>
+<circle class="wd" data-m="60" cx="1450.0" cy="88" r="8"/>
+</svg>
+  <div class="cols c55 g28 top mt10">
+    <div class="panel why"><b>Why so often?</b> The first five years carry the greatest risk of growth faltering. A flat or falling line can show weeks or months before any clinical sign.</div>
+    <div class="panel">
+      <div class="ctl" style="margin:0"><label for="bwS">Birth Weight <b id="bwSv"></b></label><input type="range" id="bwS" min="2.5" max="4" step="0.1" value="3"></div>
+      <div id="bwO"></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:43–0:47. Park: a single weight "does not give any information about whether a child's weight is increasing, stationary or declining." Weigh "ideally monthly, from birth to 1 year, every two months during the second year and every 3 months thereafter upto 5 years of age, since this age group is at greatest risk from growth faltering." That is about 30 weighings by the fifth birthday. "Each baby should have its own growth chart." Rules of thumb (Park): at least 500 g a month in the first three months; healthy babies double their birth weight by 5 months, treble it by 1 year and quadruple it by 2 years. They apply to healthy term babies, so the slider starts at 2.5 kg. Ask what stops monthly weighing happening in practice: scales, home visits, mothers' time, recording.</p></aside>
+</section>
+
+<section data-title="Position or Direction?" data-tab="Tap a Way of Judging" data-src="Park 27e, Ch 9: The growth chart (direction of growth; growth failure); schematic curves shaped on WHO weight-for-age, not for plotting">
+  <h2 class="xs">Position <em>or Direction?</em></h2>
+  <div class="rdt">
+    <div class="tg"><button id="rdP">Judge by Position</button><button id="rdD">Judge by Direction</button></div>
+    <div class="rdl"><span><i style="background:#E3F0EC"></i>Normal</span><span><i style="background:#FAEADB"></i>Below −2 SD</span><span><i style="background:#EDC3B2"></i>Below −3 SD</span></div>
+  </div>
+  <div class="rdg">
+    <div class="rdc"><header>Child A<span class="vd" id="vdA"></span></header><svg viewBox="0 0 680 210" style="width:100%;height:auto" aria-label="Child A: weight line rising in the normal zone">
+<polygon points="56.0,148.5 81.4,131.2 106.8,115.4 132.2,103.8 157.7,95.2 183.1,88.0 208.5,82.2 233.9,76.5 259.3,72.2 284.8,67.8 310.2,63.5 335.6,60.6 361.0,57.8 386.4,53.4 411.8,50.6 437.2,47.7 462.7,44.8 488.1,41.9 513.5,39.0 538.9,36.2 564.3,33.3 589.8,30.4 615.2,26.1 640.6,23.2 666.0,20.3 666.0,78.9 640.6,80.8 615.2,82.7 589.8,85.6 564.3,87.5 538.9,89.4 513.5,91.4 488.1,93.3 462.7,95.2 437.2,97.1 411.8,99.0 386.4,101.0 361.0,103.8 335.6,105.8 310.2,107.7 284.8,110.6 259.3,113.4 233.9,116.3 208.5,120.2 183.1,124.0 157.7,128.8 132.2,134.6 106.8,142.2 81.4,152.8 56.0,164.3" fill="#E3F0EC"/>
+<polygon points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9 666.0,93.5 640.6,95.2 615.2,96.9 589.8,99.4 564.3,101.1 538.9,102.8 513.5,104.4 488.1,106.1 462.7,107.8 437.2,109.5 411.8,111.2 386.4,112.8 361.0,115.4 335.6,117.0 310.2,118.7 284.8,121.2 259.3,123.8 233.9,126.3 208.5,129.6 183.1,133.0 157.7,137.2 132.2,142.2 106.8,149.0 81.4,158.2 56.0,168.3" fill="#FAEADB"/>
+<polygon points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5 666.0,178.0 640.6,178.0 615.2,178.0 589.8,178.0 564.3,178.0 538.9,178.0 513.5,178.0 488.1,178.0 462.7,178.0 437.2,178.0 411.8,178.0 386.4,178.0 361.0,178.0 335.6,178.0 310.2,178.0 284.8,178.0 259.3,178.0 233.9,178.0 208.5,178.0 183.1,178.0 157.7,178.0 132.2,178.0 106.8,178.0 81.4,178.0 56.0,178.0" fill="#EDC3B2"/>
+<polyline points="56.0,156.4 81.4,142.0 106.8,128.8 132.2,119.2 157.7,112.0 183.1,106.0 208.5,101.2 233.9,96.4 259.3,92.8 284.8,89.2 310.2,85.6 335.6,83.2 361.0,80.8 386.4,77.2 411.8,74.8 437.2,72.4 462.7,70.0 488.1,67.6 513.5,65.2 538.9,62.8 564.3,60.4 589.8,58.0 615.2,54.4 640.6,52.0 666.0,49.6" fill="none" stroke="#0C5E4E" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9" fill="none" stroke="#BE651F" stroke-width="2.5"/>
+<polyline points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5" fill="none" stroke="#8A4614" stroke-width="2.5"/>
+<line x1="56" y1="178" x2="666" y2="178" stroke="#15201B" stroke-width="2"/>
+<text x="56.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">0</text>
+<text x="208.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">6</text>
+<text x="361.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">12</text>
+<text x="513.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">18</text>
+<text x="666.0" y="203" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">24 months</text>
+<polyline points="81.4,139.3 106.8,125.4 132.2,115.4 157.7,107.8 183.1,101.5 208.5,96.5 233.9,91.4 259.3,87.6 284.8,83.9 310.2,80.1" fill="none" stroke="#15201B" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="81.4" cy="139.3" r="5" fill="#15201B"/>
+<circle cx="106.8" cy="125.4" r="5" fill="#15201B"/>
+<circle cx="132.2" cy="115.4" r="5" fill="#15201B"/>
+<circle cx="157.7" cy="107.8" r="5" fill="#15201B"/>
+<circle cx="183.1" cy="101.5" r="5" fill="#15201B"/>
+<circle cx="208.5" cy="96.5" r="5" fill="#15201B"/>
+<circle cx="233.9" cy="91.4" r="5" fill="#15201B"/>
+<circle cx="259.3" cy="87.6" r="5" fill="#15201B"/>
+<circle cx="284.8" cy="83.9" r="5" fill="#15201B"/>
+<circle cx="310.2" cy="80.1" r="9" fill="#15201B" stroke="#fff" stroke-width="3"/>
+</svg></div>
+    <div class="rdc"><header>Child B<span class="vd" id="vdB"></span></header><svg viewBox="0 0 680 210" style="width:100%;height:auto" aria-label="Child B: weight line flat for six months, still in the normal zone">
+<polygon points="56.0,148.5 81.4,131.2 106.8,115.4 132.2,103.8 157.7,95.2 183.1,88.0 208.5,82.2 233.9,76.5 259.3,72.2 284.8,67.8 310.2,63.5 335.6,60.6 361.0,57.8 386.4,53.4 411.8,50.6 437.2,47.7 462.7,44.8 488.1,41.9 513.5,39.0 538.9,36.2 564.3,33.3 589.8,30.4 615.2,26.1 640.6,23.2 666.0,20.3 666.0,78.9 640.6,80.8 615.2,82.7 589.8,85.6 564.3,87.5 538.9,89.4 513.5,91.4 488.1,93.3 462.7,95.2 437.2,97.1 411.8,99.0 386.4,101.0 361.0,103.8 335.6,105.8 310.2,107.7 284.8,110.6 259.3,113.4 233.9,116.3 208.5,120.2 183.1,124.0 157.7,128.8 132.2,134.6 106.8,142.2 81.4,152.8 56.0,164.3" fill="#E3F0EC"/>
+<polygon points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9 666.0,93.5 640.6,95.2 615.2,96.9 589.8,99.4 564.3,101.1 538.9,102.8 513.5,104.4 488.1,106.1 462.7,107.8 437.2,109.5 411.8,111.2 386.4,112.8 361.0,115.4 335.6,117.0 310.2,118.7 284.8,121.2 259.3,123.8 233.9,126.3 208.5,129.6 183.1,133.0 157.7,137.2 132.2,142.2 106.8,149.0 81.4,158.2 56.0,168.3" fill="#FAEADB"/>
+<polygon points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5 666.0,178.0 640.6,178.0 615.2,178.0 589.8,178.0 564.3,178.0 538.9,178.0 513.5,178.0 488.1,178.0 462.7,178.0 437.2,178.0 411.8,178.0 386.4,178.0 361.0,178.0 335.6,178.0 310.2,178.0 284.8,178.0 259.3,178.0 233.9,178.0 208.5,178.0 183.1,178.0 157.7,178.0 132.2,178.0 106.8,178.0 81.4,178.0 56.0,178.0" fill="#EDC3B2"/>
+<polyline points="56.0,156.4 81.4,142.0 106.8,128.8 132.2,119.2 157.7,112.0 183.1,106.0 208.5,101.2 233.9,96.4 259.3,92.8 284.8,89.2 310.2,85.6 335.6,83.2 361.0,80.8 386.4,77.2 411.8,74.8 437.2,72.4 462.7,70.0 488.1,67.6 513.5,65.2 538.9,62.8 564.3,60.4 589.8,58.0 615.2,54.4 640.6,52.0 666.0,49.6" fill="none" stroke="#0C5E4E" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9" fill="none" stroke="#BE651F" stroke-width="2.5"/>
+<polyline points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5" fill="none" stroke="#8A4614" stroke-width="2.5"/>
+<line x1="56" y1="178" x2="666" y2="178" stroke="#15201B" stroke-width="2"/>
+<text x="56.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">0</text>
+<text x="208.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">6</text>
+<text x="361.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">12</text>
+<text x="513.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">18</text>
+<text x="666.0" y="203" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">24 months</text>
+<polyline points="310.2,82.3 335.6,79.8 361.0,77.3 386.4,73.6 411.8,71.2 437.2,68.7 462.7,68.7 488.1,68.2 513.5,68.9 538.9,68.5 564.3,68.7 589.8,69.1 615.2,68.5" fill="none" stroke="#15201B" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="310.2" cy="82.3" r="5" fill="#15201B"/>
+<circle cx="335.6" cy="79.8" r="5" fill="#15201B"/>
+<circle cx="361.0" cy="77.3" r="5" fill="#15201B"/>
+<circle cx="386.4" cy="73.6" r="5" fill="#15201B"/>
+<circle cx="411.8" cy="71.2" r="5" fill="#15201B"/>
+<circle cx="437.2" cy="68.7" r="5" fill="#15201B"/>
+<circle cx="462.7" cy="68.7" r="5" fill="#15201B"/>
+<circle cx="488.1" cy="68.2" r="5" fill="#15201B"/>
+<circle cx="513.5" cy="68.9" r="5" fill="#15201B"/>
+<circle cx="538.9" cy="68.5" r="5" fill="#15201B"/>
+<circle cx="564.3" cy="68.7" r="5" fill="#15201B"/>
+<circle cx="589.8" cy="69.1" r="5" fill="#15201B"/>
+<circle cx="615.2" cy="68.5" r="9" fill="#15201B" stroke="#fff" stroke-width="3"/>
+</svg></div>
+    <div class="rdc"><header>Child C<span class="vd" id="vdC"></span></header><svg viewBox="0 0 680 210" style="width:100%;height:auto" aria-label="Child C: weight line below minus 2 SD but rising">
+<polygon points="56.0,148.5 81.4,131.2 106.8,115.4 132.2,103.8 157.7,95.2 183.1,88.0 208.5,82.2 233.9,76.5 259.3,72.2 284.8,67.8 310.2,63.5 335.6,60.6 361.0,57.8 386.4,53.4 411.8,50.6 437.2,47.7 462.7,44.8 488.1,41.9 513.5,39.0 538.9,36.2 564.3,33.3 589.8,30.4 615.2,26.1 640.6,23.2 666.0,20.3 666.0,78.9 640.6,80.8 615.2,82.7 589.8,85.6 564.3,87.5 538.9,89.4 513.5,91.4 488.1,93.3 462.7,95.2 437.2,97.1 411.8,99.0 386.4,101.0 361.0,103.8 335.6,105.8 310.2,107.7 284.8,110.6 259.3,113.4 233.9,116.3 208.5,120.2 183.1,124.0 157.7,128.8 132.2,134.6 106.8,142.2 81.4,152.8 56.0,164.3" fill="#E3F0EC"/>
+<polygon points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9 666.0,93.5 640.6,95.2 615.2,96.9 589.8,99.4 564.3,101.1 538.9,102.8 513.5,104.4 488.1,106.1 462.7,107.8 437.2,109.5 411.8,111.2 386.4,112.8 361.0,115.4 335.6,117.0 310.2,118.7 284.8,121.2 259.3,123.8 233.9,126.3 208.5,129.6 183.1,133.0 157.7,137.2 132.2,142.2 106.8,149.0 81.4,158.2 56.0,168.3" fill="#FAEADB"/>
+<polygon points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5 666.0,178.0 640.6,178.0 615.2,178.0 589.8,178.0 564.3,178.0 538.9,178.0 513.5,178.0 488.1,178.0 462.7,178.0 437.2,178.0 411.8,178.0 386.4,178.0 361.0,178.0 335.6,178.0 310.2,178.0 284.8,178.0 259.3,178.0 233.9,178.0 208.5,178.0 183.1,178.0 157.7,178.0 132.2,178.0 106.8,178.0 81.4,178.0 56.0,178.0" fill="#EDC3B2"/>
+<polyline points="56.0,156.4 81.4,142.0 106.8,128.8 132.2,119.2 157.7,112.0 183.1,106.0 208.5,101.2 233.9,96.4 259.3,92.8 284.8,89.2 310.2,85.6 335.6,83.2 361.0,80.8 386.4,77.2 411.8,74.8 437.2,72.4 462.7,70.0 488.1,67.6 513.5,65.2 538.9,62.8 564.3,60.4 589.8,58.0 615.2,54.4 640.6,52.0 666.0,49.6" fill="none" stroke="#0C5E4E" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9" fill="none" stroke="#BE651F" stroke-width="2.5"/>
+<polyline points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5" fill="none" stroke="#8A4614" stroke-width="2.5"/>
+<line x1="56" y1="178" x2="666" y2="178" stroke="#15201B" stroke-width="2"/>
+<text x="56.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">0</text>
+<text x="208.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">6</text>
+<text x="361.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">12</text>
+<text x="513.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">18</text>
+<text x="666.0" y="203" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">24 months</text>
+<polyline points="132.2,140.7 157.7,135.1 183.1,130.2 208.5,126.2 233.9,122.1 259.3,118.9 284.8,115.6 310.2,112.3 335.6,109.9 361.0,107.4 386.4,104.0 411.8,101.5" fill="none" stroke="#15201B" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="132.2" cy="140.7" r="5" fill="#15201B"/>
+<circle cx="157.7" cy="135.1" r="5" fill="#15201B"/>
+<circle cx="183.1" cy="130.2" r="5" fill="#15201B"/>
+<circle cx="208.5" cy="126.2" r="5" fill="#15201B"/>
+<circle cx="233.9" cy="122.1" r="5" fill="#15201B"/>
+<circle cx="259.3" cy="118.9" r="5" fill="#15201B"/>
+<circle cx="284.8" cy="115.6" r="5" fill="#15201B"/>
+<circle cx="310.2" cy="112.3" r="5" fill="#15201B"/>
+<circle cx="335.6" cy="109.9" r="5" fill="#15201B"/>
+<circle cx="361.0" cy="107.4" r="5" fill="#15201B"/>
+<circle cx="386.4" cy="104.0" r="5" fill="#15201B"/>
+<circle cx="411.8" cy="101.5" r="9" fill="#15201B" stroke="#fff" stroke-width="3"/>
+</svg></div>
+    <div class="rdc"><header>Child D<span class="vd" id="vdD"></span></header><svg viewBox="0 0 680 210" style="width:100%;height:auto" aria-label="Child D: weight line falling across the curves, last dot in the normal zone">
+<polygon points="56.0,148.5 81.4,131.2 106.8,115.4 132.2,103.8 157.7,95.2 183.1,88.0 208.5,82.2 233.9,76.5 259.3,72.2 284.8,67.8 310.2,63.5 335.6,60.6 361.0,57.8 386.4,53.4 411.8,50.6 437.2,47.7 462.7,44.8 488.1,41.9 513.5,39.0 538.9,36.2 564.3,33.3 589.8,30.4 615.2,26.1 640.6,23.2 666.0,20.3 666.0,78.9 640.6,80.8 615.2,82.7 589.8,85.6 564.3,87.5 538.9,89.4 513.5,91.4 488.1,93.3 462.7,95.2 437.2,97.1 411.8,99.0 386.4,101.0 361.0,103.8 335.6,105.8 310.2,107.7 284.8,110.6 259.3,113.4 233.9,116.3 208.5,120.2 183.1,124.0 157.7,128.8 132.2,134.6 106.8,142.2 81.4,152.8 56.0,164.3" fill="#E3F0EC"/>
+<polygon points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9 666.0,93.5 640.6,95.2 615.2,96.9 589.8,99.4 564.3,101.1 538.9,102.8 513.5,104.4 488.1,106.1 462.7,107.8 437.2,109.5 411.8,111.2 386.4,112.8 361.0,115.4 335.6,117.0 310.2,118.7 284.8,121.2 259.3,123.8 233.9,126.3 208.5,129.6 183.1,133.0 157.7,137.2 132.2,142.2 106.8,149.0 81.4,158.2 56.0,168.3" fill="#FAEADB"/>
+<polygon points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5 666.0,178.0 640.6,178.0 615.2,178.0 589.8,178.0 564.3,178.0 538.9,178.0 513.5,178.0 488.1,178.0 462.7,178.0 437.2,178.0 411.8,178.0 386.4,178.0 361.0,178.0 335.6,178.0 310.2,178.0 284.8,178.0 259.3,178.0 233.9,178.0 208.5,178.0 183.1,178.0 157.7,178.0 132.2,178.0 106.8,178.0 81.4,178.0 56.0,178.0" fill="#EDC3B2"/>
+<polyline points="56.0,156.4 81.4,142.0 106.8,128.8 132.2,119.2 157.7,112.0 183.1,106.0 208.5,101.2 233.9,96.4 259.3,92.8 284.8,89.2 310.2,85.6 335.6,83.2 361.0,80.8 386.4,77.2 411.8,74.8 437.2,72.4 462.7,70.0 488.1,67.6 513.5,65.2 538.9,62.8 564.3,60.4 589.8,58.0 615.2,54.4 640.6,52.0 666.0,49.6" fill="none" stroke="#0C5E4E" stroke-width="2" stroke-dasharray="6 5"/>
+<polyline points="56.0,164.3 81.4,152.8 106.8,142.2 132.2,134.6 157.7,128.8 183.1,124.0 208.5,120.2 233.9,116.3 259.3,113.4 284.8,110.6 310.2,107.7 335.6,105.8 361.0,103.8 386.4,101.0 411.8,99.0 437.2,97.1 462.7,95.2 488.1,93.3 513.5,91.4 538.9,89.4 564.3,87.5 589.8,85.6 615.2,82.7 640.6,80.8 666.0,78.9" fill="none" stroke="#BE651F" stroke-width="2.5"/>
+<polyline points="56.0,168.3 81.4,158.2 106.8,149.0 132.2,142.2 157.7,137.2 183.1,133.0 208.5,129.6 233.9,126.3 259.3,123.8 284.8,121.2 310.2,118.7 335.6,117.0 361.0,115.4 386.4,112.8 411.8,111.2 437.2,109.5 462.7,107.8 488.1,106.1 513.5,104.4 538.9,102.8 564.3,101.1 589.8,99.4 615.2,96.9 640.6,95.2 666.0,93.5" fill="none" stroke="#8A4614" stroke-width="2.5"/>
+<line x1="56" y1="178" x2="666" y2="178" stroke="#15201B" stroke-width="2"/>
+<text x="56.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">0</text>
+<text x="208.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">6</text>
+<text x="361.0" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">12</text>
+<text x="513.5" y="203" text-anchor="middle" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">18</text>
+<text x="666.0" y="203" text-anchor="end" font-family="IBM Plex Mono" font-size="19" fill="#4B5A52">24 months</text>
+<polyline points="310.2,71.2 335.6,68.5 361.0,65.8 386.4,61.8 411.8,59.0 437.2,61.5 462.7,63.9 488.1,66.3 513.5,68.8 538.9,71.2 564.3,73.6 589.8,76.0 615.2,78.5" fill="none" stroke="#15201B" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="310.2" cy="71.2" r="5" fill="#15201B"/>
+<circle cx="335.6" cy="68.5" r="5" fill="#15201B"/>
+<circle cx="361.0" cy="65.8" r="5" fill="#15201B"/>
+<circle cx="386.4" cy="61.8" r="5" fill="#15201B"/>
+<circle cx="411.8" cy="59.0" r="5" fill="#15201B"/>
+<circle cx="437.2" cy="61.5" r="5" fill="#15201B"/>
+<circle cx="462.7" cy="63.9" r="5" fill="#15201B"/>
+<circle cx="488.1" cy="66.3" r="5" fill="#15201B"/>
+<circle cx="513.5" cy="68.8" r="5" fill="#15201B"/>
+<circle cx="538.9" cy="71.2" r="5" fill="#15201B"/>
+<circle cx="564.3" cy="73.6" r="5" fill="#15201B"/>
+<circle cx="589.8" cy="76.0" r="5" fill="#15201B"/>
+<circle cx="615.2" cy="78.5" r="9" fill="#15201B" stroke="#fff" stroke-width="3"/>
+</svg></div>
+  </div>
+  <p id="rdS"></p>
+  <aside class="notes"><p>0:47–0:52. Park: "It is the direction of growth that is more important than the position of dots on the line." And: "Flattening or falling of the child's weight curve signals growth failure, which is the earliest sign of the protein-energy malnutrition and may precede clinical signs by weeks and months. Such a child needs special care. The objective in child care is to keep the child in normal zone." The chart in the Mother and Child Protection Card shows the normal zone, undernutrition (below −2 SD) and severe underweight (below −3 SD). The curves here are schematic, shaped on WHO weight-for-age, with no weight scale; use the official chart for plotting (Nutritional Assessment deck). Child B is the trap: every dot sits in the normal zone, yet the child has gained nothing for six months. Child C is below −2 SD but growing faster than the curves. Ask what you would do today for B and for D.</p></aside>
+</section>
+
+<section data-title="Seven Uses" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Uses of growth chart; growth chart used in India; alternative methods of growth monitoring">
+  <h2 class="xs">Seven Uses of <em>a Growth Chart</em></h2>
+  <div class="cols c4 g20 use">
+    <div class="reveal"><div class="q">Monitoring</div><div class="a"><b>Growth monitoring itself: of great value in child care.</b></div></div>
+    <div class="reveal"><div class="q">Diagnosis</div><div class="a"><b>Finds high-risk children: malnutrition long before signs appear.</b></div></div>
+    <div class="reveal"><div class="q">Planning</div><div class="a"><b>Grading malnutrition gives an objective basis for planning and policy.</b></div></div>
+    <div class="reveal"><div class="q">Education</div><div class="a"><b>It is visual: the mother learns to care for her child and joins in monitoring.</b></div></div>
+    <div class="reveal"><div class="q">Action</div><div class="a"><b>Tells the worker which intervention is needed; makes referral easier.</b></div></div>
+    <div class="reveal"><div class="q">Evaluation</div><div class="a"><b>Measures the effect of corrective measures and of programmes.</b></div></div>
+    <div class="reveal"><div class="q">Teaching</div><div class="a"><b>Shows why feeding matters and how diarrhoea harms growth.</b></div></div>
+    <div class="panel tl info">WHO Child Growth Standards in India since <b>February 2009</b>, printed in the Mother and Child Protection Card, which the mother keeps.</div>
+  </div>
+  <p class="lede mt20" style="font-size:27px">The growth chart: "a passport to child health care".</p>
+  <p class="small">Age not known? Weight-for-height and arm circumference do not need it.</p>
+  <aside class="notes"><p>0:52–0:55. The seven uses are Park's, summarised; Park calls the chart "a passport to child health care". The growth or "road-to-health" chart was "first designed by David Morley and later modified by WHO". Weight is used because it "is the most sensitive measure of growth": "A child can lose weight, but not height." India adopted the WHO Child Growth Standards (2006) in February 2009 for the NRHM and ICDS. The joint Mother and Child Protection Card "is kept by the mother and brought to the health centre at each visit." Alternatives: height-for-age, weight-for-height and arm circumference; "The last two are independent of age and are particularly useful when age is not known."</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 7 and 9, and the RBSK 2.0 Operational Guidelines (MoHFW, 2026)">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c3 g28 top qc3">
+    <div class="mcq" data-ans="0"><p>What did India add when it adapted IMCI as IMNCI?</p>
+      <button class="opt">The first week of life</button>
+      <button class="opt">Dengue management</button>
+      <button class="opt">HIV testing for every child</button>
+      <button class="opt">Laboratory tests for pneumonia</button>
+      <p class="fb" data-fb="The first 7 days, with training that starts with the sick young infant."></p></div>
+    <div class="mcq" data-ans="2"><p>A 9-year-old in a government school is screened under RBSK by:</p>
+      <button class="opt">The ASHA, at home</button>
+      <button class="opt">The class teacher, every month</button>
+      <button class="opt">A Mobile Health Team, at least once a year</button>
+      <button class="opt">The DEIC, on referral only</button>
+      <p class="fb" data-fb="Schools: Mobile Health Team, at least once every academic year. Anganwadi centres: at least twice a year."></p></div>
+    <div class="mcq" data-ans="1"><p>The weight dots are all in the normal zone, but the line has been flat for three months. Best response?</p>
+      <button class="opt">Reassure: the dots are normal</button>
+      <button class="opt">Find the cause and act now</button>
+      <button class="opt">Wait for the next weighing</button>
+      <button class="opt">Start therapeutic food at once</button>
+      <p class="fb" data-fb="A flat line is growth failure, whatever the zone. Check feeding and illness, counsel, and follow up closely."></p></div>
+  </div>
+  <aside class="notes"><p>0:55–0:58. Question 1 checks the Indian adaptation. Question 2 checks RBSK platforms. Question 3 checks the direction rule; therapeutic food is for severe acute malnutrition, which a flat line alone does not establish.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:27px">
+    <li>IMNCI gives <b>one classification for each problem</b>, colour-coded to action: pink refer, yellow treat at the clinic, green care at home.</li>
+    <li><b>Danger signs first:</b> any one means pre-referral treatment and urgent referral.</li>
+    <li>India's version adds the <b>first week of life</b> and trains for the sick young infant first.</li>
+    <li>RBSK screens <b>birth to 18 years for the four Ds</b>: delivery points, homes, anganwadi centres twice a year, schools once a year, with the DEIC behind them. RBSK 2.0 (2026) adds NCDs, mental health and lifestyle.</li>
+    <li>Weigh often, plot every time, and <b>read the direction of the line</b>.</li>
+  </ol>
+  <aside class="notes"><p>0:58–1:00. Field task: in the field practice area, find one Mother and Child Protection Card, plot the child's last three weights, and say which way the line is going.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const stop=e=>e.stopPropagation();
+/* opener */
+$('oq').querySelectorAll('.opt').forEach(o=>o.addEventListener('click',()=>setTimeout(()=>{if($('oq').querySelector('.right'))$('ocl').classList.add('done');},0)));
+/* sorters */
+function sorter(id,done){const r=$(id),chips=[...r.querySelectorAll('.sc')],zones=[...r.querySelectorAll('.sz')],pool=r.querySelector('.spool'),fb=r.querySelector('.sfb'),btn=r.querySelector('.srs'),start=fb.firstChild.textContent;let sel=null;
+const say=h=>{fb.innerHTML=h;fb.appendChild(btn);};
+chips.forEach(c=>c.addEventListener('click',e=>{if(c.classList.contains('ok'))return;stop(e);if(sel===c){c.classList.remove('sel');sel=null;return;}chips.forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel');}));
+zones.forEach(z=>z.addEventListener('click',e=>{stop(e);if(!sel)return;const c=sel;sel=null;c.classList.remove('sel');
+if(c.dataset.z===z.dataset.z){c.classList.add('ok');z.querySelector('.szl').appendChild(c);const n=chips.filter(x=>x.classList.contains('ok')).length;say((c.dataset.fb||'Right.')+(n===chips.length?' <b>'+done+'</b>':''));}
+else{c.classList.add('wrong');say('Not there. Try another box.');setTimeout(()=>c.classList.remove('wrong'),600);}}));
+btn.addEventListener('click',e=>{stop(e);sel=null;chips.forEach(c=>{c.classList.remove('ok','sel','wrong');pool.appendChild(c);});say(start);});}
+sorter('cpS','All six placed: skills, system and families all have to move.');
+sorter('trS','All eight placed. Each colour carries its own action.');
+sorter('dS','All twelve placed.');
+/* IMCI to IMNCI */
+const WC=[[68.6,'Day 1',0,0],[182.9,'Day 5',0,0],[262.6,'Day 10',0,1],[345.7,'3 weeks',0,1],[504,'6 weeks',0,1],[640,'2 months',1,1],[731.7,'9 months',1,1],[928.3,'2 years',1,1],[1242.8,'4 years',1,1],[1435,'5 years',2,2]];
+const CH=['<b>Sick young infant chart</b> (birth up to 2 months).','<b>Sick child chart</b> (2 months up to 5 years).','<b>Outside IMNCI.</b> Both charts stop at the fifth birthday.'];
+const WH=['The original WHO IMCI began at 1 week: this baby falls in the gap India filled.','Covered by the original WHO IMCI and by IMNCI.',''];
+function wc(){const v=+$('wcS').value,d=WC[v];$('wcSv').textContent=d[1];$('wcM').setAttribute('transform','translate('+d[0]+',0)');$('wcY').classList.toggle('hl',d[2]===0);$('wcC').classList.toggle('hl',d[2]===1);$('wcW').classList.toggle('hl',d[3]===1);$('wcW').classList.toggle('off',d[3]!==1);$('wcP').innerHTML=CH[d[2]]+(v===5?' At 2 months the child moves to the sick child chart.':'')+(WH[d[3]]?'<br>'+WH[d[3]]:'');}
+$('wcS').addEventListener('input',wc);wc();
+/* six steps */
+const CM=[['Assess','Check first for danger signs (in a young infant, for possible serious bacterial infection). Ask about the main symptoms, examine, and check nutrition, immunisation and other problems.'],
+['Classify','Classify each illness by colour: pink for pre-referral treatment and urgent referral, yellow for specific treatment and advice, green for advice on home care.'],
+['Identify Treatment','After classifying everything, choose the treatments. Urgent referral: essential treatment before transfer. Home treatment: one integrated plan, first dose in the clinic. Immunise if due.'],
+['Treat','Teach the caretaker to give oral drugs, to feed and give fluids during illness, and to treat local infections at home.'],
+['Counsel','Assess feeding, including breastfeeding, and solve feeding problems. Counsel the mother about her own health. Tell her the signs to return at once, and the follow-up date.'],
+['Follow-Up','When the child comes back as asked, give follow-up care, and reassess for new problems if needed.']];
+const cn=[...document.querySelectorAll('#cmR .cn')];
+function cm(i){cn.forEach((n,k)=>n.classList.toggle('on',k===i));$('cmH').textContent=(i+1)+'. '+CM[i][0];$('cmT').textContent=CM[i][1];$('cmP').dataset.i=i;}
+cn.forEach((n,k)=>n.addEventListener('click',e=>{stop(e);cm(k);}));
+$('cmN').addEventListener('click',e=>{stop(e);cm(((+$('cmP').dataset.i)+1)%6);});
+cm(0);
+/* danger signs */
+const ds=[...document.querySelectorAll('.dsb')];
+ds.forEach(b=>b.addEventListener('click',e=>{stop(e);if($('dsW').classList.contains('chk'))return;b.classList.toggle('on');}));
+$('dsC').addEventListener('click',e=>{stop(e);if($('dsW').classList.contains('chk'))return;let hit=0,fa=0;ds.forEach(b=>{const y=b.dataset.d==='1',on=b.classList.contains('on');b.classList.add(y?'yes':'no');if(y&&on)hit++;if(!y&&on)fa++;});$('dsW').classList.add('chk');
+$('dsF').innerHTML='You found <b>'+hit+' of 4</b>'+(fa?', and marked '+fa+' that '+(fa>1?'are':'is')+' not':'')+'. Any one danger sign: pre-referral treatment and urgent referral (pink).';});
+$('dsR').addEventListener('click',e=>{stop(e);$('dsW').classList.remove('chk');ds.forEach(b=>b.classList.remove('on','yes','no'));$('dsF').textContent='Four of these eight are general danger signs.';});
+/* RBSK 2013 vs 2026 */
+const RV=[...document.querySelectorAll('.rvc')];
+function rv(k){RV.forEach(c=>{c.querySelector('p').textContent=c.dataset[k];c.classList.toggle('nw',k==='b');});$('rvA').classList.toggle('on',k==='a');$('rvB').classList.toggle('on',k==='b');}
+$('rvA').addEventListener('click',e=>{stop(e);rv('a');});$('rvB').addEventListener('click',e=>{stop(e);rv('b');});rv('a');
+/* who screens where */
+const WS=[['At birth, in hospital',0],['10 days, born at home',1],['5 weeks',1],['8 months',2],['3 years',2],['5 years',2],['7 years',3],['12 years',3],['17 years',3]];
+const WP=['<b>Delivery point.</b> Gynaecologists, medical officers, staff nurses and ANMs screen every newborn for birth defects, and refer to the DEIC.',
+'<b>Home.</b> On newborn care visits, the ASHA screens babies up to 6 weeks, born at home or in hospital, with a picture book, and brings families to anganwadi screening.',
+'<b>Anganwadi centre.</b> The Mobile Health Team screens every registered child, at least twice a year.',
+'<b>School.</b> The Mobile Health Team screens children in Government and Government-aided schools, at least once every academic year.'];
+function ws(){const d=WS[+$('wsS').value];$('wsSv').textContent=d[0];document.querySelectorAll('#wsF .pf,#wsF .ar').forEach(p=>p.classList.toggle('on',+p.dataset.p===d[1]));$('wsP').innerHTML=WP[d[1]];}
+$('wsS').addEventListener('input',ws);ws();
+/* weighing */
+const wd=[...document.querySelectorAll('#wgT .wd')];
+function wg(){const v=+$('wgS').value;let n=0;wd.forEach(d=>{const on=+d.dataset.m<=v;d.classList.toggle('on',on);if(on)n++;});
+$('wgSv').textContent=v===0?'Birth':(v<24?v+' months':Math.floor(v/12)+' years'+(v%12?' '+(v%12)+' months':''));$('wgN').textContent=n;$('wgM').setAttribute('transform','translate('+(50+v/60*1400).toFixed(1)+',0)');}
+$('wgS').addEventListener('input',wg);wg();
+function bw(){const b=+$('bwS').value;$('bwSv').textContent=b.toFixed(1)+' kg';
+$('bwO').innerHTML='<div>By 3 months: at least <b>'+(b+1.5).toFixed(1)+' kg</b></div><div>By 5 months: about <b>'+(2*b).toFixed(1)+' kg</b> (double)</div><div>By 1 year: about <b>'+(3*b).toFixed(1)+' kg</b> (treble)</div><div>By 2 years: about <b>'+(4*b).toFixed(1)+' kg</b> (four times)</div>';}
+$('bwS').addEventListener('input',bw);bw();
+/* position or direction */
+const RD={p:[['Normal zone','ok'],['Normal zone','ok'],['Below −2 SD','bad'],['Normal zone','ok']],d:[['Rising: good','ok'],['Flat: danger','warn'],['Rising: good','ok'],['Falling: very dangerous','bad']]};
+const RS={p:'Judged by position, only <b>Child C</b> worries you.',d:'Judged by direction, <b>B and D</b> need action today, and C is catching up.'};
+function rd(k){'ABCD'.split('').forEach((c,i)=>{const v=$('vd'+c);v.textContent=RD[k][i][0];v.className='vd '+RD[k][i][1];});$('rdS').innerHTML=RS[k];$('rdP').classList.toggle('on',k==='p');$('rdD').classList.toggle('on',k==='d');}
+$('rdP').addEventListener('click',e=>{stop(e);rd('p');});$('rdD').addEventListener('click',e=>{stop(e);rd('d');});rd('p');
+})();
+</script>
