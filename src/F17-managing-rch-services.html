@@ -1,0 +1,539 @@
+<!--meta
+{"short":"Managing RCH Services","part":"Demography, Family Planning and RMNCH+A","title":"Managing <em>RCH Services</em>","sub":"The SUMAN Guarantee; Four Schemes; Who Gets JSY; The VHSND; Who Does What; Levels of Care; Quality Cycles; Respectful Care; Grievances; Finding the Leak; The Supervisory Visit",
+"codes":["CM 10.10"],
+"desc":"One-hour interactive lecture on managing reproductive and child health services under supervision: the SUMAN service guarantee; JSY, JSSK, PMSMA and LaQshya sorted; a JSY eligibility calculator; running a VHSND; who does what among the ASHA, ANM, AWW and CHO or medical officer; Basic, BEmONC and CEmONC packages; LaQshya quality cycles and NQAS; respectful maternity care; the SUMAN grievance ladder; finding the weakest step in NFHS-6 data; and a supervisory visit checklist.",
+"notes":"60-minute plan: opening 4 min, the SUMAN guarantee 4, four schemes 5, JSY 5, the VHSND 4, the team 5, levels of care 5, LaQshya 5, respectful care 4, grievances 3, the leak 4, the supervisory visit 6, quick check 3, take-home 3.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><rect x='120' y='96' width='320' height='414' rx='26' fill='none' stroke='#0C5E4E' stroke-width='14'/><path d='M214 120 V78 a22 22 0 0 1 22 -22 H324 a22 22 0 0 1 22 22 V120 Z' fill='#0C5E4E'/><rect x='170' y='176' width='54' height='54' rx='8' fill='none' stroke='#0C5E4E' stroke-width='10'/><path d='M180 200 L198 220 L240 166' fill='none' stroke='#BE651F' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M258 204 H392' stroke='#0C5E4E' stroke-width='12' stroke-linecap='round'/><rect x='170' y='276' width='54' height='54' rx='8' fill='none' stroke='#0C5E4E' stroke-width='10'/><path d='M180 300 L198 320 L240 266' fill='none' stroke='#BE651F' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/><path d='M258 304 H392' stroke='#0C5E4E' stroke-width='12' stroke-linecap='round'/><rect x='170' y='376' width='54' height='54' rx='8' fill='none' stroke='#0C5E4E' stroke-width='10'/><path d='M258 404 H350' stroke='#0C5E4E' stroke-width='12' stroke-linecap='round'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Ch 7 (Janani Suraksha Yojana; JSSK; PMSMA; SUMAN; LaQshya; Village Health and Nutrition Day; national ambulance services; RMNCH+A strategies).",
+"MoHFW. <i>Surakshit Matritva Aashwasan (SUMAN) Guidelines</i>. New Delhi; 2020. NHM. <i>SUMAN</i> brochure.",
+"MoHFW, Maternal Health Division. <i>Maternal Health Guidance Booklet for Community Health Officers</i>. New Delhi; February 2022.",
+"MoHFW. <i>Janani Suraksha Yojana</i>: guidelines for implementation. NHM web pages on Maternal Health, JSY, JSSK, PMSMA and LaQshya (accessed December 2026).",
+"NHSRC. <i>Guidance Note for LaQshya Incentive and Branding</i>. MoHFW, Additional Secretary and Mission Director (NHM): D.O. letter of 29 January 2026 on integrating LaQshya and MusQan within the NQAS framework.",
+"IIPS and MoHFW. <i>NFHS-6, 2023–24: India Fact Sheet</i> (with NFHS-5, 2019–21).",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.mmi{font-size:28px;color:var(--ink-soft);margin:0 0 16px}
+.mm{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mm .reveal{min-height:200px;padding:18px 24px}
+.mm .reveal .q{font-size:27px;line-height:1.3}
+.mm .reveal .q b{color:var(--amber);font-weight:600}
+.mm .reveal.open .a b{font-size:23px;line-height:1.38}
+.sgw{display:grid;grid-template-columns:340px 1fr;gap:30px;align-items:start}
+.stg{display:grid;gap:14px}
+.stg button{font:inherit;font-family:var(--font-display);font-size:32px;text-align:left;padding:14px 20px;border-radius:14px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;display:flex;align-items:center;gap:16px}
+.stg button svg{width:48px;height:48px;flex:none}
+.stg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+#sgP{min-height:360px;padding:22px 30px}
+#sgL{margin:0;padding-left:30px}
+#sgL li{font-size:28px;line-height:1.36;margin:0 0 14px;color:var(--ink)}
+.sgf{font-size:23px;line-height:1.4;margin-top:18px;color:var(--ink-soft);max-width:none}
+.sgf b{color:var(--teal)}
+.spool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px;margin-bottom:14px}
+.sc{font:inherit;font-size:21px;font-weight:600;padding:8px 15px;border-radius:10px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.2;text-align:left}
+.sc.sel{border-color:var(--amber);background:var(--amber-tint)}
+.sc.wrong{animation:shk .5s}
+.sc.ok{cursor:default;border-color:rgba(21,32,27,.12);background:rgba(255,255,255,.85);font-size:19px;padding:5px 11px}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.szs{display:grid;gap:14px}
+.sz{border:2px dashed #B9C2BC;border-radius:14px;padding:10px 14px;cursor:pointer;background:#fff}
+.sz h4{margin:0;font-size:26px;font-family:var(--font-body);color:var(--teal);line-height:1.2}
+.sz .sub{font-size:19px;color:var(--ink-soft);margin:2px 0 8px;line-height:1.25}
+.szl{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.sfb{font-size:23px;min-height:34px;margin-top:12px;line-height:1.35;max-width:none}
+.sfb b{color:var(--teal)}
+.srs{margin-left:12px}
+#scS .szs,#tmS .szs{grid-template-columns:repeat(4,1fr)}
+#scS .sz{min-height:236px}
+#scS .spool{min-height:150px}
+#tmS .sz{min-height:236px}
+#tmS .spool{min-height:150px}
+#lvS .szs{grid-template-columns:repeat(3,1fr)}
+#lvS .sz{min-height:226px}
+#lvS .spool{min-height:150px}
+.tg{display:flex;gap:10px;flex-wrap:wrap}
+.tg button{font:inherit;font-size:22px;font-weight:600;padding:9px 18px;border-radius:999px;cursor:pointer;border:2px solid var(--teal-tint);background:#fff;color:var(--teal)}
+.tg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.jw{display:grid;grid-template-columns:700px 1fr;gap:34px;align-items:start}
+.jg{margin:0 0 20px}
+.jg h4{margin:0 0 8px;font-family:var(--font-body);font-size:24px;color:var(--teal)}
+.jr{padding:20px 26px;min-height:330px}
+.jn{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-bottom:14px}
+.jn span{display:block;font-size:24px;color:var(--ink-soft)}
+.jn b{display:block;font-family:var(--font-display);font-size:84px;line-height:1;color:var(--teal);font-weight:450}
+#jT{font-size:25px;line-height:1.4;color:var(--ink);margin:0}
+#jT b{color:var(--teal)}
+.jl{font-size:21px;line-height:1.35;color:var(--ink-soft);margin-top:14px}
+.vhi{font-size:27px;line-height:1.35;color:var(--ink-soft);margin:0 0 16px}
+.vhb{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-bottom:16px}
+.vhb button{font:inherit;font-size:23px;font-weight:600;line-height:1.2;padding:12px 8px;border-radius:14px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;text-align:center}
+.vhb button svg{display:block;width:64px;height:64px;margin:0 auto 6px}
+.vhb button.on{border-color:var(--amber);background:var(--amber-tint)}
+#vhP{padding:18px 26px;min-height:200px}
+#vhP h3{margin:0 0 8px;font-size:30px;color:var(--teal)}
+#vhP ul{margin:0;padding-left:28px}
+#vhP li{font-size:26px;line-height:1.38;color:var(--ink);margin:0 0 6px}
+.vhf{font-size:23px;color:var(--ink-soft);margin-top:14px}
+.lqw{display:grid;grid-template-columns:460px 1fr;gap:30px;align-items:start}
+#lqV{width:100%;height:auto;display:block}
+#lqV .lqn{cursor:pointer}
+#lqV .lqn circle{fill:#fff;stroke:#0C5E4E;stroke-width:5}
+#lqV .lqn text{font-family:var(--font-display);font-size:36px;fill:#0C5E4E;text-anchor:middle;dominant-baseline:central}
+#lqV .lqn.on circle{fill:#BE651F;stroke:#BE651F}
+#lqV .lqn.on text{fill:#fff}
+.lqp{padding:18px 24px;min-height:236px}
+.lqp h3{margin:0 0 8px;font-size:32px;color:var(--teal)}
+.lqp p{font-size:25px;line-height:1.4;color:var(--ink);margin:0 0 10px}
+.lqp p b{color:var(--teal)}
+.lqf{padding:14px 20px;margin-top:16px}
+.lqf p{font-size:22px;line-height:1.38;margin:0 0 6px}
+.lqf b{color:var(--teal)}
+.rc .reveal{min-height:190px;padding:14px 18px}
+.rc .reveal .q{font-size:25px;line-height:1.28}
+.rc .reveal.open .a b{font-size:22px;line-height:1.35}
+.rcn{font-size:24px;line-height:1.38;padding:12px 20px;margin-top:18px}
+.gcs{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;margin-bottom:8px}
+.gcs label{font-size:26px;white-space:nowrap}
+.gcs label b{font-family:var(--font-display);font-size:44px;color:var(--teal);margin-left:8px}
+.gcb{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:6px 0}
+.gcb div{padding:12px 16px;border-radius:10px;background:#E6EBE8;font-size:22px;line-height:1.25;color:var(--ink-soft)}
+.gcb div b{display:block;font-size:24px;color:var(--ink)}
+.gcb div.past{background:#C9D1CC}
+.gcb div.on{background:var(--teal);color:#EAF2EE}
+.gcb div.on b{color:#fff}
+#gcT{font-size:25px;line-height:1.4;padding:14px 22px;min-height:104px;margin-top:12px}
+#gcT b{color:var(--teal)}
+.gc2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:16px}
+.gc2 .panel{padding:14px 20px}
+.gc2 h3{font-size:26px;margin:0 0 6px}
+.gc2 p{font-size:22px;line-height:1.38}
+.lkw{display:grid;grid-template-columns:1fr 360px;gap:30px;align-items:start}
+.lki{font-size:25px;color:var(--ink-soft);margin:0 0 10px}
+.lkr{display:grid;grid-template-columns:340px 1fr 100px;gap:16px;align-items:center;margin:0 0 8px;padding:7px 12px;border-radius:12px;border:2px solid transparent;cursor:pointer;background:none;font:inherit;text-align:left;width:100%;color:var(--ink)}
+.lkr:hover{border-color:#C9D1CC}
+.lkr .l{font-size:24px;line-height:1.2}
+.lkr .t{position:relative;height:30px;background:#E6EBE8;border-radius:8px;display:block}
+.lkr .f{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:8px;background:var(--teal);transition:width .6s}
+.lkr .m{position:absolute;top:-6px;bottom:-6px;width:5px;margin-left:-2px;background:var(--ink);display:none}
+.lkr .n{font-family:var(--font-display);font-size:30px;color:var(--teal)}
+.lkr.pick{border-color:var(--amber);background:var(--amber-tint)}
+.lkr.low .f{background:var(--amber)}
+.lkr.low .n{color:var(--amber)}
+#lkT{font-size:24px;line-height:1.4;padding:16px 20px;min-height:150px}
+#lkT b{color:var(--teal)}
+#lkA{display:none;font-size:23px;line-height:1.38;padding:14px 20px;margin-top:14px}
+#lkA b{color:var(--amber)}
+.lkk{font-size:20px;color:var(--ink-soft);margin-top:12px}
+.svw{display:grid;grid-template-columns:1fr 370px;gap:30px;align-items:start}
+.ck{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ck button{font:inherit;font-size:22px;line-height:1.28;text-align:left;padding:10px 16px 10px 58px;border-radius:12px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;position:relative;min-height:84px}
+.ck button::before{content:"";position:absolute;left:16px;top:50%;width:26px;height:26px;margin-top:-13px;border:3px solid var(--teal);border-radius:6px;background:#fff}
+.ck button.on{border-color:var(--teal);background:var(--teal-tint)}
+.ck button.on::after{content:"";position:absolute;left:25px;top:50%;width:9px;height:17px;margin-top:-13px;border:solid var(--amber);border-width:0 4px 4px 0;transform:rotate(45deg)}
+.svc b{display:block;font-family:var(--font-display);font-size:84px;line-height:1;color:var(--teal);font-weight:450}
+.svc span{font-size:24px;color:var(--ink-soft)}
+#svT{font-size:24px;line-height:1.4;min-height:128px;margin:12px 0 16px}
+#svT b{color:var(--teal)}
+.svq{font-family:var(--font-display);font-style:italic;font-size:24px;line-height:1.32;padding:16px 20px}
+.qc3 .mcq p{font-size:25px;line-height:1.3}
+.qc3 .mcq .opt{font-size:22px}
+</style>
+
+<section data-title="Monday Morning" data-run="Opening Case" data-tab="Tap Each Message" data-src="Teaching scenario based on MoHFW SUMAN Guidelines (2020); NHM web pages on JSSK, PMSMA and JSY (accessed December 2026); MoHFW Maternal Health Guidance Booklet for CHOs (2022)">
+  <h2 class="xs">Monday Morning: <em>Four Messages</em></h2>
+  <p class="mmi">You are the medical officer of a PHC. Four messages are waiting on your phone.</p>
+  <div class="mm">
+    <div class="reveal"><div class="q"><b>A new mother:</b> "We paid ₹350 for gloves and an injection from the shop outside."</div><div class="a"><b>Delivery in a public facility is free: drugs, consumables, tests, blood and diet. Find out who wrote the slip, and why the store was empty.</b></div></div>
+    <div class="reveal"><div class="q"><b>The 102 driver:</b> "Dropping her home is not my duty."</div><div class="a"><b>It is. Free transport runs from home to the facility, between facilities, and back home after discharge, at least 48 hours after birth.</b></div></div>
+    <div class="reveal"><div class="q"><b>The ANM:</b> "Three high-risk women seen at the PMSMA clinic never came back."</div><div class="a"><b>Give each ASHA a line list. High-risk women get three extra visits, with an incentive for the woman and for the ASHA who brings her.</b></div></div>
+    <div class="reveal"><div class="q"><b>An ASHA:</b> "Her JSY money has not come for two months."</div><div class="a"><b>JSY goes straight to the mother's bank account. Check the account details taken at registration, then trace the payment.</b></div></div>
+  </div>
+  <aside class="notes"><p>0:00–0:04. Read each message aloud and ask who should act before you tap. All four are failures of management, and each has an answer in this hour. Message 1: JSSK (1 June 2011) entitles every woman delivering in a public facility to "absolutely free and no expense delivery, including caesarean section": free drugs and consumables, diagnostics, blood, and diet (3 days after a normal delivery, 7 after a caesarean). Money spent on gloves is a breach and, under SUMAN, a grievance. Message 2: JSSK covers transport from home to facility, between facilities on referral, and drop back home; the SUMAN charter adds "Drop back from institution to home after due discharge (minimum 48 hrs)". Dial 102 is the basic patient transport service whose key focus is these entitlements; 108 is the emergency response service. Message 3: the RMNCH+A strategy asks us to "Detect high risk pregnancies and line list" them; under Extended PMSMA, identified high-risk women get three additional visits, with incentives for the woman and the accompanying ASHA. Message 4: JSY is paid by direct benefit transfer into an Aadhaar-linked bank account. The ₹350 and the two months are illustrative. [INSERT: one real complaint from your facility, anonymised.]</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: Entitlements">
+  <h2>What Every Mother<br><em>and Baby Is Owed</em></h2>
+  <p>"Assured, dignified, respectful and quality healthcare at no cost and zero tolerance for denial of services."</p>
+  <aside class="notes"><p>0:04. SUMAN (Surakshit Matritva Aashwasan) was launched on 10 October 2019. Its full aim: "to provide assured, dignified, respectful and quality healthcare at no cost and zero tolerance for denial of services for every woman and newborn visiting the public health facility in order to end all preventable maternal and newborn deaths and morbidities and provide a positive birthing experience". The expected outcome: "Zero preventable maternal and newborn deaths and high quality of maternity care delivered with dignity and respect."</p></aside>
+</section>
+
+<section data-title="The SUMAN Guarantee" data-tab="Tap a Stage" data-src="MoHFW. SUMAN Guidelines (2020): objectives; Annexure I, service guarantee charter; grievance redressal. NHM: SUMAN brochure (beneficiaries)">
+  <h2 class="xs">The SUMAN <em>Service Guarantee</em></h2>
+  <div class="sgw">
+    <div class="stg" id="stg">
+      <button><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="5" width="32" height="38" rx="4"/><path d="M24 34 C14 27 14 19 19 18 C22 17 24 20 24 21 C24 20 26 17 29 18 C34 19 34 27 24 34Z"/></svg>Pregnancy</button>
+      <button><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42 V18 L24 6 L42 18 V42 Z"/><path d="M24 20 V34 M17 27 H31"/></svg>Birth</button>
+      <button><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22 L24 8 L42 22"/><path d="M11 19 V42 H37 V19"/><path d="M20 42 V30 H28 V42"/></svg>After Birth</button>
+      <button><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="26" r="15"/><path d="M24 11 C20 6 26 3 28 7"/><circle cx="19" cy="25" r="1.6" fill="currentColor"/><circle cx="29" cy="25" r="1.6" fill="currentColor"/><path d="M19 32 Q24 36 29 32"/></svg>The Baby</button>
+    </div>
+    <div class="panel tl" id="sgP"><ul id="sgL"></ul></div>
+  </div>
+  <p class="sgf">Free for every pregnant woman, every mother up to six months after delivery, and every sick infant.<br>A complaint? Call <b>104</b>, use the web portal, or go to the help desk.</p>
+  <aside class="notes"><p>0:04–0:08. The charter (SUMAN Annexure I): "All Pregnant Women/Infants visiting SUMAN designated public health facilities are entitled to the following free services". It has fourteen items, grouped here by stage; free transport is split into two lines. The SUMAN brochure names the beneficiaries: all pregnant women, all mothers up to six months after delivery, and all sick infants. Ask: which items did the four opening messages break? (Cashless delivery; drop back after 48 hours; PMSMA follow-up; cash transfers.) Grievances can be registered through the 104 health helpline, the SUMAN web portal, or a help desk at high case load facilities. Each facility notifies a service guarantee package (Basic, BEmONC or CEmONC; page 10) and must close its gaps within six months. [INSERT: is your facility notified under SUMAN, and at which level?]</p></aside>
+</section>
+
+<section data-title="Four Schemes" data-tab="Tap a Card, Then a Box" data-src="Park 27e, Ch 7: JSY, JSSK, PMSMA, LaQshya; NHM web pages on JSY, JSSK, PMSMA and LaQshya (accessed December 2026); MoHFW Maternal Health Guidance Booklet for CHOs (2022): Extended PMSMA">
+  <h2 class="xs">Four Schemes: <em>Which Does What?</em></h2>
+  <div class="srt" id="scS">
+    <div class="spool">
+      <button class="sc" data-z="j" data-fb="JSY: the mother's package in a low-performing state. Urban: ₹1,000.">₹1,400 to a rural mother (LPS)</button>
+      <button class="sc" data-z="k" data-fb="JSSK: free diet for 3 days after a normal delivery, 7 after a caesarean.">Free diet: 3 or 7 days</button>
+      <button class="sc" data-z="p" data-fb="PMSMA: a fixed day, free, for women in the second or third trimester.">Specialist check-up on the 9th</button>
+      <button class="sc" data-z="l" data-fb="LaQshya: one month to improve, one month to sustain.">Six two-month cycles</button>
+      <button class="sc" data-z="j" data-fb="JSY: ₹300 for antenatal care and ₹300 for bringing her to deliver. Urban: ₹200 + ₹200.">₹600 to the rural ASHA</button>
+      <button class="sc" data-z="k" data-fb="JSSK: home to facility, between facilities, and back home.">Free drop back home</button>
+      <button class="sc" data-z="p" data-fb="PMSMA: the sticker marks a high-risk pregnancy.">Red sticker on the MCP card</button>
+      <button class="sc" data-z="l" data-fb="LaQshya: the staff of the labour room work on quality together.">A quality circle</button>
+      <button class="sc" data-z="j" data-fb="JSY: for a BPL mother who delivers at home, whatever her age or number of children.">₹500 for a BPL home birth</button>
+      <button class="sc" data-z="k" data-fb="JSSK: since 2014, sick infants up to one year, and complications before and after birth.">Free care for a sick infant</button>
+      <button class="sc" data-z="p" data-fb="PMSMA: obstetricians, radiologists and physicians from the private sector give their time.">Private specialists volunteer</button>
+      <button class="sc" data-z="l" data-fb="LaQshya: above 90% Platinum, 80% Gold, 70% Silver.">Certified at 70% on NQAS</button>
+      <button class="sc" data-z="j" data-fb="JSY: direct benefit transfer.">Paid into her bank account</button>
+      <button class="sc" data-z="k" data-fb="JSSK: free blood, wherever required.">Free blood</button>
+      <button class="sc" data-z="p" data-fb="Extended PMSMA: with an incentive for the woman and for the ASHA.">Three extra visits if high-risk</button>
+      <button class="sc" data-z="l" data-fb="LaQshya: an external district team that includes the RCH officer.">A coaching team mentors</button>
+    </div>
+    <div class="szs">
+      <div class="sz" data-z="j"><h4>JSY</h4><div class="sub">Janani Suraksha Yojana, 2005</div><div class="szl"></div></div>
+      <div class="sz" data-z="k"><h4>JSSK</h4><div class="sub">Janani Shishu Suraksha Karyakram, 2011</div><div class="szl"></div></div>
+      <div class="sz" data-z="p"><h4>PMSMA</h4><div class="sub">Pradhan Mantri Surakshit Matritva Abhiyan, 2016</div><div class="szl"></div></div>
+      <div class="sz" data-z="l"><h4>LaQshya</h4><div class="sub">Labour room quality, 2017</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then its box.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:08–0:13. JSY (12 April 2005) replaced the National Maternity Benefit Scheme. Its objectives: "reducing maternal mortality and neonatal mortality through encouraging delivery at health institutions, and focusing at institutional care among women in below poverty line families". JSSK (1 June 2011): "absolutely free and no expense delivery, including caesarean section", with free drugs and consumables, diet, diagnostics, blood and transport; later extended to complications during pregnancy and after birth, and to sick infants. PMSMA (June 2016): "a minimum package of antenatal care services (including investigations and drugs) is being provided to the beneficiaries on the 9th day of every month", with private specialists volunteering in government facilities; high-risk women get a red sticker on the MCP card. LaQshya (11 December 2017): six focused quality improvement cycles of two months each using PDCA, a quality circle in each labour room and maternity OT, a district coaching team, and certification at 70% on NQAS. Ask: which scheme answers each opening message?</p></aside>
+</section>
+
+<section data-title="Who Gets JSY?" data-tab="Set the Case" data-src="NHM: Janani Suraksha Yojana web page (accessed December 2026); MoHFW JSY guidelines (paras 4.3–4.5); Park 27e, Ch 7: Janani Suraksha Yojana">
+  <h2 class="xs">Who Gets JSY, <em>and How Much?</em></h2>
+  <div class="jw" id="jw">
+    <div>
+      <div class="jg"><h4>Her State</h4><div class="tg" data-g="s"><button data-v="L" class="on">Low-performing</button><button data-v="H">High-performing</button></div></div>
+      <div class="jg"><h4>Where She Lives</h4><div class="tg" data-g="a"><button data-v="R" class="on">Rural</button><button data-v="U">Urban</button></div></div>
+      <div class="jg"><h4>Where She Delivers</h4><div class="tg" data-g="p"><button data-v="g" class="on">Government facility</button><button data-v="p">Accredited private hospital</button><button data-v="h">At home</button></div></div>
+      <div class="jg"><h4>Her Family</h4><div class="tg" data-g="c"><button data-v="b">BPL</button><button data-v="s">SC or ST</button><button data-v="n" class="on">Neither</button></div></div>
+    </div>
+    <div>
+      <div class="panel tl jr">
+        <div class="jn"><div><span>Mother</span><b id="jM"></b></div><div><span>ASHA</span><b id="jA"></b></div></div>
+        <p id="jT"></p>
+      </div>
+      <p class="jl">Low-performing states: Uttar Pradesh, Uttarakhand, Bihar, Jharkhand, Madhya Pradesh, Chhattisgarh, Assam, Rajasthan, Odisha, and Jammu and Kashmir.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:13–0:18. Eligibility (NHM): in low-performing states, all pregnant women delivering in government health centres; in high-performing states, BPL, SC and ST women delivering in government health centres; in both, BPL, SC and ST women in accredited private institutions. Amounts: low-performing rural ₹1,400 to the mother and ₹600 to the ASHA, urban ₹1,000 and ₹400; high-performing rural ₹700 and ₹600, urban ₹600 and ₹400. The rural ASHA package is ₹300 for antenatal care and ₹300 for facilitating institutional delivery (urban ₹200 and ₹200). The JSY guidelines add that a woman choosing an accredited private institution must produce a BPL or SC/ST certificate and carry a referral slip; "She has to bear cost, while choosing to go to an accredited private institution for delivery. She only gets her entitled cash", and there is no ASHA package for her. Home birth: "all below poverty line pregnant women preferring to deliver at home, are entitled to cash assistance of Rs. 500 per delivery, regardless of age and number of children". In high-performing states, cash for institutional delivery is limited to two live births; the calculator does not model birth order. JSY also allows up to ₹1,500 per delivery for hiring specialists where government specialists are not in position. Run three cases: an SC woman in a high-performing state delivering at a PHC; a woman from a family that is neither BPL nor SC/ST in Odisha delivering at home; a BPL woman in Kerala in an accredited private hospital. Two points where sources differ are in the review notes.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Running the Services">
+  <h2>Running<br><em>the Services</em></h2>
+  <p>A day each month in every village, a team that shares the work, and the right care at the right level.</p>
+  <aside class="notes"><p>0:18.</p></aside>
+</section>
+
+<section data-title="The VHSND" data-tab="Tap a Service" data-src="MoHFW. Maternal Health Guidance Booklet for CHOs (2022): services provided in VHSND. NHM: SUMAN brochure (VHSND). Park 27e, Ch 7: Village Health and Nutrition Day">
+  <h2 class="xs">One Day a Month: <em>The VHSND</em></h2>
+  <p class="vhi">Village Health, Sanitation and Nutrition Day, at the anganwadi centre:<br>health, nutrition, sanitation and early childhood development.</p>
+  <div class="vhb" id="vhB">
+    <button><svg viewBox="0 0 64 64" fill="none" stroke="#0C5E4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8 V24 a12 12 0 0 0 24 0 V8"/><path d="M28 36 V44 a10 10 0 0 0 20 0 V41"/><circle cx="48" cy="36" r="5"/></svg>Antenatal Care</button>
+    <button><svg viewBox="0 0 64 64" fill="none" stroke="#0C5E4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="rotate(-45 32 32)"><rect x="24" y="14" width="16" height="30" rx="3"/><path d="M32 44 V58 M25 8 H39 M32 8 V14 M24 22 H30 M24 28 H30 M24 34 H30"/></g></svg>Immunisation</button>
+    <button><svg viewBox="0 0 64 64" fill="none" stroke="#0C5E4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 30 H56 C56 44 46 54 32 54 C18 54 8 44 8 30Z"/><path d="M22 22 C22 16 28 16 28 10 M36 22 C36 16 42 16 42 10"/></svg>Nutrition</button>
+    <button><svg viewBox="0 0 64 64" fill="none" stroke="#0C5E4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="12" y="10" width="40" height="44" rx="8"/><circle cx="24" cy="24" r="4"/><circle cx="40" cy="24" r="4"/><circle cx="24" cy="40" r="4"/><circle cx="40" cy="40" r="4"/></svg>Family Planning</button>
+    <button><svg viewBox="0 0 64 64" fill="none" stroke="#0C5E4E" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 C14 12 12 15 12 18 a6 6 0 0 0 12 0 C24 15 22 12 18 6Z"/><rect x="6" y="30" width="52" height="18" rx="5"/><circle cx="17" cy="39" r="3.5"/><path d="M34 35 V43 M43 35 V43"/></svg>Screening</button>
+  </div>
+  <div class="panel tl" id="vhP"><h3 id="vhH"></h3><ul id="vhL"></ul></div>
+  <p class="vhf">Poor antenatal registration, or many home births? Add sessions and outreach camps there.</p>
+  <aside class="notes"><p>0:18–0:22. Park describes the day as held once a month at the anganwadi centre for antenatal and postpartum care, promotion of institutional delivery, health education, immunisation, family planning and nutrition services. The SUMAN brochure gives four components (health, nutrition, sanitation, and early childhood development) in convergence with ICDS; the health component also covers adolescent health, communicable diseases and NCDs. The services in the panel follow the VHSND table in the CHO booklet, which says growth data are entered "in CAS application and plotted on MCP card simultaneously by AWW"; anganwadis now enter them in the current ICDS application. The booklet asks for a VHSND plan that covers every pocket, including hilly, tribal and hard-to-reach areas, and extra sessions or outreach camps where antenatal registration is poor and home deliveries are high. Ask: who prepares the due list for the session, and from which register? [INSERT: your PHC's VHSND calendar, and the hamlets it misses.]</p></aside>
+</section>
+
+<section data-title="Who Does What?" data-tab="Tap a Card, Then a Box" data-src="MoHFW. Maternal Health Guidance Booklet for CHOs (2022): VHSND services, supervisory role, referral linkages. MoHFW SUMAN Guidelines (2020): reporting of maternal death (primary informants)">
+  <h2 class="xs">The Team: <em>Who Does What?</em></h2>
+  <div class="srt" id="tmS">
+    <div class="spool">
+      <button class="sc" data-z="n" data-fb="ANM: for every pregnant woman, with blood grouping.">Tests urine, Hb, syphilis and HIV</button>
+      <button class="sc" data-z="a" data-fb="ASHA: she mobilises; the CHO guides her.">Brings families to the VHSND</button>
+      <button class="sc" data-z="w" data-fb="AWW: and measures height every quarter.">Weighs under-sixes every month</button>
+      <button class="sc" data-z="c" data-fb="CHO: a supervisor, and a resource person for ASHA training.">Supervises the ANM, mentors the ASHA</button>
+      <button class="sc" data-z="a" data-fb="ASHA: days 3, 7, 14, 21, 28 and 42. After a home birth, day 1 as well.">Six home visits after birth</button>
+      <button class="sc" data-z="n" data-fb="ANM: the record that tracks every mother and child.">Updates the RCH register and portal</button>
+      <button class="sc" data-z="w" data-fb="AWW: the MCP card is shared by health and ICDS.">Plots growth on the MCP card</button>
+      <button class="sc" data-z="c" data-fb="CHO: PPH, eclampsia, retained placenta and sepsis go straight to a centre with blood and a specialist.">Knows which facility for which emergency</button>
+      <button class="sc" data-z="a" data-fb="ASHA: the primary informant. The ANM verifies it.">Reports any death of a woman aged 15–49</button>
+      <button class="sc" data-z="n" data-fb="ANM: so the JSY cash can be transferred directly.">Records her bank account for JSY</button>
+      <button class="sc" data-z="w" data-fb="AWW: for children under six, and for pregnant and nursing women.">Gives supplementary nutrition</button>
+      <button class="sc" data-z="c" data-fb="CHO: with a filled referral slip, and a back-referral when she returns.">Phones ahead before referring</button>
+    </div>
+    <div class="szs">
+      <div class="sz" data-z="a"><h4>ASHA</h4><div class="sub">in the village</div><div class="szl"></div></div>
+      <div class="sz" data-z="n"><h4>ANM</h4><div class="sub">at the sub-centre</div><div class="szl"></div></div>
+      <div class="sz" data-z="w"><h4>AWW</h4><div class="sub">at the anganwadi</div><div class="szl"></div></div>
+      <div class="sz" data-z="c"><h4>CHO or MO</h4><div class="sub">supervises the team</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then its box.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:22–0:27. The CHO booklet: the CHO "shall supervise all the work done by his/her team including ANM and ASHA". As supervisor of the ANM: early diagnosis of pregnancy with Nischay kits, registration in the first trimester, four antenatal checks at the VHSND, IFA and calcium, Td, tests (urine albumin and sugar, haemoglobin, syphilis, HIV, blood grouping), identifying and referring high-risk pregnancies, birth planning with a birth companion of her choice, the RCH register and portal, bank accounts for JSY and DBT, and postnatal home visits on days 3, 7, 14, 21, 28 and 42 (seven visits, starting on day 1, after a home birth). The six visits are the ASHA's home-based newborn care visits; the booklet lists ensuring them under the ANM. As mentor of the ASHA: mobilising beneficiaries for the VHND, taking pregnant women to PMSMA clinics and to delivery points in labour, and checking that they take IFA and calcium. Referral: the CHO maps the higher facilities by the emergencies they can handle; PPH, eclampsia, retained placenta and sepsis go directly to a centre with blood transfusion and a gynaecologist or an EmOC-trained MO, while high blood pressure, GDM or syphilis can go to the PHC or CHC MO, or to PMSMA. The MDSR guidelines, quoted in SUMAN, make the ASHA the primary informant for "all women's death in the age group of 15 to 49 years", verified by the ANM and notified to the block MO.</p></aside>
+</section>
+
+<section data-title="Levels of Care" data-tab="Tap a Card, Then a Box" data-src="MoHFW. SUMAN Guidelines (2020): Annexure II, facility-wise service guarantee packages">
+  <h2 class="xs">Levels of Care: <em>Who Guarantees What?</em></h2>
+  <div class="srt" id="lvS">
+    <div class="spool">
+      <button class="sc" data-z="e" data-fb="BEmONC: assisted vaginal delivery.">Ventouse delivery</button>
+      <button class="sc" data-z="c" data-fb="CEmONC: with other surgical interventions.">Caesarean section</button>
+      <button class="sc" data-z="b" data-fb="Basic: from the sub-centre up.">Pregnancy test with a kit</button>
+      <button class="sc" data-z="e" data-fb="BEmONC: to prevent sepsis in the newborn.">Antibiotics for preterm labour or PROM</button>
+      <button class="sc" data-z="c" data-fb="CEmONC: a blood bank or blood storage centre.">Blood bank and cross-matching</button>
+      <button class="sc" data-z="b" data-fb="Basic: pre-referral management of eclampsia, PPH and shock.">First aid for eclampsia or PPH, then refer</button>
+      <button class="sc" data-z="e" data-fb="BEmONC: in the newborn stabilisation unit.">Phototherapy for jaundice</button>
+      <button class="sc" data-z="c" data-fb="CEmONC: with EMTCT services and a link to the ART centre.">Delivery of an HIV-positive woman</button>
+      <button class="sc" data-z="b" data-fb="Basic: essential newborn care, resuscitation, birth-dose vaccines and vitamin K.">Newborn care corner, birth doses</button>
+      <button class="sc" data-z="e" data-fb="BEmONC: low birth weight babies of 1,800 g or more, with no complications.">A 2-kg baby, otherwise well</button>
+      <button class="sc" data-z="c" data-fb="CEmONC: the SNCU, for babies of 1,800 g or less.">A 1.5-kg baby</button>
+      <button class="sc" data-z="b" data-fb="Basic: oral amoxicillin and injection gentamicin, given by the ANM.">ANM treats newborn sepsis in the village</button>
+    </div>
+    <div class="szs">
+      <div class="sz" data-z="b"><h4>Basic</h4><div class="sub">HWC, PHC, urban PHC</div><div class="szl"></div></div>
+      <div class="sz" data-z="e"><h4>BEmONC</h4><div class="sub">CHC that is not an FRU</div><div class="szl"></div></div>
+      <div class="sz" data-z="c"><h4>CEmONC</h4><div class="sub">FRU, district hospital, medical college</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then the lowest level that guarantees it.<br>Each level does all that the level below does, and more.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:27–0:32. SUMAN Annexure II defines three service guarantee packages. Basic (HWC sub-centre, HWC-PHC, PHC, urban PHC): pregnancy detection with kits, routine antenatal and postnatal care, identification and referral of high-risk pregnancies, "Pre-referral management for obstetric emergencies (Eclampsia, PPH, shock)", newborn care corners and birth doses, six home-based newborn care visits, and "Use of oral Amoxicillin and injection Gentamycin by ANM at community for neonatal sepsis management". BEmONC (non-FRU CHC, urban CHC, SDH and other hospitals): all of Basic, plus ventouse delivery, episiotomy, antibiotics for preterm labour or PROM, a postnatal stay of 48 hours, MMA and MVA, newborn stabilisation units, phototherapy, and low birth weight babies of 1,800 g or more without complications. CEmONC (medical college, district hospital, SDH, FRU-CHC, urban CHC): all of BEmONC, plus EMTCT services and delivery of HIV-positive women, caesarean section, a blood bank or storage centre, management of all obstetric emergencies, abortion up to 20 weeks as the MTP Act allows, the SNCU, and babies of 1,800 g or less. These are the EmOC signal functions of F10, placed on the Indian facility ladder.</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Quality and Rights">
+  <h2>Quality<br><em>and Rights</em></h2>
+  <p>About 46% of maternal deaths, over 40% of stillbirths and a quarter of under-five deaths happen on the day of delivery.</p>
+  <aside class="notes"><p>0:32. The NHM LaQshya page: "It is estimated that approximately 46% maternal deaths, over 40% stillbirths and 25% of under-5 deaths take place on the day of the delivery." Hence the focus on the labour room and maternity OT.</p></aside>
+</section>
+
+<section data-title="LaQshya" data-tab="Tap a Cycle" data-src="NHM: LaQshya web page (accessed December 2026); NHSRC: Guidance Note for LaQshya Incentive and Branding; MoHFW D.O. letter, 29 January 2026; measures from SUMAN Guidelines (2020), Annexure III">
+  <h2 class="xs">LaQshya: <em>Six Quality Cycles</em></h2>
+  <div class="lqw">
+    <svg id="lqV" viewBox="0 0 460 460" role="img" aria-label="Six quality improvement cycles around a Plan, Do, Check, Act ring">
+      <circle cx="230" cy="230" r="170" fill="none" stroke="#C9D1CC" stroke-width="6"/>
+      <g fill="#C9D1CC"><path d="M325.4 88.8 L312.6 71 L303.6 86.6Z"/><path d="M400 242 L409 222 L391 222Z"/><path d="M304.6 383.2 L326.4 381 L317.4 365.4Z"/><path d="M134.6 371.2 L147.4 389 L156.4 373.4Z"/><path d="M60 218 L51 238 L69 238Z"/><path d="M155.4 76.8 L133.6 79 L142.6 94.6Z"/></g>
+      <text x="230" y="214" text-anchor="middle" font-size="30" fill="#4B5A52">Plan · Do</text>
+      <text x="230" y="256" text-anchor="middle" font-size="30" fill="#4B5A52">Check · Act</text>
+      <g class="lqn"><circle cx="230" cy="60" r="40"/><text x="230" y="60">1</text></g>
+      <g class="lqn"><circle cx="377.2" cy="145" r="40"/><text x="377.2" y="145">2</text></g>
+      <g class="lqn"><circle cx="377.2" cy="315" r="40"/><text x="377.2" y="315">3</text></g>
+      <g class="lqn"><circle cx="230" cy="400" r="40"/><text x="230" y="400">4</text></g>
+      <g class="lqn"><circle cx="82.8" cy="315" r="40"/><text x="82.8" y="315">5</text></g>
+      <g class="lqn"><circle cx="82.8" cy="145" r="40"/><text x="82.8" y="145">6</text></g>
+    </svg>
+    <div>
+      <div class="panel tl lqp"><h3 id="lqH"></h3><p>Month 1: improve. Month 2: sustain the gain.</p><p id="lqM"></p></div>
+      <div class="panel lqf">
+        <p><b>Certified</b> at 70% on NQAS: Platinum above 90%, Gold above 80%, Silver above 70%.</p>
+        <p><b>Where:</b> medical colleges, district hospitals, FRUs, and CHCs with over 100 births a month (60 in hills and deserts).</p>
+        <p><b>Since April 2026:</b> LaQshya and MusQan (child health) are assessed within NQAS at DHs, SDHs and CHCs.</p>
+      </div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:32–0:37. LaQshya was launched on 11 December 2017. Facilities: all government medical college hospitals, district hospitals, designated FRUs, and high case load CHCs with over 100 deliveries a month (60 in hills and desert areas). Six focused quality improvement cycles of two months each: documentation, respectful maternity care, timely management of complications in pregnancy, judicious use of oxytocin, essential and emergency newborn care, and infection prevention with biomedical waste management. "First month for improvement followed by second month for sustaining improvement", using PDCA and quality tools, with on-site visits by the district coaching team, which includes the district RCH officer. The quality circle in a labour room has the gynaecologist, paediatrician, matron, nursing and support staff; in the OT, the anaesthetist joins. Certification at 70% on NQAS; Platinum, Gold and Silver badges above 90%, 80% and 70%. The NHSRC incentive note: ₹6 lakh for a medical college, ₹3 lakh for a district hospital and ₹2 lakh for an SDH or CHC, for each certified department, once in the three years of validity, if the facility reaches at least 75% of its targets and 80% of beneficiaries are satisfied or highly satisfied. A D.O. letter of 29 January 2026 integrated LaQshya and MusQan certification into NQAS for DHs, SDHs and CHCs from 1 April 2026, with no separate checklists, and set December 2026 for all public facilities to achieve NQAS certification. The measures shown come from SUMAN's labour room indicators, except the oxytocin measure, which is a suggestion.</p></aside>
+</section>
+
+<section data-title="Respectful or Not?" data-tab="Tap Each Scene" data-src="MoHFW. SUMAN Guidelines (2020): Annexure I (charter) and Annexure II (essential package: respectful maternity care); NHM: LaQshya web page (objectives)">
+  <h2 class="xs">Respectful Care, <em>or a Breach?</em></h2>
+  <div class="cols c4 g20 rc">
+    <div class="reveal"><div class="q">Her sister, whom she asked for, is sent out of the labour room.</div><div class="a"><b>Breach. A birth companion of her choice is part of respectful care.</b></div></div>
+    <div class="reveal"><div class="q">She is examined with the door open and no screen.</div><div class="a"><b>Breach of privacy.</b></div></div>
+    <div class="reveal"><div class="q">The ward attendant asks the family for ₹500 "for sweets".</div><div class="a"><b>Breach. Care is free, with no out-of-pocket cost. This is a grievance.</b></div></div>
+    <div class="reveal"><div class="q">She chooses to give birth squatting, and the nurse supports her.</div><div class="a"><b>Respectful: her choice of birthing position.</b></div></div>
+    <div class="reveal"><div class="q">She is sent home six hours after a normal birth.</div><div class="a"><b>Breach. She should stay at least 48 hours, then be dropped home free.</b></div></div>
+    <div class="reveal"><div class="q">She is scolded for crying out in labour.</div><div class="a"><b>Breach. She is owed a cordial, supportive environment.</b></div></div>
+    <div class="reveal"><div class="q">Her HIV result is read out at the nursing station.</div><div class="a"><b>Breach of confidentiality.</b></div></div>
+    <div class="reveal"><div class="q">The doctor explains why a caesarean is needed, and asks her.</div><div class="a"><b>Respectful: she is informed, and she decides.</b></div></div>
+  </div>
+  <div class="panel tl rcn">Respectful maternity care: privacy, confidentiality, a birth companion, choice of birthing position,<br>and a cordial, supportive environment.</div>
+  <aside class="notes"><p>0:37–0:41. SUMAN's essential package across all levels: "Ensuring respectful maternity care (including privacy, confidentiality, provision of birth companion, choice of birthing position, cordial, congenial and supportive environment etc)". Respectful maternity care is one of LaQshya's three objectives and its second quality cycle. The informal payment breaks "Free and zero out of pocket expense services for beneficiaries"; the early discharge breaks the charter's minimum stay of 48 hours, and "Women discharged under 48 hrs of delivery" is one of SUMAN's postnatal indicators. Ask which of these the class has seen, and what a quality circle could do about it. [INSERT: an anonymised case from your teaching hospital.]</p></aside>
+</section>
+
+<section data-title="A Complaint" data-tab="Slide the Days" data-src="MoHFW. SUMAN Guidelines (2020): client feedback and grievance redressal; reporting of maternal death">
+  <h2 class="xs">A Complaint: <em>Where Is It Now?</em></h2>
+  <div class="gcs"><label for="gcR">Days since she complained:<b id="gcD">0</b></label><input type="range" id="gcR" min="0" max="21" step="1" value="0"></div>
+  <div class="gcb" id="gcB">
+    <div><b>Facility In-Charge</b>Days 1–7</div>
+    <div><b>District</b>Days 8–14</div>
+    <div><b>State</b>Days 15–21: Principal Secretary<br>(Health) or Mission Director, NHM</div>
+  </div>
+  <div class="panel tl" id="gcT"></div>
+  <div class="gc2">
+    <div class="panel"><h3>Who Can Complain?</h3><p>The woman, her relatives or well-wishers, VHSNC or panchayat members, or anyone who cares about preventable maternal and newborn deaths.</p></div>
+    <div class="panel"><h3>A Maternal Death in the Village?</h3><p>The first person to report it on <b>104</b> gets <b>₹1,000</b>, once the block team verifies it.</p></div>
+  </div>
+  <aside class="notes"><p>0:41–0:44. "The facility has a maximum window of 7 days under which it has to resolve the grievance and upload it on the web portal, failing which it would get automatically escalated to the district level. If it still remains unresolved at the district level for a further 7 days, then it would get escalated automatically to the state level to the Principal Secretary Health or Mission Director (NHM) of the state/UT." The guidelines presume resolution within the next 7 days, so a grievance is resolved within 21 days at most, with an automatic SMS at every step. Who can register: the woman, relatives, well-wishers and volunteers, VHSNC or PRI members and CBOs, and any person or organisation concerned with ending preventable maternal and newborn deaths. Maternal death reporting: "Any person who first reports a maternal death shall be entitled to get an incentive of Rs 1000/-", through the 104 call centre only, paid after the block team certifies the death; only deaths in the community count for the incentive. SUMAN committees review grievances: the district committee monthly (Collector in the chair), the state committee quarterly, the national committee twice a year. [INSERT: your state's grievance helpline, if it is not 104.]</p></aside>
+</section>
+
+<section class="section" data-title="Part 4: Using Data">
+  <h2>Find<br><em>the Leak</em></h2>
+  <p>Every step from the first check-up to full care loses some women. A manager looks for the step that loses the most.</p>
+  <aside class="notes"><p>0:44.</p></aside>
+</section>
+
+<section data-title="Find the Leak" data-tab="Tap the Lowest" data-src="IIPS and MoHFW. NFHS-6 (2023–24), India fact sheet, with NFHS-5 (2019–21); MoHFW Maternal Health Guidance Booklet for CHOs (2022)">
+  <h2 class="xs">Where Is the <em>Biggest Leak?</em></h2>
+  <div class="lkw">
+    <div id="lk">
+      <p class="lki">India, 2023–24. Tap the step you think is lowest.</p>
+      <button class="lkr" data-v="95.9" data-o="92.6"><span class="l">Any antenatal care</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="76.2" data-o="70.0"><span class="l">Check-up in the first trimester</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="65.2" data-o="58.5"><span class="l">Four or more antenatal visits</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="37.8" data-o="26.0"><span class="l">IFA for 180 days or more</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="90.6" data-o="88.6"><span class="l">Birth in an institution</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="82.8" data-o="78.0"><span class="l">Mother checked within 2 days</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+      <button class="lkr" data-v="82.6" data-o="76.6"><span class="l">Child fully vaccinated</span><span class="t"><i class="f"></i><i class="m"></i></span><span class="n"></span></button>
+    </div>
+    <div>
+      <div class="panel tl" id="lkT"></div>
+      <div class="panel am" id="lkA"><b>Fix it:</b> IFA in stock at every VHSND, tablets counted at each visit, and the ASHA checks that she takes them.</div>
+      <p class="lkk">Dark tick: NFHS-5 (2019–21).</p>
+      <button class="btn sm" id="lkZ">Reset</button>
+    </div>
+  </div>
+  <aside class="notes"><p>0:44–0:48. All figures are India totals from NFHS-6 (2023–24); the dark tick is NFHS-5 (2019–21). Every step rose, but only 37.8% of mothers took IFA for 180 days or more, though 95.9% had some antenatal care: the biggest gap between contact and complete care. For IFA for 100 days or more the figure is 54.9% (44.1%). A manager's questions: is IFA in stock at every VHSND? Are tablets counted at each visit? Is the ASHA checking adherence? The CHO booklet asks the CHO to "Motivate and Guide ASHAs for ensuring adherence of pregnant women for consumption of IFA and Calcium supplementations during pregnancy". The Quality ANC package gives IFA and calcium for six months in pregnancy and six months after birth. Postnatal care here is care for the mother from a doctor, nurse, LHV, ANM, midwife or other health personnel within 2 days of delivery; full vaccination is for children aged 12–23 months, by card or the mother's recall. [INSERT: the same seven indicators for your district, from NFHS-6 or HMIS.]</p></aside>
+</section>
+
+<section data-title="The Supervisory Visit" data-tab="Tick Each Check" data-src="MoHFW. Maternal Health Guidance Booklet for CHOs (2022): supervisory role and action points; MoHFW SUMAN Guidelines (2020): reporting of maternal death; Park 27e, Ch 7: RMNCH+A strategies (health systems strengthening)">
+  <h2 class="xs">The Supervisory Visit: <em>Ten Checks</em></h2>
+  <div class="svw">
+    <div class="ck" id="ck">
+      <button>RCH register matches the portal and ANMOL</button>
+      <button>VHSND held on the planned day, with a due list</button>
+      <button>High-risk women on a line list, with follow-up dates</button>
+      <button>IFA, calcium, Td, pregnancy kits and MCP cards in stock</button>
+      <button>Contraceptives in stock; IUCD, MPA and EC registers kept</button>
+      <button>Bank details recorded for every pregnant woman</button>
+      <button>Postnatal visits done on days 3, 7, 14, 21, 28 and 42</button>
+      <button>Referral slips filled; phone numbers of higher centres at hand</button>
+      <button>Deaths of women 15–49 and children under five reported</button>
+      <button>Time with the ASHA: her problems, her payments</button>
+    </div>
+    <div>
+      <div class="svc"><b id="svN">0</b><span>of 10 checked</span></div>
+      <p id="svT"></p>
+      <div class="panel tl svq">"Supportive supervision and use of data for monitoring and review, including scorecards based on HMIS."</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:48–0:54. Ask two volunteers to play the medical officer and the ANM, and let the class call out each check before it is ticked. The ten checks follow the CHO booklet's action points: registers, RCH portal and ANMOL entries; VHSND plans; commodities (IFA, calcium, Td, pregnancy kits, contraceptives); IUCD, MPA and EC registers; mentoring the ANM and ASHA; supportive supervisory visits with the ASHA; and referral linkages. Death reporting follows the MDSR guidelines, as quoted in SUMAN. Park's RMNCH+A table lists "Supportive supervision and use of data for monitoring and review, including scorecards based on HMIS" under health systems strengthening, next to "Public grievances redressal mechanism, client satisfaction and patient safety through all round quality assurance." Supportive supervision solves problems with the team; fault-finding defeats it. End each visit with one agreed fix, written down, and check it on the next visit. [INSERT: the supervision format your district uses.]</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on NHM JSY web page and MoHFW JSY guidelines; MoHFW SUMAN Guidelines (2020): grievance redressal, Annexure II">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c3 g28 top qc3">
+    <div class="mcq" data-ans="1"><p>A BPL woman in a high-performing state delivers in an accredited private hospital. Under JSY:</p>
+      <button class="opt">She gets nothing</button>
+      <button class="opt">She gets the mother's package, but pays the hospital bill</button>
+      <button class="opt">Both her cash and her bill are covered</button>
+      <button class="opt">The ASHA gets ₹600</button>
+      <p class="fb" data-fb="Her cash goes to her bank account; the bill is hers, and there is no ASHA package."></p></div>
+    <div class="mcq" data-ans="2"><p>A facility has not resolved a SUMAN complaint within 7 days. What happens?</p>
+      <button class="opt">The complaint is closed</button>
+      <button class="opt">She must complain again</button>
+      <button class="opt">It moves to the district automatically</button>
+      <button class="opt">It goes straight to the state</button>
+      <p class="fb" data-fb="Facility 7 days, district 7, state 7: at most 21 days, with an SMS at every step."></p></div>
+    <div class="mcq" data-ans="3"><p>The lowest level of care that guarantees a caesarean section is:</p>
+      <button class="opt">A health and wellness centre</button>
+      <button class="opt">A PHC</button>
+      <button class="opt">A CHC that is not an FRU</button>
+      <button class="opt">An FRU or district hospital</button>
+      <p class="fb" data-fb="CEmONC: FRU, sub-district or district hospital, or medical college."></p></div>
+  </div>
+  <aside class="notes"><p>0:54–0:57. Question 1 checks JSY for accredited private hospitals: the mother's package only, no ASHA package, and the family pays the bill. Question 2 checks automatic escalation under SUMAN. Question 3 checks the service guarantee packages.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:27px">
+    <li><b>SUMAN</b> turns entitlements into a guarantee: free, respectful care for every pregnant woman, new mother and sick infant, and a complaint settled within <b>21 days</b>.</li>
+    <li><b>JSY</b> pays, <b>JSSK</b> makes care free, <b>PMSMA</b> brings the specialist on the <b>9th</b>, and <b>LaQshya</b>, now within NQAS, improves the labour room.</li>
+    <li>The <b>VHSND</b> brings antenatal care, vaccines, nutrition, contraception and screening to the village every month.</li>
+    <li>Every task has an owner (<b>ASHA, ANM, AWW, CHO or MO</b>), and every level has a package: <b>Basic, BEmONC, CEmONC</b>.</li>
+    <li>Manage with data: find the <b>biggest leak</b> (IFA for 180 days: <b>37.8%</b>), agree on one fix, and check it on the next visit.</li>
+  </ol>
+  <aside class="notes"><p>0:57–1:00. Field task: attend a VHSND or a PMSMA day in the field practice area, run the ten checks, and write the one fix you would propose to the medical officer.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const stop=e=>e.stopPropagation();
+/* SUMAN guarantee */
+const SG=[['Respectful care, with privacy and dignity','The Safe Motherhood booklet and the MCP card, in the local language','Four antenatal check-ups: one in the first trimester, and at least one PMSMA check-up in the second or third','Comprehensive abortion care, as the MTP Act allows'],
+['Free transport from home: dial 102 or 108','A referral that can reach a facility within one hour of an emergency','Cashless delivery and caesarean section, and management of complications','Care by trained staff, including a midwife or skilled birth attendant'],
+['Drop back home after discharge, at least 48 hours after birth','Postpartum care, and counselling on family planning','Cash transfers paid directly to her account','Complaints settled on time: helpline, web portal, help desk'],
+['Breastfeeding started early, with support','Zero-dose (birth-dose) vaccines','Six home-based newborn care visits','Cashless care for sick newborns and infants']];
+const sgb=[...document.querySelectorAll('#stg button')];
+function sg(i){sgb.forEach((b,k)=>b.classList.toggle('on',k===i));$('sgL').innerHTML=SG[i].map(x=>'<li>'+x+'</li>').join('');}
+sgb.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);sg(k);}));sg(0);
+/* sorters */
+function sorter(id,done){const r=$(id),chips=[...r.querySelectorAll('.sc')],zones=[...r.querySelectorAll('.sz')],pool=r.querySelector('.spool'),fb=r.querySelector('.sfb'),btn=r.querySelector('.srs'),start=fb.innerHTML.replace(btn.outerHTML,'');let sel=null;
+const say=h=>{fb.innerHTML=h;fb.appendChild(btn);};
+chips.forEach(c=>c.addEventListener('click',e=>{if(c.classList.contains('ok'))return;stop(e);if(sel===c){c.classList.remove('sel');sel=null;return;}chips.forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel');}));
+zones.forEach(z=>z.addEventListener('click',e=>{stop(e);if(!sel)return;const c=sel;sel=null;c.classList.remove('sel');
+if(c.dataset.z===z.dataset.z){c.classList.add('ok');z.querySelector('.szl').appendChild(c);const n=chips.filter(x=>x.classList.contains('ok')).length;say((c.dataset.fb||'Right.')+(n===chips.length?' <b>'+done+'</b>':''));}
+else{c.classList.add('wrong');say('Not there. Try another box.');setTimeout(()=>c.classList.remove('wrong'),600);}}));
+btn.addEventListener('click',e=>{stop(e);sel=null;chips.forEach(c=>{c.classList.remove('ok','sel','wrong');pool.appendChild(c);});say(start);});}
+sorter('scS','All sixteen sorted. JSY pays, JSSK removes the bills, PMSMA brings the specialist, and LaQshya improves the labour room.');
+sorter('tmS','All twelve placed. Every task has an owner; supervision checks that it happens.');
+sorter('lvS','All twelve placed. Know what your own facility guarantees, and where to send the rest.');
+/* JSY */
+const JA={L:{R:[1400,600],U:[1000,400]},H:{R:[700,600],U:[600,400]}};
+const jv={s:'L',a:'R',p:'g',c:'n'};
+const rs=n=>'₹'+n.toLocaleString('en-IN');
+function jsy(){const s=jv.s,a=jv.a,p=jv.p,c=jv.c,amt=JA[s][a],poor=c!=='n';let m=0,h=0,t='';
+if(p==='h'){if(c==='b'){m=500;t='<b>Home birth:</b> ₹500 for a BPL mother, whatever her age or number of children. There is no ASHA package.';}
+else{t='<b>Home birth:</b> only a BPL mother gets cash, ₹500.'+(c==='s'?' Being SC or ST is not enough on its own.':'');}}
+else if(p==='g'){if(s==='L'||poor){m=amt[0];h=amt[1];t=(s==='L'?'In a low-performing state, <b>every woman</b> delivering in a government facility qualifies.':'In a high-performing state, <b>BPL, SC and ST</b> women qualify.')+' The ASHA gets '+rs(h/2)+' for antenatal care and '+rs(h/2)+' for bringing her to deliver.';}
+else{t='In a high-performing state, only <b>BPL, SC and ST</b> women qualify.';}}
+else{if(poor){m=amt[0];t='She gets her cash, but <b>pays the hospital bill herself</b>, and there is no ASHA package. She needs a BPL or caste certificate and a referral slip.';}
+else{t='In an accredited private hospital, only <b>BPL, SC and ST</b> women qualify, in any state.';}}
+$('jM').textContent=rs(m);$('jA').textContent=rs(h);$('jT').innerHTML=t;}
+document.querySelectorAll('#jw .tg').forEach(g=>{const bs=[...g.querySelectorAll('button')];bs.forEach(b=>b.addEventListener('click',e=>{stop(e);bs.forEach(x=>x.classList.toggle('on',x===b));jv[g.dataset.g]=b.dataset.v;jsy();}));});jsy();
+/* VHSND */
+const VH=[['Antenatal Care',['Register every pregnant woman, early.','Antenatal check-ups for every registered woman.','Track the dropouts and bring them back.']],
+['Immunisation',['Td for pregnant women, as scheduled.','Due vaccines for every child; catch up the dropouts.','Vitamin A for children under five.']],
+['Nutrition',['Weigh every child under six each month; record height each quarter.','The AWW enters the data online and plots it on the MCP card.','Manage underweight and wasted children; send SAM with complications to the NRC.','Supplementary nutrition for every child under six.']],
+['Family Planning',['Condoms, combined pills, Centchroman (Chhaya) and emergency pills, as the couple chooses.','Referral for other methods.']],
+['Screening',['Hepatitis B, syphilis and HIV, with point-of-care kits.','Referral where needed, with results kept confidential.']]];
+const vhb=[...document.querySelectorAll('#vhB button')];
+function vh(i){vhb.forEach((b,k)=>b.classList.toggle('on',k===i));$('vhH').textContent=VH[i][0];$('vhL').innerHTML=VH[i][1].map(x=>'<li>'+x+'</li>').join('');}
+vhb.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);vh(k);}));vh(0);
+/* LaQshya */
+const LQ=[['Documentation','<b>Measure:</b> births with a partograph plotted in real time, and with the safe birth checklist used.'],
+['Respectful Maternity Care','<b>Measure:</b> births with a birth companion present.'],
+['Timely Management of Complications','<b>Measure:</b> obstetric complications managed; maternal deaths from eclampsia, APH or PPH.'],
+['Judicious Use of Oxytocin','<b>Measure (suggested):</b> oxytocin after every birth, and never to hurry a normal labour without a reason.'],
+['Essential and Emergency Newborn Care','<b>Measure:</b> newborns breastfed within an hour; newborns who needed resuscitation.'],
+['Infection Prevention and Biomedical Waste','<b>Measure:</b> cases of neonatal sepsis.']];
+const lqn=[...document.querySelectorAll('#lqV .lqn')];
+function lq(i){lqn.forEach((g,k)=>g.classList.toggle('on',k===i));$('lqH').textContent=(i+1)+'. '+LQ[i][0];$('lqM').innerHTML=LQ[i][1];}
+lqn.forEach((g,k)=>g.addEventListener('click',e=>{stop(e);lq(k);}));lq(0);
+/* grievance */
+const gcd=[...document.querySelectorAll('#gcB div')];
+function gc(){const d=+$('gcR').value,lv=d===0?-1:d<=7?0:d<=14?1:2;$('gcD').textContent=d;
+gcd.forEach((x,k)=>{x.classList.toggle('on',k===lv);x.classList.toggle('past',k<lv);});
+$('gcT').innerHTML=lv<0?'<b>Day 0:</b> registered through 104, the web portal or a help desk. An SMS goes to her, and to the officer who must act.':
+lv===0?'<b>Day '+d+':</b> with the facility in-charge, who has 7 days to resolve it and upload the action on the portal.':
+lv===1?'<b>Day '+d+':</b> not resolved in 7 days, so it moved to the district automatically. She gets an SMS.':
+'<b>Day '+d+':</b> still open after 14 days, so it is with the state. It must be resolved by day 21.';}
+$('gcR').addEventListener('input',gc);$('gcR').addEventListener('click',stop);gc();
+/* leak */
+const lk=[...document.querySelectorAll('#lk .lkr')];let lkDone=false;
+const lkStart='Tap the step you think is <b>lowest</b>.';
+lk.forEach(r=>r.addEventListener('click',e=>{stop(e);if(lkDone)return;lkDone=true;r.classList.add('pick');
+let lo=lk[0];lk.forEach(x=>{if(+x.dataset.v<+lo.dataset.v)lo=x;});
+lk.forEach(x=>{x.querySelector('.f').style.width=x.dataset.v+'%';const m=x.querySelector('.m');m.style.left=x.dataset.o+'%';m.style.display='block';x.querySelector('.n').textContent=(+x.dataset.v).toFixed(1)+'%';});
+lo.classList.add('low');
+$('lkT').innerHTML=(r===lo?'<b>Right.</b> ':'<b>Not this one.</b> ')+'Only <b>37.8%</b> took IFA for 180 days, though 95.9% had antenatal care. Every step has risen since NFHS-5.';
+$('lkA').style.display='block';}));
+$('lkZ').addEventListener('click',e=>{stop(e);lkDone=false;lk.forEach(x=>{x.classList.remove('pick','low');x.querySelector('.f').style.width='0';x.querySelector('.m').style.display='none';x.querySelector('.n').textContent='';});$('lkT').innerHTML=lkStart;$('lkA').style.display='none';});
+$('lkT').innerHTML=lkStart;
+/* supervisory visit */
+const ckb=[...document.querySelectorAll('#ck button')];
+function sv(){const n=ckb.filter(b=>b.classList.contains('on')).length;$('svN').textContent=n;
+$('svT').innerHTML=n===ckb.length?'<b>All ten done.</b> Now agree on <b>one fix</b> with the team, write it down, and check it on your next visit.':'Tick each check as the team shows you the evidence.';}
+ckb.forEach(b=>b.addEventListener('click',e=>{stop(e);b.classList.toggle('on');sv();}));sv();
+})();
+</script>
