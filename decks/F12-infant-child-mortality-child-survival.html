@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Infant and Child Mortality; Child Survival</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="One-hour interactive lecture on infant and child mortality: where under-five deaths fall by age; seven mortality rates on one age line; a rate calculator; endogenous and exogenous causes; India&#x27;s infant mortality over a century and since 2014; states already at the SDG targets; causes of newborn death in India; a birth-risk builder; social and economic factors; preventive measures; programmes matched to the main killers; ASHA home-visit schedules; national and global targets; and the child survival index.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>/* CM Slides engine · EWS brand · 1600x900 worksheet stage, scaled to fit.
+   Layout: graph-paper sheet, amber margin rule, running head with page number,
+   deep-teal section sheets, taped clippings for textbook quotes. */
+:root{
+  --paper:#F4F5F1; --paper-2:#ECEEE7; --card:#FAFBF7;
+  --ink:#15201B; --ink-soft:#4B5A52; --ink-faint:#7B877E;
+  --line:#D7DCD1; --line-soft:#E4E7DD;
+  --teal:#0C5E4E; --teal-deep:#08493C; --teal-tint:#DCEAE5;
+  --amber:#BE651F; --amber-tint:#F0E2D2; --amber-soft:#E9B98D;
+  --danger:#A23B2B; --info:#3D6E7A;
+  --surround:#18231E;
+  --font-display:"Fraunces",Georgia,"Times New Roman",serif;
+  --font-body:"IBM Plex Sans",Calibri,system-ui,sans-serif;
+  --font-mono:"IBM Plex Mono",Consolas,ui-monospace,monospace;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;background:var(--surround);color:var(--ink);font-family:var(--font-body);overflow:hidden;
+  padding-left:max(0px,env(safe-area-inset-left,0px));padding-right:max(0px,env(safe-area-inset-right,0px))}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+
+#viewport{position:fixed;inset:0;bottom:56px;display:grid;place-items:center;overflow:hidden}
+#stage{width:1600px;height:900px;position:relative;transform-origin:center center;flex:none}
+.slide{position:absolute;inset:0;background:var(--paper);overflow:hidden;display:none;
+  padding:112px 120px 76px 168px;font-size:36px;line-height:1.36}
+.slide.active{display:block;animation:sheetIn .45s cubic-bezier(.2,.7,.2,1)}
+@keyframes sheetIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.slide::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(to right,rgba(215,220,209,.55) 1px,transparent 1px),linear-gradient(to bottom,rgba(215,220,209,.55) 1px,transparent 1px);
+  background-size:34px 34px;
+  -webkit-mask-image:radial-gradient(130% 100% at 75% 0%,#000 35%,transparent 85%);mask-image:radial-gradient(130% 100% at 75% 0%,#000 35%,transparent 85%)}
+.slide::after{content:"";position:absolute;top:0;bottom:0;left:120px;width:2px;background:var(--amber);opacity:.35;pointer-events:none}
+.slide > *{position:relative;z-index:1}
+.run{position:absolute!important;top:40px;left:168px;right:120px;display:flex;justify-content:space-between;gap:30px;
+  font-family:var(--font-mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
+.run b{color:var(--teal);font-weight:500}
+.foot{position:absolute!important;left:168px;right:120px;bottom:26px;display:flex;flex-direction:column;gap:2px;
+  font-family:var(--font-mono);font-size:15px;letter-spacing:.04em;color:var(--ink-faint);line-height:1.35}
+.foot span::before{color:var(--amber)}
+.foot .src::before{content:"SOURCE · "}
+.foot .img::before{content:"IMAGE · "}
+.has-tab .foot{right:520px}
+
+/* type */
+h1,h2,h3{font-family:var(--font-display);font-weight:450;margin:0;text-wrap:balance;font-variation-settings:"opsz" 144}
+h1{font-size:118px;line-height:.96;letter-spacing:-.035em}
+h2{font-size:66px;line-height:1.04;letter-spacing:-.022em;margin-bottom:30px;max-width:1300px}
+h3{font-size:40px;line-height:1.1;letter-spacing:-.012em}
+h2.s{font-size:54px} h2.xs{font-size:46px;margin-bottom:22px}
+em{font-style:italic;color:var(--teal)}
+.am{color:var(--amber)} .tl{color:var(--teal)} .dg{color:var(--danger)}
+p{margin:0 0 18px;max-width:1180px}
+.lede{font-size:40px;color:var(--ink-soft);line-height:1.3}
+.small{font-size:27px;color:var(--ink-soft)}
+.tiny{font-size:22px;color:var(--ink-soft)}
+.mono{font-family:var(--font-mono)}
+.kicker{font-family:var(--font-mono);font-size:18px;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-bottom:10px;display:block}
+ul.clean{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+ul.clean li{position:relative;padding-left:40px}
+ul.clean li::before{content:"";position:absolute;left:0;top:.42em;width:15px;height:15px;border:2.5px solid var(--teal);border-radius:50%}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:st}
+ol.steps li{position:relative;padding-left:64px;counter-increment:st}
+ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;left:0;top:.45em;font-family:var(--font-mono);font-size:22px;line-height:1;color:var(--amber)}
+.big-num{font-family:var(--font-display);font-size:120px;line-height:.9;letter-spacing:-.03em;color:var(--teal)}
+.stat{display:flex;flex-direction:column;gap:6px}
+.stat .n{font-family:var(--font-display);font-size:84px;line-height:.95;color:var(--teal);letter-spacing:-.02em}
+.stat .l{font-size:24px;color:var(--ink-soft);line-height:1.25}
+
+/* fragments */
+.frag{transition:opacity .35s ease,transform .35s ease}
+.frag:not(.on){opacity:0;transform:translateY(12px);pointer-events:none}
+
+/* title sheet */
+.slide.title h1{margin-top:70px;max-width:800px}
+.slide.title h1.long{font-size:88px}
+.slide.title .sub{font-size:32px;color:var(--ink-soft);margin-top:30px;max-width:780px;line-height:1.3}
+.slide.title .codes{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;max-width:900px}
+.slide.title .by{position:absolute!important;left:168px;bottom:64px;font-family:var(--font-mono);font-size:19px;letter-spacing:.03em;color:var(--ink-soft);line-height:1.6}
+.slide.title .by b{color:var(--ink);font-weight:500}
+.slide.title .tag{position:absolute!important;right:120px;bottom:64px;font-family:var(--font-mono);font-size:22px;letter-spacing:.14em;color:var(--amber)}
+.slide.title .art{position:absolute!important;right:110px;top:140px;width:560px;height:560px}
+
+/* section sheet */
+.slide.section{background:var(--teal-deep);color:#EAF2EE}
+.slide.section::before{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
+.slide.section::after{background:var(--amber-soft);opacity:.5}
+.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--amber-soft)}
+.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:italic;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
+.slide.section h2{font-size:104px;color:#F4F5F1;margin-top:150px;max-width:950px}
+.slide.section p{color:rgba(234,242,238,.82);font-size:36px;max-width:820px}
+.slide.section em{color:var(--amber-soft)}
+
+/* clipping quote */
+.clip{background:var(--card);border:1px solid var(--line);padding:50px 60px 46px;max-width:1240px;transform:rotate(-.6deg);
+  box-shadow:0 2px 3px rgba(21,32,27,.05),0 30px 60px -30px rgba(21,32,27,.35);position:relative}
+.clip::before{content:"";position:absolute;top:-18px;left:80px;width:150px;height:36px;background:rgba(190,101,31,.22);transform:rotate(-3deg)}
+.clip blockquote{margin:0;font-family:var(--font-display);font-size:46px;line-height:1.24;font-style:italic;font-weight:380;letter-spacing:-.01em}
+.clip.sm blockquote{font-size:36px}
+.clip .who{display:block;margin-top:22px;font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber)}
+
+/* tab (interaction cue) */
+.tab{position:absolute!important;bottom:0;right:120px;background:var(--amber);color:#fff;font-family:var(--font-mono);font-size:18px;letter-spacing:.18em;text-transform:uppercase;padding:12px 20px;border-radius:8px 8px 0 0}
+
+/* buttons, chips */
+.btn{display:inline-flex;align-items:center;gap:12px;font-family:var(--font-body);font-weight:600;font-size:26px;padding:14px 26px;border-radius:100px;border:2px solid var(--teal);background:transparent;color:var(--teal);cursor:pointer;transition:background .15s,color .15s,transform .1s}
+.btn:hover{background:var(--teal);color:var(--paper)}
+.btn:active{transform:translateY(1px)}
+.btn.solid{background:var(--teal);color:var(--paper)}
+.btn.amber{border-color:var(--amber);color:var(--amber)} .btn.amber:hover{background:var(--amber);color:#fff}
+.btn.sm{font-size:20px;padding:9px 18px}
+.chip{font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:100px;background:var(--teal-tint);color:var(--teal);display:inline-block}
+.chip.am{background:var(--amber-tint);color:var(--amber)}
+.chip.dg{background:#F3DDD8;color:var(--danger)}
+
+/* grids & panels */
+.cols{display:grid;gap:40px}
+.c2{grid-template-columns:1fr 1fr} .c3{grid-template-columns:repeat(3,1fr)} .c4{grid-template-columns:repeat(4,1fr)}
+.c64{grid-template-columns:1.5fr 1fr} .c46{grid-template-columns:1fr 1.5fr} .c55{grid-template-columns:1.1fr 1fr}
+.mid{align-items:center} .top{align-items:start}
+.g20{gap:20px} .g28{gap:28px}
+.panel{border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:26px 30px}
+.panel h3{margin-bottom:10px;font-size:36px}
+.panel p,.panel li{font-size:26px;color:var(--ink-soft);margin:0}
+.panel.tl{border-color:var(--teal);background:var(--teal-tint)}
+.panel.am{border-color:var(--amber);background:var(--amber-tint)}
+.rule{border-top:2px solid var(--ink);padding-top:12px}
+.mt10{margin-top:10px}.mt20{margin-top:20px}.mt30{margin-top:30px}.mt40{margin-top:40px}
+
+/* figures */
+.fig{margin:0;display:flex;flex-direction:column;gap:10px}
+.fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff;object-fit:cover}
+.fig figcaption{font-family:var(--font-mono);font-size:16px;letter-spacing:.04em;color:var(--ink-faint)}
+.photo{transform:rotate(.8deg);background:var(--card);padding:12px 12px 14px;border:1px solid var(--line);box-shadow:0 24px 40px -26px rgba(21,32,27,.45)}
+.photo img{border-radius:3px;border:0}
+svg text{font-family:"IBM Plex Sans",Calibri,sans-serif}
+
+/* reveal cards */
+.reveal{cursor:pointer;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:26px 30px;display:flex;flex-direction:column;gap:12px;min-height:260px}
+.reveal:hover{border-color:var(--teal)}
+.reveal .q{font-size:30px;line-height:1.28}
+.reveal .a{margin-top:auto;font-family:var(--font-mono);font-size:22px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-faint)}
+.reveal .a::before{content:"Tap to reveal";}
+.reveal.open .a::before{content:none}
+.reveal .a b{display:none;font-weight:600}
+.reveal.open{border-color:var(--teal);background:var(--teal-tint)}
+.reveal.open .a{color:var(--teal)} .reveal.open .a b{display:inline}
+.reveal.open .a b{font-family:var(--font-body);text-transform:none;letter-spacing:0;font-size:25px;line-height:1.32}
+.reveal .why{display:none;font-size:23px;color:var(--ink-soft)}
+.reveal.open .why{display:block}
+
+/* hotspots (tap a label to show it) */
+.hot{cursor:pointer;border:2px dashed var(--amber);background:var(--card);border-radius:10px;padding:8px 14px;font-size:24px;text-align:left}
+.hot .h{color:var(--ink-faint);font-family:var(--font-mono);font-size:18px;letter-spacing:.1em;text-transform:uppercase}
+.hot .v{display:none}
+.hot.open{border-style:solid;border-color:var(--teal);background:var(--teal-tint)}
+.hot.open .h{display:none} .hot.open .v{display:inline}
+
+/* tables */
+table.t{border-collapse:collapse;width:100%;font-size:27px}
+table.t th{font-family:var(--font-mono);font-size:17px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-faint);font-weight:500;text-align:left;padding:11px 18px;border-bottom:2px solid var(--ink)}
+table.t td{padding:12px 18px;border-bottom:1px solid var(--line);vertical-align:top}
+table.t td:first-child{color:var(--teal)}
+table.t.num td{font-variant-numeric:tabular-nums}
+
+/* MCQ */
+.mcq{display:grid;gap:12px}
+.mcq .opt{display:flex;gap:18px;align-items:center;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:13px 22px;font-size:27px;cursor:pointer}
+.mcq .opt .l{font:600 21px var(--font-mono);width:42px;height:42px;border-radius:50%;border:2px solid var(--ink-faint);display:grid;place-items:center;flex:none;color:var(--ink-soft)}
+.mcq .opt.right{border-color:var(--teal);background:var(--teal-tint)} .mcq .opt.right .l{background:var(--teal);border-color:var(--teal);color:#fff}
+.mcq .opt.wrong{border-color:var(--danger);opacity:.7} .mcq .opt.wrong .l{background:var(--danger);border-color:var(--danger);color:#fff}
+.mcq .fb{font-size:24px;color:var(--ink-soft);min-height:64px;margin-top:6px}
+
+/* sliders */
+.ctl{display:grid;gap:8px;margin-bottom:20px}
+.ctl label{font-family:var(--font-mono);font-size:19px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft);display:flex;justify-content:space-between}
+.ctl label b{color:var(--teal);font-size:26px;letter-spacing:0}
+input[type=range]{width:100%;accent-color:var(--teal);height:34px}
+input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:6px}
+
+/* poll */
+.poll{position:absolute!important;right:120px;bottom:70px;display:none;gap:16px;align-items:center;background:var(--card);border:1.5px dashed var(--amber);border-radius:12px;padding:14px 18px;font-family:var(--font-mono);font-size:16px;color:var(--ink-soft);max-width:420px}
+.poll.on{display:flex}
+.poll .qr{width:120px;height:120px;background:#fff;flex:none;display:grid;place-items:center}
+.poll .qr img,.poll .qr canvas{width:120px!important;height:120px!important}
+
+/* chrome */
+#bar{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;gap:10px;background:var(--surround);color:#C9D3CD;
+  font-family:var(--font-mono);font-size:13px;letter-spacing:.06em;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-bottom:env(safe-area-inset-bottom,0px)}
+#bar button{background:transparent;border:1px solid #3A4A42;color:#DDE5E0;border-radius:8px;height:36px;min-width:40px;padding:0 10px;cursor:pointer;font-family:var(--font-mono);font-size:13px}
+#bar button:hover{border-color:var(--amber-soft);color:#fff}
+#bar .grow{flex:1;min-width:0;height:4px;background:#2B3832;border-radius:4px;overflow:hidden}
+#prog{height:100%;width:0;background:var(--amber-soft);transition:width .3s}
+#count,#clock{white-space:nowrap;font-variant-numeric:tabular-nums}
+#clock{cursor:pointer}
+#notes{position:fixed;left:0;right:0;bottom:56px;max-height:38vh;overflow:auto;background:#101814;color:#DDE5E0;border-top:2px solid var(--amber-soft);
+  font-family:var(--font-body);font-size:17px;line-height:1.55;padding-block:18px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px));z-index:5}
+#notes h4{margin:0 0 6px;font:500 12px var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--amber-soft)}
+#notes p{margin:0 0 8px;max-width:110ch}
+#toc{position:fixed;inset:0 0 56px 0;background:rgba(16,24,20,.96);z-index:6;overflow:auto;padding-block:40px;padding-left:max(24px,env(safe-area-inset-left,0px));padding-right:max(24px,env(safe-area-inset-right,0px))}
+#toc ol{max-width:900px;margin:0 auto;columns:2;column-gap:40px;font-family:var(--font-body);color:#DDE5E0;font-size:16px}
+#toc li{margin-bottom:6px;break-inside:avoid}
+#toc button{background:none;border:0;color:inherit;cursor:pointer;text-align:left;padding:2px 0;font-size:16px}
+#toc button:hover{color:var(--amber-soft)}
+.slide aside.notes{display:none!important}
+@media (max-width:640px){#bar .hide-sm{display:none} #toc ol{columns:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media print{
+  @page{size:1600px 900px;margin:0}
+  body{overflow:visible;background:#fff} #bar,#notes,#toc{display:none!important}
+  #viewport{position:static;display:block} #stage{transform:none!important;width:1600px;height:auto}
+  .slide{display:block!important;position:relative;height:900px;page-break-after:always;animation:none}
+  .frag{opacity:1!important;transform:none!important}
+}
+/* form controls for risk scores */
+.slide select{font:inherit;font-size:20px;padding:6px 10px;border:1.5px solid var(--teal);border-radius:8px;background:var(--card);color:var(--ink);width:100%}
+.form{display:grid;gap:12px;font-size:21px}
+.form label{display:grid;grid-template-columns:1fr 330px;align-items:center;gap:14px}
+
+#kd .kc circle,#kd .kc path{fill:#DCEAE5;stroke:#0C5E4E;stroke-width:3}
+#kd.done .k1 circle,#kd.done .k1 path{fill:#0C5E4E}
+#kd.done .k2 circle,#kd.done .k2 path{fill:#BE651F;stroke:#BE651F}
+#kd.done .k3 circle,#kd.done .k3 path{fill:#7B877E;stroke:#7B877E}
+#kd .lb{opacity:0}
+#kd.done .lb{opacity:1}
+.rb{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-bottom:4px}
+.rb button,.tg button{font:inherit;font-weight:600;cursor:pointer;border:2px solid var(--teal-tint);background:#fff;color:var(--teal)}
+.rb button{font-size:24px;padding:12px 6px;border-radius:10px}
+.rb button.on,.tg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.lx{display:grid;grid-template-columns:1fr auto 380px;gap:26px;align-items:center;margin-top:4px}
+.fr{display:grid;gap:8px;text-align:center}
+.fr .nm{font-size:27px;line-height:1.25;padding-bottom:10px;border-bottom:3px solid var(--ink)}
+.fr .dn{font-size:27px;line-height:1.25}
+.lx .x1{font-family:var(--font-mono);font-size:28px;color:var(--ink-soft)}
+.lx .stat .n{font-size:76px}
+.lx .stat .l{font-size:22px}
+.lnote{font-size:24px;color:var(--ink);margin-top:14px;padding:10px 16px;border-left:6px solid var(--amber);background:var(--amber-tint);border-radius:6px}
+.rt{display:grid;gap:12px}
+.rt div{display:grid;grid-template-columns:180px 1fr 120px;gap:14px;align-items:center;padding:11px 16px;border-radius:12px;background:#fff;border:2px solid var(--teal-tint)}
+.rt b{font-size:26px;color:var(--teal)}
+.rt code{font-family:var(--font-mono);font-size:19px;color:var(--ink-soft)}
+.rt span{font-family:var(--font-display);font-size:46px;color:var(--teal);text-align:right;line-height:1}
+.tg{display:flex;gap:10px;flex-wrap:wrap}
+.tg button{font-size:23px;padding:10px 18px;border-radius:999px}
+.pool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px}
+.tst{font:inherit;font-size:23px;font-weight:600;padding:8px 18px;border-radius:999px;border:2px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer}
+.tst.e{background:#0C5E4E;color:#fff}
+.tst.x{background:#BE651F;border-color:#BE651F;color:#fff}
+.dl2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.dl2 .col{border:2px dashed var(--teal-tint);border-radius:14px;padding:14px;min-height:236px;display:flex;flex-wrap:wrap;gap:10px;align-content:flex-start}
+.dl2 .col h3{width:100%;font-size:32px;margin:0 0 4px;color:var(--teal)}
+.dl2 .col#eX h3{color:#8A4614}
+.dl2 .col h3 span{display:block;font-family:var(--font-body);font-size:21px;color:var(--ink-soft);font-weight:400}
+.yo{font-size:30px;margin:12px 0 6px}
+.cw .reveal{min-height:150px;padding:16px 20px;gap:8px}
+.cw .reveal .q{font-size:27px}
+.cw .reveal.open .a b{font-size:21px}
+.sh{display:grid;grid-template-columns:auto 1fr 110px;gap:18px;align-items:center;font-size:26px}
+.shb{height:30px;border-radius:15px;background:#E3E8E4;overflow:hidden}
+.shb div{height:100%;background:var(--teal);width:58%}
+.sh b{font-family:var(--font-display);font-size:44px;color:var(--teal);line-height:1}
+.rk{display:grid;gap:10px}
+.rk button{font:inherit;font-size:25px;text-align:left;padding:12px 16px 12px 68px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;cursor:pointer;position:relative;color:var(--ink);min-height:64px}
+.rk button i{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-family:var(--font-mono);font-size:21px;background:var(--teal-tint);color:var(--teal)}
+.rk button.pk{border-color:var(--teal)}
+.rk button.pk i{background:var(--teal);color:#fff}
+.rk button.ok{background:var(--teal-tint)}
+.rk button.no{background:var(--amber-tint);border-color:var(--amber)}
+.rk button.no i{background:var(--amber);color:#fff}
+.rkS{font-size:27px;min-height:40px;margin:12px 0 6px}
+.rkb div{display:grid;grid-template-columns:250px 1fr 96px;gap:12px;align-items:center;font-size:22px;margin-bottom:10px;line-height:1.2}
+.rkb .br{height:26px;background:var(--teal);border-radius:4px}
+.rkb .ot .br{background:#A7B1AB}
+.rkb b{font-family:var(--font-mono);font-size:21px}
+.flag{font-size:24px;margin:6px 0;padding:12px 16px;border-radius:10px;background:#fff;border-left:6px solid var(--teal)}
+.flag.w{border-left-color:var(--amber);background:var(--amber-tint)}
+.bk{display:grid;gap:14px}
+.bk>div{display:grid;gap:6px}
+.bk>div>span{font-size:24px;font-weight:600}
+.bk .tg button{font-size:21px;padding:8px 15px}
+.bk>div.off{opacity:.3;pointer-events:none}
+.bkl{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:10px}
+.bkl li{font-size:23px;line-height:1.3;padding:10px 14px;border-left:6px solid var(--amber);background:var(--amber-tint);border-radius:6px}
+.bkl li.ok{border-left-color:var(--teal);background:var(--teal-tint)}
+.sx .reveal{min-height:178px;padding:16px 18px;gap:8px}
+.sx .reveal .q{font-size:28px}
+.sx .reveal.open .a b{font-size:22px}
+.pm .reveal{min-height:146px;padding:14px 18px;gap:6px}
+.pm .reveal .q{font-size:27px}
+.pm .reveal.open .a b{font-size:21px}
+.kx{display:grid;grid-template-columns:320px 1fr;gap:22px}
+.kk{display:grid;gap:10px;align-content:start}
+.kk button{font:inherit;font-size:23px;font-weight:600;text-align:left;padding:12px 16px;border-radius:10px;border:2px solid var(--amber-soft);background:#fff;color:#8A4614;cursor:pointer;line-height:1.2}
+.kk button.on{background:var(--amber);border-color:var(--amber);color:#fff}
+.kt{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kt div{font-size:19px;line-height:1.25;padding:11px 13px;border-radius:10px;border:2px solid #E3E8E4;background:#fff;color:#9AA49E;min-height:110px}
+.kt div b{display:block;font-size:23px;margin-bottom:4px;color:#9AA49E}
+.kt div.on{border-color:var(--teal);background:var(--teal-tint);color:var(--ink)}
+.kt div.on b{color:var(--teal)}
+.kp{font-size:25px;margin:14px 0 10px;min-height:66px;line-height:1.3}
+.beam{background:var(--teal-deep);color:#fff;font-size:25px;text-align:center;padding:12px;border-radius:8px}
+.beam b{color:var(--amber-soft)}
+#vT{font-size:26px;line-height:1.35;min-height:150px}
+#vT b{color:var(--teal)}
+.tgt .reveal{min-height:178px;padding:16px 18px;gap:8px}
+.tgt .reveal .q{font-size:27px}
+.tgt .reveal.open .a b{font-size:22px}
+.fx{font-family:var(--font-mono);font-size:27px;color:var(--ink-soft);margin:22px 0 8px}
+#wf rect{fill:#DCEAE5}
+#wf rect.d{fill:#BE651F}
+#uW{font-size:24px;text-align:center;margin-top:8px}
+</style>
+</head>
+<body>
+<div id="viewport"><div id="stage">
+<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · Demography, Family Planning and RMNCH+A</span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M70 470 H490' stroke='#0C5E4E' stroke-width='16' stroke-linecap='round'/><rect x='100' y='150' width='62' height='320' fill='none' stroke='#0C5E4E' stroke-width='14'/><rect x='202' y='240' width='62' height='230' fill='none' stroke='#0C5E4E' stroke-width='14'/><rect x='304' y='322' width='62' height='148' fill='none' stroke='#0C5E4E' stroke-width='14'/><circle cx='436' cy='262' r='36' fill='none' stroke='#BE651F' stroke-width='14'/><path d='M398 470 V362 Q398 320 436 320 Q474 320 474 362 V470' fill='none' stroke='#BE651F' stroke-width='14' stroke-linejoin='round'/></svg><h1 class="long">Infant and Child Mortality; <em>Child Survival</em></h1><p class="sub">Stillbirth, Perinatal, Neonatal, Post-Neonatal, Infant, 1–4 Year and Under-5 Mortality; India's Trends; Causes; Risk Factors; Preventive Measures; Child Survival Programmes; Targets; Child Survival Index</p><div class="codes"><span class="chip">CM 10.4</span></div><div class="by"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 3 min, seven rates 5, do the sums 5, first month or later 4, a century of infant deaths 3, then and now 4, states at the SDG target 3, rank the causes 4, build a baby 5, beyond the body 2, nine measures 2, killers and counters 5, home visits 3, targets 3, child survival index 2, quick check 3, take-home 2.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
+<section class="slide has-tab" data-title="Twenty-Nine Children"><div class="run"><span><b>Infant and Child Mortality</b> · Opening Question</span><span class="pn"></span></div>
+  <h2 class="xs">29 of Every 1000 Children Die Before Age Five. <em>When?</em></h2>
+  <svg viewBox="0 0 1440 200" id="kd" style="width:100%;height:auto" aria-label="Twenty-nine child figures; after an answer, 19 are coloured for the first month, 6 for the rest of the first year and 4 for ages 1 to 4">
+<g class="kc k1"><circle cx="24.0" cy="34" r="12"/><path d="M10.0 98 V70 Q10.0 56 24.0 56 Q38.0 56 38.0 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="73.7" cy="34" r="12"/><path d="M59.7 98 V70 Q59.7 56 73.7 56 Q87.7 56 87.7 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="123.4" cy="34" r="12"/><path d="M109.4 98 V70 Q109.4 56 123.4 56 Q137.4 56 137.4 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="173.1" cy="34" r="12"/><path d="M159.1 98 V70 Q159.1 56 173.1 56 Q187.1 56 187.1 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="222.9" cy="34" r="12"/><path d="M208.9 98 V70 Q208.9 56 222.9 56 Q236.9 56 236.9 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="272.6" cy="34" r="12"/><path d="M258.6 98 V70 Q258.6 56 272.6 56 Q286.6 56 286.6 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="322.3" cy="34" r="12"/><path d="M308.3 98 V70 Q308.3 56 322.3 56 Q336.3 56 336.3 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="372.0" cy="34" r="12"/><path d="M358.0 98 V70 Q358.0 56 372.0 56 Q386.0 56 386.0 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="421.7" cy="34" r="12"/><path d="M407.7 98 V70 Q407.7 56 421.7 56 Q435.7 56 435.7 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="471.4" cy="34" r="12"/><path d="M457.4 98 V70 Q457.4 56 471.4 56 Q485.4 56 485.4 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="521.1" cy="34" r="12"/><path d="M507.1 98 V70 Q507.1 56 521.1 56 Q535.1 56 535.1 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="570.9" cy="34" r="12"/><path d="M556.9 98 V70 Q556.9 56 570.9 56 Q584.9 56 584.9 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="620.6" cy="34" r="12"/><path d="M606.6 98 V70 Q606.6 56 620.6 56 Q634.6 56 634.6 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="670.3" cy="34" r="12"/><path d="M656.3 98 V70 Q656.3 56 670.3 56 Q684.3 56 684.3 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="720.0" cy="34" r="12"/><path d="M706.0 98 V70 Q706.0 56 720.0 56 Q734.0 56 734.0 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="769.7" cy="34" r="12"/><path d="M755.7 98 V70 Q755.7 56 769.7 56 Q783.7 56 783.7 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="819.4" cy="34" r="12"/><path d="M805.4 98 V70 Q805.4 56 819.4 56 Q833.4 56 833.4 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="869.1" cy="34" r="12"/><path d="M855.1 98 V70 Q855.1 56 869.1 56 Q883.1 56 883.1 70 V98 Z"/></g>
+<g class="kc k1"><circle cx="918.9" cy="34" r="12"/><path d="M904.9 98 V70 Q904.9 56 918.9 56 Q932.9 56 932.9 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="968.6" cy="34" r="12"/><path d="M954.6 98 V70 Q954.6 56 968.6 56 Q982.6 56 982.6 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="1018.3" cy="34" r="12"/><path d="M1004.3 98 V70 Q1004.3 56 1018.3 56 Q1032.3 56 1032.3 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="1068.0" cy="34" r="12"/><path d="M1054.0 98 V70 Q1054.0 56 1068.0 56 Q1082.0 56 1082.0 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="1117.7" cy="34" r="12"/><path d="M1103.7 98 V70 Q1103.7 56 1117.7 56 Q1131.7 56 1131.7 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="1167.4" cy="34" r="12"/><path d="M1153.4 98 V70 Q1153.4 56 1167.4 56 Q1181.4 56 1181.4 70 V98 Z"/></g>
+<g class="kc k2"><circle cx="1217.1" cy="34" r="12"/><path d="M1203.1 98 V70 Q1203.1 56 1217.1 56 Q1231.1 56 1231.1 70 V98 Z"/></g>
+<g class="kc k3"><circle cx="1266.9" cy="34" r="12"/><path d="M1252.9 98 V70 Q1252.9 56 1266.9 56 Q1280.9 56 1280.9 70 V98 Z"/></g>
+<g class="kc k3"><circle cx="1316.6" cy="34" r="12"/><path d="M1302.6 98 V70 Q1302.6 56 1316.6 56 Q1330.6 56 1330.6 70 V98 Z"/></g>
+<g class="kc k3"><circle cx="1366.3" cy="34" r="12"/><path d="M1352.3 98 V70 Q1352.3 56 1366.3 56 Q1380.3 56 1380.3 70 V98 Z"/></g>
+<g class="kc k3"><circle cx="1416.0" cy="34" r="12"/><path d="M1402.0 98 V70 Q1402.0 56 1416.0 56 Q1430.0 56 1430.0 70 V98 Z"/></g>
+<path class="lb" d="M6.0 116 V126 H936.9 V116" fill="none" stroke="#0C5E4E" stroke-width="4"/>
+<text class="lb" x="471.4" y="166" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="27" fill="#0C5E4E">First month: 19</text>
+<path class="lb" d="M950.6 116 V126 H1235.1 V116" fill="none" stroke="#BE651F" stroke-width="4"/>
+<text class="lb" x="1092.9" y="166" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="27" fill="#BE651F">1–11 months: 6</text>
+<path class="lb" d="M1248.9 116 V126 H1434.0 V116" fill="none" stroke="#4B5A52" stroke-width="4"/>
+<text class="lb" x="1341.4" y="166" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="27" fill="#4B5A52">1–4 years: 4</text>
+</svg>
+  <div class="cols c55 g28 top mt10">
+    <p style="font-size:31px;line-height:1.3">For every 1000 babies born alive in India, 29 die before their fifth birthday.<br><b>How many of the 29 die in the first month?</b></p>
+    <div class="mcq" data-ans="2" id="oq" style="grid-template-columns:1fr 1fr">
+      <button class="opt">About 4</button>
+      <button class="opt">About 10</button>
+      <button class="opt">About 19</button>
+      <button class="opt">About 25</button>
+      <p class="fb" style="grid-column:1/-1" data-fb="About 19: two in three. Six more die before the first birthday, and four between ages 1 and 5 (2023)."></p>
+    </div>
+  </div>
+  <p class="lede frag mt10" style="font-size:28px">Infant mortality is "universally regarded not only as a most important indicator of the health status of a community but also of the level of living of people in general".</p>
+  <aside class="notes"><p>0:00–0:03. Take a show of hands before anyone taps. SRS 2023: neonatal mortality 19, infant mortality 25 and under-5 mortality 29 per 1000 live births. The 19 + 6 + 4 split is approximate: the under-5 rate is a probability built from the year's age-specific death rates, while the other two are ratios of the year's deaths to the year's births. Park notes that neonatal deaths were about 47% of under-five deaths worldwide in 2020, up from 40% in 1990; India's share is higher, about two in three. The quote is Park's and continues: "and effectiveness of MCH services in particular." Ask why demographers treat infant deaths separately. Park's three reasons: the largest single age group of deaths, a peculiar set of causes, and a quick response to specific health programmes.</p></aside>
+<div class="foot"><span class="src">SRS Statistical Report 2023 (neonatal 19, infant 25, under-5 29 per 1000 live births); Park 27e, Ch 9: Infant mortality rate</span></div><div class="tab">Tap an Option</div></section>
+<section class="slide section" data-title="Part 1: Counting Child Deaths"><div class="run"><span><b>Infant and Child Mortality</b></span><span class="pn"></span></div>
+  <div class="big-n">1</div>
+  <h2>Counting<br><em>Child Deaths</em></h2>
+  <p>Seven rates, one age line,<br>and the denominators that trip students up.</p>
+  <aside class="notes"><p>0:03.</p></aside>
+</section>
+<section class="slide has-tab" data-title="Seven Rates"><div class="run"><span><b>Infant and Child Mortality</b> · Seven Rates</span><span class="pn"></span></div>
+  <h2 class="xs">Seven Rates on <em>One Age Line</em></h2>
+  <div class="rb" id="rb">
+    <button>Stillbirth</button><button>Perinatal</button><button>Neonatal</button><button>Post-Neonatal</button><button>Infant</button><button>1–4 Year</button><button>Under-5</button>
+  </div>
+  <svg viewBox="0 0 1500 222" style="width:100%;height:auto" aria-label="Age line from 28 weeks of gestation to 5 years; the bar marks the deaths counted by the chosen rate">
+<rect x="40" y="56" width="290" height="74" fill="#F0E2D2"/>
+<text x="185" y="46" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#8A4614">In the womb</text>
+<line x1="40" y1="130" x2="1460" y2="130" stroke="#15201B" stroke-width="3"/>
+<line x1="40" y1="120" x2="40" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="40" y="210" text-anchor="start" font-family="IBM Plex Mono" font-size="23" fill="#15201B">28 weeks of gestation</text>
+<line x1="330" y1="120" x2="330" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="330" y="210" text-anchor="middle" font-family="IBM Plex Mono" font-size="23" fill="#15201B">Birth</text>
+<line x1="520" y1="120" x2="520" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="520" y="210" text-anchor="middle" font-family="IBM Plex Mono" font-size="23" fill="#15201B">7 days</text>
+<line x1="710" y1="120" x2="710" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="710" y="210" text-anchor="middle" font-family="IBM Plex Mono" font-size="23" fill="#15201B">28 days</text>
+<line x1="1040" y1="120" x2="1040" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="1040" y="210" text-anchor="middle" font-family="IBM Plex Mono" font-size="23" fill="#15201B">1 year</text>
+<line x1="1460" y1="120" x2="1460" y2="140" stroke="#15201B" stroke-width="3"/>
+<text x="1460" y="210" text-anchor="end" font-family="IBM Plex Mono" font-size="23" fill="#15201B">5 years</text>
+<text x="425.0" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#7B877E">Early neonatal</text>
+<text x="615.0" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#7B877E">Late neonatal</text>
+<text x="875.0" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#7B877E">Post-neonatal</text>
+<text x="1250.0" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="21" fill="#7B877E">Pre-school</text>
+<rect id="lbR" x="330" y="70" width="380" height="50" rx="8" fill="#0C5E4E"/>
+<text id="lbT" x="520" y="104" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="25" fill="#fff">Neonatal</text>
+</svg>
+  <div class="lx">
+    <div class="fr"><div class="nm" id="lnN"></div><div class="dn" id="lnD"></div></div>
+    <div class="x1">× 1000</div>
+    <div class="stat"><span class="n" id="lnV"></span><span class="l" id="lnL"></span></div>
+  </div>
+  <p class="lnote" id="lnX"></p>
+  <aside class="notes"><p>0:03–0:08. Tap through all seven. Watch the bar cross the birth line for the perinatal rate: stillbirths and first-week deaths are pooled because "the factors responsible for these two types of deaths are often similar", and because some deaths soon after birth are wrongly registered as stillbirths. Park gives two WHO denominators for the perinatal rate: live births plus late foetal deaths where vital records are good, live births alone where they are not; international comparisons count only babies over 1000 g. 1000 g is taken as equal to 28 weeks of gestation, or a crown–heel length of 35 cm. The 2020 stillbirth (3) and perinatal (18) figures are SRS estimates quoted by Park; neonatal, infant and under-5 figures are SRS 2023. The 2023 post-neonatal figure of 6 is infant minus neonatal, derived here by subtraction; Park's SRS figure for 2020 is 8. The under-5 definition is UNICEF's, which calls it "the best single indicator of social development and well-being". For the 1–4 year rate Park adds that the second year carries the highest risk, about 50% of all deaths at 1–4 years in developing countries.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Stillbirth rate; perinatal, neonatal, post-neonatal, infant, 1–4 year and under-5 mortality rates; SRS 2020 estimates; SRS Statistical Report 2023</span></div><div class="tab">Tap a Rate</div></section>
+<section class="slide has-tab" data-title="Do the Sums"><div class="run"><span><b>Infant and Child Mortality</b> · Do the Sums</span><span class="pn"></span></div>
+  <h2 class="xs">One Block, One Year: <em>Do the Sums</em></h2>
+  <div class="cols c46 g40 top">
+    <div>
+      <div class="ctl"><label for="cLB">Live births <b id="cLBv"></b></label><input type="range" id="cLB" min="1000" max="4000" step="100" value="2000"></div>
+      <div class="ctl"><label for="cSB">Stillbirths, 28 weeks on <b id="cSBv"></b></label><input type="range" id="cSB" min="0" max="60" step="1" value="6"></div>
+      <div class="ctl"><label for="cE1">Deaths in week 1 <b id="cE1v"></b></label><input type="range" id="cE1" min="0" max="80" step="1" value="30"></div>
+      <div class="ctl"><label for="cE2">Deaths at 7–27 days <b id="cE2v"></b></label><input type="range" id="cE2" min="0" max="40" step="1" value="10"></div>
+      <div class="ctl"><label for="cPN">Deaths at 28 days–11 months <b id="cPNv"></b></label><input type="range" id="cPN" min="0" max="60" step="1" value="16"></div>
+    </div>
+    <div>
+      <div class="rt" id="cOut"></div>
+      <p class="small mt20">The starting numbers give India's 2020 rates:<br>3, 18, 20, 8 and 28.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:08–0:13. The starting values reproduce India's SRS 2020 rates as quoted by Park: stillbirth 3, perinatal 18, neonatal 20, post-neonatal 8 and infant 28 (early neonatal 15). Ask a student to predict before moving a slider. Add 20 stillbirths: which rates move? Only the stillbirth and perinatal rates, because the others count live-born children only. Then double the live births with the deaths fixed: every rate roughly halves. The perinatal formula here is Park's first WHO version, for good vital records (live births plus late foetal deaths in the denominator); with live births alone the value comes out slightly higher.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Formulae for stillbirth, perinatal, neonatal, post-neonatal and infant mortality rates; SRS 2020 estimates (3, 18, 20, 8 and 28)</span></div><div class="tab">Move the Sliders</div></section>
+<section class="slide has-tab" data-title="First Month or Later?"><div class="run"><span><b>Infant and Child Mortality</b> · First Month or Later?</span><span class="pn"></span></div>
+  <h2 class="xs">First Month <em>or Later?</em></h2>
+  <div class="pool" id="ePool">
+    <button class="tst" data-d="e">Prematurity</button>
+    <button class="tst" data-d="x">Diarrhoea</button>
+    <button class="tst" data-d="e">Low birth weight</button>
+    <button class="tst" data-d="x">Malnutrition</button>
+    <button class="tst" data-d="e">Birth asphyxia</button>
+    <button class="tst" data-d="x">Unsafe water</button>
+    <button class="tst" data-d="e">Birth injury</button>
+    <button class="tst" data-d="x">Respiratory infections</button>
+    <button class="tst" data-d="e">Congenital anomalies</button>
+    <button class="tst" data-d="x">Overcrowding</button>
+    <button class="tst" data-d="e">Being a boy</button>
+    <button class="tst" data-d="x">Neglect of girls</button>
+  </div>
+  <div class="dl2 mt20">
+    <div class="col" id="eE"><h3>Endogenous<span>Mostly in the first month: the baby, the pregnancy, the birth</span></h3></div>
+    <div class="col" id="eX"><h3>Exogenous<span>Mostly after the first month: the environment and the care</span></h3></div>
+  </div>
+  <p class="lede frag mt10" style="font-size:27px">"Whereas neonatal mortality is dominated by endogenous factors, post-neonatal mortality is dominated by exogenous (e.g., environmental and social) factors."</p>
+  <aside class="notes"><p>0:13–0:17. Each item jumps to its side when tapped, so ask the class to call it first. Park: neonatal mortality "is a measure of intensity with which 'endogenous factors' (e.g., low birth weight, birth injuries) affect infant life", and it is "the most difficult part of infant mortality to alter". Prematurity and congenital anomalies cause about 60% of newborn deaths and asphyxia a further quarter, mostly in the first week; infections take over after the first week. Boys: "newborn boys are biologically more fragile than girls." Girls: in parts of South-East Asia, including India, girls die more often in the post-neonatal period, which Park attributes "to neglect of the female children in terms of nutrition and health care". In developed countries, congenital anomalies lead post-neonatal deaths too, so the split describes settings like ours.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Neonatal mortality (endogenous factors); Post-neonatal mortality (exogenous factors)</span></div><div class="tab">Tap Each Item</div></section>
+<section class="slide section" data-title="Part 2: India's Progress"><div class="run"><span><b>Infant and Child Mortality</b></span><span class="pn"></span></div>
+  <div class="big-n">2</div>
+  <h2>India's<br><em>Progress</em></h2>
+  <p>A century of decline,<br>and the part that falls slowest.</p>
+  <aside class="notes"><p>0:17.</p></aside>
+</section>
+<section class="slide has-tab" data-title="A Century of Infant Deaths"><div class="run"><span><b>Infant and Child Mortality</b> · A Century of Infant Deaths</span><span class="pn"></span></div>
+  <h2 class="xs">A Century of <em>Infant Deaths</em></h2>
+  <div class="cols c64 g28 mid">
+    <svg viewBox="0 0 820 452" style="width:100%;height:auto" aria-label="Infant mortality rate, India: 204 in 1911–15, 129 in 1970, 114 in 1980, 44 in 2011, 39 in 2014, 28 in 2020, 27 in 2021, 26 in 2022, 25 in 2023; the time axis is broken between 1985 and 2009">
+<line x1="66" y1="400.0" x2="810" y2="400.0" stroke="#DDE2DC"/><text x="56" y="407.0" text-anchor="end" font-family="IBM Plex Mono" font-size="20" fill="#6B7A72">0</text>
+<line x1="66" y1="322.7" x2="810" y2="322.7" stroke="#DDE2DC"/><text x="56" y="329.7" text-anchor="end" font-family="IBM Plex Mono" font-size="20" fill="#6B7A72">50</text>
+<line x1="66" y1="245.5" x2="810" y2="245.5" stroke="#DDE2DC"/><text x="56" y="252.5" text-anchor="end" font-family="IBM Plex Mono" font-size="20" fill="#6B7A72">100</text>
+<line x1="66" y1="168.2" x2="810" y2="168.2" stroke="#DDE2DC"/><text x="56" y="175.2" text-anchor="end" font-family="IBM Plex Mono" font-size="20" fill="#6B7A72">150</text>
+<line x1="66" y1="90.9" x2="810" y2="90.9" stroke="#DDE2DC"/><text x="56" y="97.9" text-anchor="end" font-family="IBM Plex Mono" font-size="20" fill="#6B7A72">200</text>
+<rect x="348" y="40" width="40" height="372" fill="#F4F5F1"/>
+<path d="M350 412 l8 -14 l8 14 l8 -14 l8 14" fill="none" stroke="#7B877E" stroke-width="3"/>
+<text x="86.2" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">1910</text>
+<text x="183.8" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">1940</text>
+<text x="281.2" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">1970</text>
+<text x="430.0" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">2010</text>
+<text x="555.0" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">2015</text>
+<text x="680.0" y="440" text-anchor="middle" font-family="IBM Plex Mono" font-size="20" fill="#4B5A52">2020</text>
+<line x1="96.0" y1="84.7" x2="281.2" y2="200.6" stroke="#0C5E4E" stroke-width="4" stroke-dasharray="10 9"/>
+<line x1="281.2" y1="200.6" x2="313.8" y2="223.8" stroke="#0C5E4E" stroke-width="4"/>
+<line x1="313.8" y1="223.8" x2="455.0" y2="332.0" stroke="#0C5E4E" stroke-width="4" stroke-dasharray="10 9"/>
+<line x1="455.0" y1="332.0" x2="530.0" y2="339.7" stroke="#0C5E4E" stroke-width="4"/>
+<line x1="530.0" y1="339.7" x2="680.0" y2="356.7" stroke="#0C5E4E" stroke-width="4"/>
+<line x1="680.0" y1="356.7" x2="705.0" y2="358.3" stroke="#0C5E4E" stroke-width="4"/>
+<line x1="705.0" y1="358.3" x2="730.0" y2="359.8" stroke="#0C5E4E" stroke-width="4"/>
+<line x1="730.0" y1="359.8" x2="755.0" y2="361.4" stroke="#0C5E4E" stroke-width="4"/>
+<line id="cG" x1="0" y1="0" x2="0" y2="400" stroke="#BE651F" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="96.0" cy="84.7" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="281.2" cy="200.6" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="313.8" cy="223.8" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="455.0" cy="332.0" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="530.0" cy="339.7" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="680.0" cy="356.7" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="705.0" cy="358.3" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="730.0" cy="359.8" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<circle cx="755.0" cy="361.4" r="7" fill="#0C5E4E" stroke="#F4F5F1" stroke-width="3"/>
+<text x="108.0" y="90.7" text-anchor="start" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#0C5E4E">204</text>
+<text x="281.2" y="182.6" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#0C5E4E">129</text>
+<text x="313.8" y="205.8" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#0C5E4E">114</text>
+<text x="455.0" y="314.0" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#0C5E4E">44</text>
+<text x="755.0" y="343.4" text-anchor="middle" font-family="IBM Plex Sans" font-weight="600" font-size="23" fill="#0C5E4E">25</text>
+<circle id="cM" cx="0" cy="0" r="12" fill="#BE651F" stroke="#fff" stroke-width="4"/>
+</svg>
+    <div>
+      <div class="ctl"><label for="yS">Year <b id="ySv"></b></label><input type="range" id="yS" min="0" max="8" step="1" value="0"></div>
+      <div class="stat"><span class="n" id="yN"></span><span class="l">infant deaths per 1000 live births</span></div>
+      <p class="yo" id="yO"></p>
+      <div class="cw"><div class="reveal"><div class="q">What drove the fall in India?</div><div class="a"><b>Mostly medical services: mass disease control, immunisation, antibiotics, insecticides. In the West, economic and social progress came first.</b></div></div></div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:17–0:20. Slide from 1911–15 to 2023. Park: infant mortality fell from 204 in 1911–15 to 129 in 1970, "remained static at around 127 for many years", reached 114 in 1980 and 28 in 2020. The 2011, 2014, 2021, 2022 and 2023 points are SRS figures released through PIB. Dashed lines mark long gaps with no figure plotted; do not read values off them. The reveal is Park's argument: in the industrial world, economic and social progress drove the decline with medical services secondary, while in most developing countries "this pattern has been almost turned upside down". Park adds that only socio-economic development can speed the fall again once disease control has done its work. "1 in 40" is 1000 ÷ 25.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Infant mortality in India (1911–15, 1970, 1980, 2020); PIB, MoHFW, 10 May 2025 (SRS 2014, 2021); PIB, MoSPI, 25 September 2025 (SRS 2011, 2022, 2023)</span></div><div class="tab">Move the Slider</div></section>
+<section class="slide has-tab" data-title="Then and Now"><div class="run"><span><b>Infant and Child Mortality</b> · Then and Now</span><span class="pn"></span></div>
+  <h2 class="xs">2014 to 2023: <em>Which Rate Fell Slowest?</em></h2>
+  <div class="tg" id="yr2"><button data-y="0">2014</button><button data-y="1">2021</button><button data-y="2">2023</button></div>
+  <svg viewBox="0 0 1440 300" style="width:100%;height:auto" aria-label="Under-5 mortality 45, 31, 29; infant mortality 39, 27, 25; neonatal mortality 26, 19, 19 per 1000 live births in 2014, 2021 and 2023">
+<line x1="330" y1="34" x2="330" y2="270" stroke="#DDE2DC"/><text x="330" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">0</text>
+<line x1="530" y1="34" x2="530" y2="270" stroke="#DDE2DC"/><text x="530" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">10</text>
+<line x1="730" y1="34" x2="730" y2="270" stroke="#DDE2DC"/><text x="730" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">20</text>
+<line x1="930" y1="34" x2="930" y2="270" stroke="#DDE2DC"/><text x="930" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">30</text>
+<line x1="1130" y1="34" x2="1130" y2="270" stroke="#DDE2DC"/><text x="1130" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">40</text>
+<line x1="1330" y1="34" x2="1330" y2="270" stroke="#DDE2DC"/><text x="1330" y="294" text-anchor="middle" font-family="IBM Plex Mono" font-size="18" fill="#6B7A72">50</text>
+<text x="300" y="79" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="30" fill="#15201B">Under-5</text>
+<line x1="910" y1="70" x2="1230" y2="70" stroke="#E3E8E4" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1230" cy="70" r="15" fill="#fff" stroke="#7B877E" stroke-width="4"/>
+<circle id="dU" cx="1230" cy="70" r="19" fill="#0C5E4E"/>
+<text id="tU" x="1230" y="40" text-anchor="middle" font-family="IBM Plex Sans" font-weight="700" font-size="28" fill="#0C5E4E">45</text>
+<text id="fU" x="1270" y="79" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#BE651F"></text>
+<text x="300" y="169" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="30" fill="#15201B">Infant</text>
+<line x1="830" y1="160" x2="1110" y2="160" stroke="#E3E8E4" stroke-width="12" stroke-linecap="round"/>
+<circle cx="1110" cy="160" r="15" fill="#fff" stroke="#7B877E" stroke-width="4"/>
+<circle id="dI" cx="1110" cy="160" r="19" fill="#0C5E4E"/>
+<text id="tI" x="1110" y="130" text-anchor="middle" font-family="IBM Plex Sans" font-weight="700" font-size="28" fill="#0C5E4E">39</text>
+<text id="fI" x="1150" y="169" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#BE651F"></text>
+<text x="300" y="259" text-anchor="end" font-family="IBM Plex Sans" font-weight="600" font-size="30" fill="#15201B">Neonatal</text>
+<line x1="710" y1="250" x2="850" y2="250" stroke="#E3E8E4" stroke-width="12" stroke-linecap="round"/>
+<circle cx="850" cy="250" r="15" fill="#fff" stroke="#7B877E" stroke-width="4"/>
+<circle id="dN" cx="850" cy="250" r="19" fill="#0C5E4E"/>
+<text id="tN" x="850" y="220" text-anchor="middle" font-family="IBM Plex Sans" font-weight="700" font-size="28" fill="#0C5E4E">26</text>
+<text id="fN" x="890" y="259" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#BE651F"></text>
+</svg>
+  <div class="sh"><span>First-month share of under-5 deaths</span><div class="shb"><div id="shF"></div></div><b id="shV"></b></div>
+  <p class="lede frag mt10" style="font-size:27px">Neonatal mortality is "the most difficult part of infant mortality to alter, because of the endogenous factors which are not sensitive to improvements in environmental conditions."</p>
+  <aside class="notes"><p>0:20–0:24. Tap 2014, 2021, then 2023. From 2014 to 2023 the under-5 and infant rates fell by about 36%, the neonatal rate by about 27%, and the neonatal rate did not move between 2021 and 2023. So the first month's share of under-5 deaths rose from 58% to 66%. The quote, from Park, gives the reason: endogenous causes do not respond to better water, housing and sanitation; they need care in pregnancy, at birth and for small and sick newborns. Worldwide the share rose from 40% (1990) to 47% (2020). The 2014 and 2021 figures are from the SRS Statistical Report 2021 (PIB, 10 May 2025); 2023 from SRS 2023 (PIB, 25 September 2025; neonatal 19 from the SRS report). The same PIB release cites UN IGME: from 1990 to 2023 India's under-5 rate fell 78%, infant 71% and neonatal 70%, each faster than the world.</p></aside>
+<div class="foot"><span class="src">PIB, MoHFW, 10 May 2025 (SRS Statistical Report 2021: 2014 and 2021); PIB, MoSPI, 25 September 2025, and SRS Statistical Report 2023 (2023); Park 27e, Ch 9: Neonatal mortality</span></div><div class="tab">Tap a Year</div></section>
+<section class="slide has-tab" data-title="States at the SDG Target"><div class="run"><span><b>Infant and Child Mortality</b> · States at the SDG Target</span><span class="pn"></span></div>
+  <h2 class="xs">States Already at the <em>SDG Target</em> (2021)</h2>
+  <div class="tg" id="sgT"><button data-s="0">Under-5 mortality: 25 or less</button><button data-s="1">Neonatal mortality: 12 or less</button></div>
+  <svg id="sg" viewBox="0 0 1440 540" style="width:100%;height:auto" aria-label="States and UTs at the SDG targets in 2021, with India for comparison"></svg>
+  <aside class="notes"><p>0:24–0:27. These are the states and UTs that had already met the SDG 3.2 targets in 2021 (SRS 2021, as listed in the PIB release of 10 May 2025). India as a whole stood at 31 and 19. Ask: if twelve states and UTs are below 25, where is the rest of the national burden? Park's 2020 table gives Madhya Pradesh the highest infant mortality (43) and Kerala the lowest (6). [INSERT: your state's latest SRS neonatal, infant and under-5 rates.]</p></aside>
+<div class="foot"><span class="src">PIB, MoHFW, 10 May 2025 (SRS Statistical Report 2021: states and UTs at the SDG 3.2 targets)</span></div><div class="tab">Tap a Rate</div></section>
+<section class="slide section" data-title="Part 3: Why Children Die"><div class="run"><span><b>Infant and Child Mortality</b></span><span class="pn"></span></div>
+  <div class="big-n">3</div>
+  <h2>Why Children<br><em>Die</em></h2>
+  <p>Causes, risk factors,<br>and the world around the child.</p>
+  <aside class="notes"><p>0:27.</p></aside>
+</section>
+<section class="slide has-tab" data-title="Rank the Causes"><div class="run"><span><b>Infant and Child Mortality</b> · Rank the Causes</span><span class="pn"></span></div>
+  <h2 class="xs">Newborn Deaths in India: <em>Rank the Causes</em></h2>
+  <div class="cols c46 g40 top">
+    <div>
+      <p style="font-size:26px;margin:0 0 12px">Tap from the biggest cause to the smallest.</p>
+      <div class="rk" id="rk">
+        <button data-v="12.0" data-n="Pneumonia">Pneumonia</button>
+        <button data-v="4.0" data-n="Congenital anomalies">Congenital anomalies</button>
+        <button data-v="48.1" data-n="Prematurity and LBW">Prematurity and low birth weight</button>
+        <button data-v="3.1" data-n="Diarrhoea">Diarrhoea</button>
+        <button data-v="12.9" data-n="Asphyxia and trauma">Birth asphyxia and birth trauma</button>
+        <button data-v="5.4" data-n="Sepsis">Sepsis</button>
+      </div>
+      <p class="rkS" id="rkS"></p>
+      <button class="btn sm" id="rkR">Try Again</button>
+    </div>
+    <div>
+      <div class="rkb" id="rkB"><p class="small">The bars appear after your sixth tap.</p></div>
+      <div class="flag w mt20">After the first month: "Diarrhoea and respiratory infections are the main causes of death", with malnutrition reinforcing both.</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:27–0:31. Let three students call a ranking before anyone taps. In India in 2017, prematurity and low birth weight caused 48.1% of neonatal deaths; birth asphyxia and trauma 12.9%; pneumonia 12%; sepsis 5.4%; congenital anomalies 4%; diarrhoea 3.1%. The remaining 14.4% are other non-communicable diseases 7.1%, ill-defined causes 5%, injuries 0.9% and all others 1.4%. Worldwide in 2018 (Park, Fig. 13): preterm complications 35%, intrapartum events 24%, sepsis 15%, congenital anomalies 11%, pneumonia 6%. Park adds that about two-thirds of perinatal deaths occur in babies under 2500 g, and that India carries 40% of the world's low-birth-weight babies.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Causes of neonatal deaths in India, 2017 (Fig. 15); Post-neonatal mortality</span></div><div class="tab">Tap in Order</div></section>
+<section class="slide has-tab" data-title="Build a Baby"><div class="run"><span><b>Infant and Child Mortality</b> · Build a Baby</span><span class="pn"></span></div>
+  <h2 class="xs">Build a Baby: <em>Which Choices Raise the Risk?</em></h2>
+  <div class="cols c55 g40 top">
+    <div class="bk" id="bk">
+      <div><span>Mother's age</span><div class="tg" data-g="age"><button data-v="0">Under 19</button><button data-v="1">19–30</button><button data-v="2">Over 30</button></div></div>
+      <div><span>Birth order</span><div class="tg" data-g="ord"><button data-v="1">1st</button><button data-v="2">2nd</button><button data-v="3">3rd</button><button data-v="4">4th</button><button data-v="5">5th or later</button></div></div>
+      <div><span>Gap since the last birth</span><div class="tg" data-g="gap"><button data-v="1">About 1 year</button><button data-v="2">2–3 years</button><button data-v="4">4 years or more</button></div></div>
+      <div><span>Birth weight</span><div class="tg" data-g="bw"><button data-v="0">Under 2.5 kg</button><button data-v="1">2.5–4 kg</button><button data-v="2">Over 4 kg</button></div></div>
+      <div><span>Single or twins</span><div class="tg" data-g="mb"><button data-v="1">Single</button><button data-v="2">Twins</button></div></div>
+      <div><span>Mother's schooling</span><div class="tg" data-g="ed"><button data-v="0">None</button><button data-v="1">Secondary or more</button></div></div>
+    </div>
+    <div>
+      <div class="stat"><span class="n" id="bkN">0</span><span class="l">risk flags</span></div>
+      <ul class="bkl" id="bkL"></ul>
+    </div>
+  </div>
+  <aside class="notes"><p>0:31–0:36. Start from the default low-risk baby, then build high-risk ones: a 17-year-old's first baby at 2.2 kg; a 34-year-old's fifth baby a year after the fourth. The flags follow Park's biological factors: mothers "very young (below the age of 19 years) or relatively older (over 30 years)"; "The highest mortality is found among first born, and the lowest among those born second. The risk of infant mortality escalates after the third birth"; the Khanna study, in which infant mortality "was highest for infants born after an interval of one year, lower for those born after an interval of 2-3 years, and lowest for those born after an interval of 4 years"; birth weight under 2.5 kg or over 4 kg; multiple births; and, from the neonatal section, mothers with no education ("nearly twice as high" as with secondary education or higher). There is no risk score because the sources give no weights for combining factors. Ask: which of these can a health worker change, and how?</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Factors affecting infant mortality (biological factors; Khanna study); Neonatal mortality (maternal education)</span></div><div class="tab">Tap the Options</div></section>
+<section class="slide has-tab" data-title="Beyond the Body"><div class="run"><span><b>Infant and Child Mortality</b> · Beyond the Body</span><span class="pn"></span></div>
+  <h2 class="xs">Beyond the Body: <em>The Child's World</em></h2>
+  <div class="cols c4 g20 sx">
+    <div class="reveal"><div class="q">Poverty</div><div class="a"><b>Infant deaths are highest in slums and lowest in richer localities.</b></div></div>
+    <div class="reveal"><div class="q">Feeding</div><div class="a"><b>Early weaning and bottle feeding in poor hygiene raise the risk; breast milk protects.</b></div></div>
+    <div class="reveal"><div class="q">Early Marriage</div><div class="a"><b>A teenage mother's baby has the highest neonatal and post-neonatal risk.</b></div></div>
+    <div class="reveal"><div class="q">Being a Girl</div><div class="a"><b>Where girls get less food and care, more girls die after the first month.</b></div></div>
+    <div class="reveal"><div class="q">Mother's Schooling</div><div class="a"><b>Later marriage, fewer and better-spaced births, more use of services: the Kerala experience.</b></div></div>
+    <div class="reveal"><div class="q">Care at Birth</div><div class="a"><b>Poor antenatal care; births attended by untrained persons or relatives.</b></div></div>
+    <div class="reveal"><div class="q">Harmful Customs</div><div class="a"><b>Discarding colostrum, purging, branding the skin, cow dung on the cord, early weaning.</b></div></div>
+    <div class="reveal"><div class="q">Water and Housing</div><div class="a"><b>Unsafe water, poor housing, bad drainage, overcrowding, insect breeding.</b></div></div>
+  </div>
+  <aside class="notes"><p>0:36–0:38. Park's economic, cultural and social factors, plus sanitation. Park lists a few more: religion and caste (through habits of cleanliness, eating and child care), broken families (a parent dead or separated), "illegitimacy" (an unwanted child gets less care) and the untrained indigenous dai. Discuss these with care; they are left off the slide. Park's list of harmful customs: "depriving the baby of the first milk or colostrum, frequent purgation, branding the skin, application of cowdung to the cut end of umbilical cord, faulty feeding practices and early weaning." On schooling, Park: "Illiteracy is the greatest barrier to any improvement in the health conditions." [INSERT: one practice you have seen locally.]</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Factors affecting infant mortality (economic, cultural and social factors; environmental sanitation)</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide section" data-title="Part 4: Keeping Children Alive"><div class="run"><span><b>Infant and Child Mortality</b></span><span class="pn"></span></div>
+  <div class="big-n">4</div>
+  <h2>Keeping Children<br><em>Alive</em></h2>
+  <p>Measures, programmes,<br>home visits and targets.</p>
+  <aside class="notes"><p>0:38.</p></aside>
+</section>
+<section class="slide has-tab" data-title="Nine Measures"><div class="run"><span><b>Infant and Child Mortality</b> · Nine Measures</span><span class="pn"></span></div>
+  <h2 class="xs">Nine Measures to Cut <em>Infant Deaths</em></h2>
+  <p class="lede" style="font-size:27px;margin:-6px 0 16px">"There is no single specific health programme or a single set of action that can reduce IMR."</p>
+  <div class="cols c3 g20 pm">
+    <div class="reveal"><div class="q">Prenatal Nutrition</div><div class="a"><b>An extra 500 kcal and 10 g protein a day in the last 4 weeks of pregnancy: babies about 300 g heavier (an Indian trial).</b></div></div>
+    <div class="reveal"><div class="q">Prevention of Infection</div><div class="a"><b>Immunisation: the Universal Immunization Programme, since 1985.</b></div></div>
+    <div class="reveal"><div class="q">Breastfeeding</div><div class="a"><b>"The most effective measure for lowering infant mortality."</b></div></div>
+    <div class="reveal"><div class="q">Growth Monitoring</div><div class="a"><b>Weigh every infant at least once a month; act early on growth failure.</b></div></div>
+    <div class="reveal"><div class="q">Family Planning</div><div class="a"><b>Risk climbs if the last child is under 2 years old, or the mother already has four or more.</b></div></div>
+    <div class="reveal"><div class="q">Environmental Sanitation</div><div class="a"><b>Clean food and water, basic hygiene, fly control, decent housing.</b></div></div>
+    <div class="reveal"><div class="q">Primary Health Care</div><div class="a"><b>Find high-risk mothers; special care units for babies under 2000 g; referral.</b></div></div>
+    <div class="reveal"><div class="q">Socio-Economic Development</div><div class="a"><b>Female literacy, nutrition, water, sanitation, housing, livelihoods.</b></div></div>
+    <div class="reveal"><div class="q">Education of Women</div><div class="a"><b>Fewer early pregnancies, better spacing, better use of health services.</b></div></div>
+  </div>
+  <aside class="notes"><p>0:38–0:40. The nine measures and the opening quote are Park's. The trial in the first card fed poor women an additional 500 kcal and 10 g of protein during the last 4 weeks of pregnancy; their babies were on average 300 g heavier than the controls. Breastfeeding is "a safeguard against gastrointestinal and respiratory infections and PEM". Growth charts: weigh infants "at least once a month". Family planning: "The risk of death is greatly enhanced if the last child was born less than 2 years ago, and if the mother already has four or more children." Park also calls socio-economic development "the ultimate solution for lowering IMR and PMR".</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Preventive and social measures for reducing infant mortality</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Killers and Counters"><div class="run"><span><b>Infant and Child Mortality</b> · Killers and Counters</span><span class="pn"></span></div>
+  <h2 class="xs">Six Killers, <em>Their Counters</em></h2>
+  <div class="kx">
+    <div class="kk" id="kk">
+      <button>Preterm and low birth weight</button>
+      <button>Birth asphyxia</button>
+      <button>Newborn sepsis</button>
+      <button>Pneumonia</button>
+      <button>Diarrhoea</button>
+      <button>Malnutrition</button>
+    </div>
+    <div>
+      <div class="kt" id="kt">
+        <div data-k="0"><b>Antenatal Steroids</b>Corticosteroids in preterm labour</div>
+        <div data-k="0"><b>Kangaroo Mother Care</b>Skin-to-skin warmth and breast milk</div>
+        <div data-k="0 1 2"><b>NBCC, NBSU, SNCU</b>Care for small and sick newborns</div>
+        <div data-k="1"><b>NSSK</b>Newborn care and resuscitation training</div>
+        <div data-k="0 2"><b>HBNC</b>ASHA home visits, days 3 to 42</div>
+        <div data-k="2"><b>Gentamicin by ANMs</b>Young infants with possible serious infection</div>
+        <div data-k="3"><b>SAANS</b>Awareness and early care for pneumonia</div>
+        <div data-k="3 4"><b>IAPPD</b>Pneumonia and diarrhoea plan, four high-IMR states</div>
+        <div data-k="4"><b>IDCF</b>July–August fortnight: ORS and zinc</div>
+        <div data-k="5"><b>NRC</b>Facility care for SAM with complications</div>
+        <div data-k="3 4 5"><b>MAA</b>Breastfeeding and complementary feeding</div>
+        <div data-k="3 4 5"><b>HBYC</b>ASHA visits at 3–15 months</div>
+      </div>
+      <p class="kp" id="kP"></p>
+    </div>
+  </div>
+  <div class="beam">Running through every age: <b>immunisation</b> and <b>IMNCI</b>.</div>
+  <aside class="notes"><p>0:40–0:45. Tap each killer in turn. Programme details are from Park Ch 7. NSSK trains health staff "in basic newborn care and resuscitation", aiming at a trained person at every delivery point. HBNC: six ASHA visits after an institutional birth, seven after a home birth. ANMs are empowered to give gentamicin injections to young infants with possible serious bacterial infection. IAPPD was launched in the four states with the highest infant mortality: Uttar Pradesh, Madhya Pradesh, Bihar and Rajasthan. IDCF runs in July–August, "focusing on ORS and Zinc distribution for management of diarrhoea and feeding practices". SAANS was launched on 16 November 2019. NRCs give 24-hour care, treat complications, provide therapeutic feeding, sensory stimulation, counselling, cooking demonstrations, social assessment and follow-up for children under 5 with severe acute malnutrition and medical complications. MAA promotes breastfeeding within one hour, exclusive breastfeeding to six months, complementary feeding after six months and breastfeeding to two years and beyond. Immunisation and IMNCI have their own lectures; NRCs and MAA come up again with nutrition. Check your state's current name and dates for the diarrhoea campaign.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 7: Child health interventions under NHM (HBNC, NSSK, newborn care units, IAPPD, IDCF, SAANS, NRCs, MAA, HBYC); Ch 9: Causes of neonatal deaths in India, 2017</span></div><div class="tab">Tap a Killer</div></section>
+<section class="slide has-tab" data-title="Who Visits When?"><div class="run"><span><b>Infant and Child Mortality</b> · Who Visits When?</span><span class="pn"></span></div>
+  <h2 class="xs">ASHA at the Door: <em>Who Visits When?</em></h2>
+  <div class="ctl"><label for="vS">Visit <b id="vSv"></b></label><input type="range" id="vS" min="0" max="11" step="1" value="1"></div>
+  <svg viewBox="0 0 1440 196" id="vsv" style="width:100%;height:auto" aria-label="ASHA home visits: newborn care on days 1 (home births), 3, 7, 14, 21, 28 and 42; young child care at 3, 6, 9, 12 and 15 months">
+<rect x="40" y="62" width="560" height="64" rx="8" fill="#DCEAE5"/><rect x="616" y="62" width="814" height="64" rx="8" fill="#F0E2D2"/>
+<text x="52" y="44" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#0C5E4E">Newborn care (HBNC): days after birth</text>
+<text x="630" y="44" font-family="IBM Plex Sans" font-weight="600" font-size="24" fill="#8A4614">Young child care (HBYC): months</text>
+<line x1="40" y1="94" x2="1430" y2="94" stroke="#15201B" stroke-width="3"/>
+<circle class="vd" cx="80.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="80.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">1</text>
+<circle class="vd" cx="158.3" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="158.3" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">3</text>
+<circle class="vd" cx="236.7" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="236.7" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">7</text>
+<circle class="vd" cx="315.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="315.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">14</text>
+<circle class="vd" cx="393.3" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="393.3" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">21</text>
+<circle class="vd" cx="471.7" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="471.7" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">28</text>
+<circle class="vd" cx="550.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="550.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">42</text>
+<circle class="vd" cx="660.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="660.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">3</text>
+<circle class="vd" cx="845.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="845.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">6</text>
+<circle class="vd" cx="1030.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="1030.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">9</text>
+<circle class="vd" cx="1215.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="1215.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">12</text>
+<circle class="vd" cx="1400.0" cy="94" r="15" fill="#fff" stroke="#15201B" stroke-width="3"/>
+<text x="1400.0" y="166" text-anchor="middle" font-family="IBM Plex Mono" font-size="24" fill="#15201B">15</text>
+</svg>
+  <div class="panel tl mt10" id="vT"></div>
+  <aside class="notes"><p>0:45–0:48. HBNC (Park Ch 7): visits on days 3, 7, 14, 21, 28 and 42 after an institutional birth, and day 1 as well after a home birth. Its aims: essential newborn care for all, early detection and special care of preterm and low-birth-weight babies, and early identification of illness with care and referral. ASHA is the main provider, with the AWW, ANM and medical officer. After a caesarean, when the mother returns home after 5–6 days, the ASHA gets the full Rs 250 for the five visits from day 7 to day 42. HBYC extends HBNC: five more visits at 3, 6, 9, 12 and 15 months, with the anganwadi worker, across nutrition, health, early childhood development and WASH; Rs 50 a visit; ORS and IFA syrup added to the kit. Quarterly visits for low-birth-weight babies and for SNCU and NRC discharges now follow the HBYC schedule.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 7: Home based newborn care (HBNC); Home-Based Care for Young Child (HBYC)</span></div><div class="tab">Move the Slider</div></section>
+<section class="slide has-tab" data-title="Targets"><div class="run"><span><b>Infant and Child Mortality</b> · Targets</span><span class="pn"></span></div>
+  <h2 class="xs">Targets: <em>Where Does India Stand?</em></h2>
+  <div class="cols c3 g20 tgt">
+    <div class="reveal"><div class="q">NHP 2017:<br>Infant mortality 28 by 2019</div><div class="a"><b>28 in 2020; 25 in 2023. Met.</b></div></div>
+    <div class="reveal"><div class="q">NHP 2017:<br>Neonatal mortality 16 by 2025</div><div class="a"><b>19 in 2023, the same as in 2021. Not yet.</b></div></div>
+    <div class="reveal"><div class="q">NHP 2017:<br>Under-5 mortality 23 by 2025</div><div class="a"><b>29 in 2023: six points to go.</b></div></div>
+    <div class="reveal"><div class="q">SDG 3.2:<br>Neonatal mortality 12 or less by 2030</div><div class="a"><b>19 in 2023. Six states and UTs were there by 2021.</b></div></div>
+    <div class="reveal"><div class="q">SDG 3.2:<br>Under-5 mortality 25 or less by 2030</div><div class="a"><b>29 in 2023. Twelve states and UTs were there by 2021.</b></div></div>
+    <div class="reveal"><div class="q">INAP: Single-digit neonatal mortality and stillbirth rate by 2030</div><div class="a"><b>Neonatal 19 (2023). Stillbirths 3 per 1000 (2020), but they are seldom registered.</b></div></div>
+  </div>
+  <p class="small mt20">Every Newborn Action Plan (global): 10 or fewer newborn deaths per 1000 live births and 10 or fewer stillbirths per 1000 total births, by 2035.</p>
+  <aside class="notes"><p>0:48–0:51. Targets as given in Park: NHP 2017 (infant mortality 28 by 2019; neonatal mortality 16 and stillbirth rate "single digit" by 2025; under-5 mortality 23 by 2025); SDG 3.2 (neonatal 12 or less and under-5 25 or less by 2030); INAP (single-digit neonatal mortality and stillbirth rates by 2030); ENAP (10 or fewer of each by 2035). The stillbirth figure needs care: SRS put it at about 3 per 1000 total births in 2020, against 14 worldwide in 2019, and Park notes that "In India, stillbirths are seldom registered." Ask what a target is worth when the numerator is not counted.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: National Health Policy 2017 targets; SDG 3.2; Every Newborn Action Plan; Ch 7: INAP; SRS 2020 (Park), SRS 2021 (PIB) and SRS 2023</span></div><div class="tab">Tap to Reveal</div></section>
+<section class="slide has-tab" data-title="Child Survival Index"><div class="run"><span><b>Infant and Child Mortality</b> · Child Survival Index</span><span class="pn"></span></div>
+  <h2 class="xs">Child Survival Index: <em>Out of 100 Children</em></h2>
+  <div class="cols c55 g40 mid">
+    <div>
+      <div class="ctl"><label for="uS">Under-5 mortality <b id="uSv"></b></label><input type="range" id="uS" min="0" max="200" step="1" value="126"></div>
+      <div class="tg" id="uP"><button data-u="126">India 1990: 126</button><button data-u="33">India 2020: 33</button><button data-u="29">India 2023: 29</button><button data-u="25">SDG: 25</button></div>
+      <p class="fx" id="uF"></p>
+      <div class="stat"><span class="n" id="uN"></span><span class="l">survive to age five</span></div>
+    </div>
+    <div style="max-width:440px;justify-self:center;width:100%"><svg viewBox="0 0 520 520" id="wf" style="width:100%;height:auto" aria-label="One hundred squares; the amber squares are children who die before age five">
+<rect x="4" y="4" width="44" height="44" rx="8"/>
+<rect x="56" y="4" width="44" height="44" rx="8"/>
+<rect x="108" y="4" width="44" height="44" rx="8"/>
+<rect x="160" y="4" width="44" height="44" rx="8"/>
+<rect x="212" y="4" width="44" height="44" rx="8"/>
+<rect x="264" y="4" width="44" height="44" rx="8"/>
+<rect x="316" y="4" width="44" height="44" rx="8"/>
+<rect x="368" y="4" width="44" height="44" rx="8"/>
+<rect x="420" y="4" width="44" height="44" rx="8"/>
+<rect x="472" y="4" width="44" height="44" rx="8"/>
+<rect x="4" y="56" width="44" height="44" rx="8"/>
+<rect x="56" y="56" width="44" height="44" rx="8"/>
+<rect x="108" y="56" width="44" height="44" rx="8"/>
+<rect x="160" y="56" width="44" height="44" rx="8"/>
+<rect x="212" y="56" width="44" height="44" rx="8"/>
+<rect x="264" y="56" width="44" height="44" rx="8"/>
+<rect x="316" y="56" width="44" height="44" rx="8"/>
+<rect x="368" y="56" width="44" height="44" rx="8"/>
+<rect x="420" y="56" width="44" height="44" rx="8"/>
+<rect x="472" y="56" width="44" height="44" rx="8"/>
+<rect x="4" y="108" width="44" height="44" rx="8"/>
+<rect x="56" y="108" width="44" height="44" rx="8"/>
+<rect x="108" y="108" width="44" height="44" rx="8"/>
+<rect x="160" y="108" width="44" height="44" rx="8"/>
+<rect x="212" y="108" width="44" height="44" rx="8"/>
+<rect x="264" y="108" width="44" height="44" rx="8"/>
+<rect x="316" y="108" width="44" height="44" rx="8"/>
+<rect x="368" y="108" width="44" height="44" rx="8"/>
+<rect x="420" y="108" width="44" height="44" rx="8"/>
+<rect x="472" y="108" width="44" height="44" rx="8"/>
+<rect x="4" y="160" width="44" height="44" rx="8"/>
+<rect x="56" y="160" width="44" height="44" rx="8"/>
+<rect x="108" y="160" width="44" height="44" rx="8"/>
+<rect x="160" y="160" width="44" height="44" rx="8"/>
+<rect x="212" y="160" width="44" height="44" rx="8"/>
+<rect x="264" y="160" width="44" height="44" rx="8"/>
+<rect x="316" y="160" width="44" height="44" rx="8"/>
+<rect x="368" y="160" width="44" height="44" rx="8"/>
+<rect x="420" y="160" width="44" height="44" rx="8"/>
+<rect x="472" y="160" width="44" height="44" rx="8"/>
+<rect x="4" y="212" width="44" height="44" rx="8"/>
+<rect x="56" y="212" width="44" height="44" rx="8"/>
+<rect x="108" y="212" width="44" height="44" rx="8"/>
+<rect x="160" y="212" width="44" height="44" rx="8"/>
+<rect x="212" y="212" width="44" height="44" rx="8"/>
+<rect x="264" y="212" width="44" height="44" rx="8"/>
+<rect x="316" y="212" width="44" height="44" rx="8"/>
+<rect x="368" y="212" width="44" height="44" rx="8"/>
+<rect x="420" y="212" width="44" height="44" rx="8"/>
+<rect x="472" y="212" width="44" height="44" rx="8"/>
+<rect x="4" y="264" width="44" height="44" rx="8"/>
+<rect x="56" y="264" width="44" height="44" rx="8"/>
+<rect x="108" y="264" width="44" height="44" rx="8"/>
+<rect x="160" y="264" width="44" height="44" rx="8"/>
+<rect x="212" y="264" width="44" height="44" rx="8"/>
+<rect x="264" y="264" width="44" height="44" rx="8"/>
+<rect x="316" y="264" width="44" height="44" rx="8"/>
+<rect x="368" y="264" width="44" height="44" rx="8"/>
+<rect x="420" y="264" width="44" height="44" rx="8"/>
+<rect x="472" y="264" width="44" height="44" rx="8"/>
+<rect x="4" y="316" width="44" height="44" rx="8"/>
+<rect x="56" y="316" width="44" height="44" rx="8"/>
+<rect x="108" y="316" width="44" height="44" rx="8"/>
+<rect x="160" y="316" width="44" height="44" rx="8"/>
+<rect x="212" y="316" width="44" height="44" rx="8"/>
+<rect x="264" y="316" width="44" height="44" rx="8"/>
+<rect x="316" y="316" width="44" height="44" rx="8"/>
+<rect x="368" y="316" width="44" height="44" rx="8"/>
+<rect x="420" y="316" width="44" height="44" rx="8"/>
+<rect x="472" y="316" width="44" height="44" rx="8"/>
+<rect x="4" y="368" width="44" height="44" rx="8"/>
+<rect x="56" y="368" width="44" height="44" rx="8"/>
+<rect x="108" y="368" width="44" height="44" rx="8"/>
+<rect x="160" y="368" width="44" height="44" rx="8"/>
+<rect x="212" y="368" width="44" height="44" rx="8"/>
+<rect x="264" y="368" width="44" height="44" rx="8"/>
+<rect x="316" y="368" width="44" height="44" rx="8"/>
+<rect x="368" y="368" width="44" height="44" rx="8"/>
+<rect x="420" y="368" width="44" height="44" rx="8"/>
+<rect x="472" y="368" width="44" height="44" rx="8"/>
+<rect x="4" y="420" width="44" height="44" rx="8"/>
+<rect x="56" y="420" width="44" height="44" rx="8"/>
+<rect x="108" y="420" width="44" height="44" rx="8"/>
+<rect x="160" y="420" width="44" height="44" rx="8"/>
+<rect x="212" y="420" width="44" height="44" rx="8"/>
+<rect x="264" y="420" width="44" height="44" rx="8"/>
+<rect x="316" y="420" width="44" height="44" rx="8"/>
+<rect x="368" y="420" width="44" height="44" rx="8"/>
+<rect x="420" y="420" width="44" height="44" rx="8"/>
+<rect x="472" y="420" width="44" height="44" rx="8"/>
+<rect x="4" y="472" width="44" height="44" rx="8"/>
+<rect x="56" y="472" width="44" height="44" rx="8"/>
+<rect x="108" y="472" width="44" height="44" rx="8"/>
+<rect x="160" y="472" width="44" height="44" rx="8"/>
+<rect x="212" y="472" width="44" height="44" rx="8"/>
+<rect x="264" y="472" width="44" height="44" rx="8"/>
+<rect x="316" y="472" width="44" height="44" rx="8"/>
+<rect x="368" y="472" width="44" height="44" rx="8"/>
+<rect x="420" y="472" width="44" height="44" rx="8"/>
+<rect x="472" y="472" width="44" height="44" rx="8"/>
+</svg><p id="uW"></p></div>
+  </div>
+  <aside class="notes"><p>0:51–0:53. Park: "A child survival rate per 1000 births can be simply calculated by subtracting the Under-5 mortality rate from 1000. Dividing this figure by ten shows the percentage of those who survive to the age of 5 years." Park's Table 30 gives India 87.4 in 1990 and 96.7 in 2020, from under-5 rates of 126 and 33 (Table 29, international estimates); SRS 2023 gives 29, so 97.1. The 1990 and 2020 figures come from a different series from SRS, so compare within a series. Table 30 neighbours, 1990 to 2020: Sri Lanka 97.9 to 99.3; Bangladesh 85.6 to 97.1; Nepal 85.8 to 97.2; Pakistan 86.1 to 93.5.</p></aside>
+<div class="foot"><span class="src">Park 27e, Ch 9: Child survival index; Under-5 mortality, India 1990 and 2020 (Table 29); SRS Statistical Report 2023</span></div><div class="tab">Move the Slider</div></section>
+<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Infant and Child Mortality</b> · Quick Check</span><span class="pn"></span></div>
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="0"><p style="font-size:29px">A block records 2,000 live births and 50 infant deaths in a year; 38 of the deaths are in the first 28 days. The post-neonatal mortality rate is:</p>
+      <button class="opt">6 per 1000 live births</button>
+      <button class="opt">12 per 1000 live births</button>
+      <button class="opt">19 per 1000 live births</button>
+      <button class="opt">25 per 1000 live births</button>
+      <p class="fb" data-fb="(50 − 38) ÷ 2,000 × 1000 = 6. Same denominator as the neonatal and infant rates: live births."></p></div>
+    <div class="mcq" data-ans="2"><p style="font-size:29px">Which of these rates is not calculated per 1000 live births?</p>
+      <button class="opt">Neonatal mortality rate</button>
+      <button class="opt">Infant mortality rate</button>
+      <button class="opt">1–4 year mortality rate</button>
+      <button class="opt">Under-5 mortality rate</button>
+      <p class="fb" data-fb="The 1–4 year (child death) rate divides by the children aged 1–4 at mid-year, not by births."></p></div>
+  </div>
+  <aside class="notes"><p>0:53–0:56. The first question checks the shared denominator. The second catches the one rate with a population denominator; the stillbirth and perinatal rates, which include stillbirths in the denominator, would be fair follow-ups.</p></aside>
+<div class="foot"><span class="src">Teaching questions based on Park 27e, Ch 9</span></div><div class="tab">Tap an Option</div></section>
+<section class="slide " data-title="Take-Home"><div class="run"><span><b>Infant and Child Mortality</b> · Take-Home</span><span class="pn"></span></div>
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>Of 29 under-five deaths per 1000 live births (2023), about <b>19</b> come in the first month.</li>
+    <li>Know each rate by its <b>numerator, denominator and age span</b>. Stillbirth and perinatal rates include stillbirths in the denominator; the 1–4 year rate divides by children aged 1–4.</li>
+    <li><b>Endogenous</b> causes rule the first month and fall slowly; <b>exogenous</b> causes (diarrhoea, pneumonia, malnutrition) rule later.</li>
+    <li>Risk rises with mothers too young or too old, first and later births, short gaps, low birth weight, poverty and <b>no schooling</b>.</li>
+    <li>No single programme is enough: newborn care, breastfeeding, vaccines, ORS and zinc, pneumonia care, nutrition and <b>ASHA home visits</b>, towards NMR 12 and U5MR 25 by 2030.</li>
+  </ol>
+  <aside class="notes"><p>0:56–0:58. Ask each student to name one programme they will look for on their next field visit, and who runs it there.</p></aside>
+<div class="foot"><span class="src">Summary of this lecture</span></div></section>
+<section class="slide" data-title="References"><div class="run"><span><b>Infant and Child Mortality</b> · References</span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 9: Stillbirth rate; perinatal, neonatal, post-neonatal, infant, 1–4 year and under-5 mortality rates; causes of neonatal deaths in India (Fig. 15); factors affecting infant mortality; preventive and social measures; targets; child survival index (Tables 29 and 30). Chapter 7: Child health interventions under NHM (home-based newborn care, NSSK, home-based care for young child, IAPPD, IDCF, SAANS, nutritional rehabilitation centres, MAA).</li><li>Office of the Registrar General, India. <i>Sample Registration System Statistical Report 2023</i>. New Delhi: ORGI; 2025.</li><li>Press Information Bureau, Ministry of Health and Family Welfare. India witnesses a steady downward trend in maternal and child mortality towards achievement of SDG 2030 targets. New Delhi: PIB; 10 May 2025 (PRID 2128024).</li><li>Press Information Bureau, Ministry of Statistics and Programme Implementation. Release of publication <i>Children in India 2025</i>. New Delhi: PIB; 25 September 2025 (PRID 2171202).</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
+</div></div>
+<div id="notes" hidden></div>
+<div id="toc" hidden><ol id="tocList"></ol></div>
+<nav id="bar" aria-label="Slide controls">
+  <button id="bPrev" aria-label="Previous">&larr;</button><button id="bNext" aria-label="Next">&rarr;</button>
+  <span id="count"></span><div class="grow"><div id="prog"></div></div>
+  <span id="clock" title="Start or pause the 60-minute timer">00:00 / 60</span>
+  <button id="bToc" class="hide-sm" title="Contents (O)">Contents</button>
+  <button id="bNotes" class="hide-sm" title="Speaker notes (N)">Notes</button>
+  <button id="bFs" title="Full screen (F)">&#x26F6;</button>
+</nav>
+<script>window.POLL_URL="";</script>
+<script>/* CM Slides engine: navigation, steps, notes, contents, timer, and the shared widgets
+   (reveal cards, hotspots, MCQs, optional live-poll QR). Deck-specific widgets live in each deck. */
+(function(){
+  const stage=document.getElementById('stage'), vp=document.getElementById('viewport');
+  const slides=[...document.querySelectorAll('.slide')];
+  const N=slides.length; let cur=0;
+  slides.forEach((s,i)=>{const pn=s.querySelector('.pn'); if(pn) pn.textContent='Page '+String(i+1).padStart(2,'0');});
+
+  function fit(){const k=Math.min(vp.clientWidth/1600,vp.clientHeight/900);stage.style.transform='scale('+k+')';}
+  addEventListener('resize',fit); fit();
+
+  const frags=s=>[...s.querySelectorAll('.frag')];
+  function show(i,fromBack){
+    i=Math.max(0,Math.min(N-1,i));
+    slides[cur].classList.remove('active'); cur=i; const s=slides[cur]; s.classList.add('active');
+    frags(s).forEach(f=>f.classList.toggle('on',!!fromBack));
+    document.getElementById('count').textContent=(cur+1)+' / '+N;
+    document.getElementById('prog').style.width=((cur+1)/N*100)+'%';
+    const n=s.querySelector('aside.notes');
+    document.getElementById('notes').innerHTML='<h4>Page '+(cur+1)+' · '+(s.dataset.title||'')+'</h4>'+(n?n.innerHTML:'<p>No notes.</p>');
+    try{history.replaceState(null,'','#s'+(cur+1));}catch(e){}
+    s.dispatchEvent(new CustomEvent('slideshown'));
+  }
+  function next(){const h=frags(slides[cur]).find(f=>!f.classList.contains('on')); if(h){h.classList.add('on');return;} if(cur<N-1) show(cur+1);}
+  function prev(){const on=frags(slides[cur]).filter(f=>f.classList.contains('on')); if(on.length){on[on.length-1].classList.remove('on');return;} if(cur>0) show(cur-1,true);}
+  const fromHash=()=>{const m=/^#s(\d+)$/.exec(location.hash);return m?+m[1]-1:0;};
+  addEventListener('hashchange',()=>{const i=fromHash(); if(i!==cur) show(i,false);});
+
+  const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
+  black.addEventListener('click',()=>black.hidden=true);
+  addEventListener('keydown',e=>{
+    if(e.target.matches('input,textarea,select')) return;
+    const k=e.key;
+    if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
+    else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
+    else if(k==='Home') show(0); else if(k==='End') show(N-1);
+    else if(k==='n'||k==='N') toggle('notes');
+    else if(k==='o'||k==='O') toggle('toc');
+    else if(k==='f'||k==='F') fs();
+    else if(k==='b'||k==='B'||k==='.') black.hidden=!black.hidden;
+    else if(k==='Escape'){document.getElementById('toc').hidden=true;black.hidden=true;}
+  });
+  document.getElementById('bNext').onclick=next; document.getElementById('bPrev').onclick=prev;
+  let sx=null; vp.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+  vp.addEventListener('touchend',e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>60)(dx<0?next:prev)();sx=null;});
+  function toggle(id){const n=document.getElementById(id);n.hidden=!n.hidden;}
+  document.getElementById('bNotes').onclick=()=>toggle('notes'); document.getElementById('bToc').onclick=()=>toggle('toc');
+  const tl=document.getElementById('tocList');
+  slides.forEach((s,i)=>{const li=document.createElement('li');const b=document.createElement('button');b.textContent=(i+1)+'. '+(s.dataset.title||'');b.onclick=()=>{show(i);toggle('toc');};li.appendChild(b);tl.appendChild(li);});
+  function fs(){try{if(!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{});else document.exitFullscreen();}catch(e){}}
+  document.getElementById('bFs').onclick=fs;
+
+  let t0=null,acc=0,tick=null;const ck=document.getElementById('clock');
+  const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0');
+  ck.onclick=()=>{if(tick){acc+=(Date.now()-t0)/1000;clearInterval(tick);tick=null;}else{t0=Date.now();tick=setInterval(()=>{const s=acc+(Date.now()-t0)/1000;ck.textContent=fmt(s)+' / 60';ck.style.color=s>3600?'#E9B98D':'';},500);}};
+
+  /* shared widgets */
+  document.querySelectorAll('.reveal,.hot').forEach(b=>b.addEventListener('click',()=>b.classList.toggle('open')));
+  document.querySelectorAll('.mcq').forEach(q=>{
+    const ans=+q.dataset.ans, fb=q.querySelector('.fb');
+    q.querySelectorAll('.opt').forEach((o,i)=>o.addEventListener('click',()=>{
+      if(q.querySelector('.right')) return;
+      if(i===ans){o.classList.add('right'); if(fb) fb.textContent=fb.dataset.fb||'';}
+      else o.classList.add('wrong');
+    }));
+  });
+
+  /* optional live poll: set window.POLL_URL in the deck */
+  const POLL=window.POLL_URL||'';
+  if(POLL){document.querySelectorAll('[data-poll]').forEach(p=>p.classList.add('on'));
+    const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';
+    s.onload=()=>document.querySelectorAll('[data-poll] .qr').forEach(q=>new QRCode(q,{text:POLL,width:120,height:120}));
+    s.onerror=()=>document.querySelectorAll('[data-poll] .qr').forEach(q=>{q.textContent=POLL;q.style.fontSize='11px';q.style.wordBreak='break-all';});
+    document.head.appendChild(s);}
+
+  window.Deck={show,next,prev,slides};
+  show(fromHash());
+})();
+</script>
+<script>(function(){
+(function(){const $=i=>document.getElementById(i);
+const pick=(box,sel)=>box.querySelectorAll(sel);
+/* opening */
+pick($('oq'),'.opt').forEach(o=>o.addEventListener('click',()=>$('kd').classList.add('done')));
+/* seven rates */
+const LR=[
+['Stillbirth',40,330,'Foetal deaths weighing over 1000 g at birth, in a year','Live births + stillbirths weighing over 1000 g, same year','3','per 1000 total births, India 2020 (rural 4, urban 3)','"In India, stillbirths are seldom registered." The world figure for 2019 was 14.'],
+['Perinatal',40,520,'Late foetal deaths (28 weeks and more) + early neonatal deaths (first week), in a year','Live births + late foetal deaths, same year','18','per 1000 live births and stillbirths, India 2020 (rural 21, urban 12)','Where stillbirths are poorly recorded, WHO divides by live births alone.'],
+['Neonatal',330,710,'Deaths of children under 28 days of age, in a year','Total live births, same year','19','per 1000 live births, India 2023 (rural 21, urban 13)','Shows how hard endogenous factors, such as low birth weight and birth injuries, hit the newborn.'],
+['Post-Neonatal',710,1040,'Deaths between 28 days and one year of age, in a year','Total live births, same year','6','per 1000 live births, India 2023 (infant minus neonatal)','Dominated by exogenous factors: diarrhoea, respiratory infections, malnutrition.'],
+['Infant',330,1040,'Deaths of children less than 1 year of age, in a year','Live births, same year','25','per 1000 live births, India 2023 (boys 26, girls 25)','Infant = neonatal + post-neonatal.'],
+['1–4 Year',1040,1460,'Deaths of children aged 1–4 years, in a year','Children aged 1–4 years at the middle of the year','50%','of these deaths fall in the second year of life (developing countries)','The odd one out: it divides by children aged 1–4, not by births. It is "a more refined indicator of the social situation in a country than infant mortality rate."'],
+['Under-5',330,1460,'Deaths of children under 5 years of age, in a year','Live births, same year','29','per 1000 live births, India 2023 (rural 33, urban 20)','Strictly, the probability of dying between birth and exactly 5 years.']];
+const rb=[...pick($('rb'),'button')];
+function LD(i){const r=LR[i];rb.forEach((b,k)=>b.classList.toggle('on',k===i));$('lbR').setAttribute('x',r[1]);$('lbR').setAttribute('width',r[2]-r[1]);$('lbT').setAttribute('x',(r[1]+r[2])/2);$('lbT').textContent=r[0];
+$('lnN').textContent=r[3];$('lnD').textContent=r[4];$('lnV').textContent=r[5];$('lnL').textContent=r[6];$('lnX').textContent=r[7];}
+rb.forEach((b,k)=>b.addEventListener('click',e=>{e.stopPropagation();LD(k);}));LD(2);
+/* sums */
+const cs=['cLB','cSB','cE1','cE2','cPN'],nf=x=>x.toLocaleString('en-IN');
+function CS(){const [lb,sb,e1,e2,pn]=cs.map(i=>+$(i).value),tb=lb+sb;cs.forEach(i=>$(i+'v').textContent=nf(+$(i).value));
+const R=[['Stillbirth',sb+' ÷ '+nf(tb),sb/tb],['Perinatal','('+sb+' + '+e1+') ÷ '+nf(tb),(sb+e1)/tb],['Neonatal','('+e1+' + '+e2+') ÷ '+nf(lb),(e1+e2)/lb],['Post-neonatal',pn+' ÷ '+nf(lb),pn/lb],['Infant','('+e1+' + '+e2+' + '+pn+') ÷ '+nf(lb),(e1+e2+pn)/lb]];
+$('cOut').innerHTML=R.map(r=>'<div><b>'+r[0]+'</b><code>'+r[1]+' × 1000</code><span>'+(r[2]*1000).toFixed(1)+'</span></div>').join('');}
+cs.forEach(i=>$(i).addEventListener('input',CS));CS();
+/* first month or later */
+const ep=$('ePool');pick(ep,'.tst').forEach(c=>c.addEventListener('click',e=>{e.stopPropagation();if(c.parentNode!==ep)return;c.classList.add(c.dataset.d);$(c.dataset.d==='e'?'eE':'eX').appendChild(c);}));
+/* century */
+const CP=[[96.0,84.7],[281.2,200.6],[313.8,223.8],[455.0,332.0],[530.0,339.7],[680.0,356.7],[705.0,358.3],[730.0,359.8],[755.0,361.4]],CV=[204,129,114,44,39,28,27,26,25],CY=['1911–15','1970','1980','2011','2014','2020','2021','2022','2023'];
+function CT(){const i=+$('yS').value,p=CP[i];$('ySv').textContent=CY[i];$('yN').textContent=CV[i];$('yO').innerHTML='About <b>1 in '+Math.round(1000/CV[i])+'</b> babies died before age one.';
+$('cM').setAttribute('cx',p[0]);$('cM').setAttribute('cy',p[1]);$('cG').setAttribute('x1',p[0]);$('cG').setAttribute('x2',p[0]);$('cG').setAttribute('y1',p[1]);}
+$('yS').addEventListener('input',CT);CT();
+/* then and now */
+const Y2=[[45,39,26],[31,27,19],[29,25,19]],FL=['down 36%','down 36%','down 27%'],XD=v=>330+v*20;
+function TN(y){pick($('yr2'),'button').forEach(b=>b.classList.toggle('on',+b.dataset.y===y));['U','I','N'].forEach((k,j)=>{const v=Y2[y][j];$('d'+k).setAttribute('cx',XD(v));$('t'+k).setAttribute('x',XD(v));$('t'+k).textContent=v;$('f'+k).textContent=y===2?FL[j]:'';});
+const s=Math.round(Y2[y][2]/Y2[y][0]*100);$('shF').style.width=s+'%';$('shV').textContent=s+'%';}
+pick($('yr2'),'button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();TN(+b.dataset.y);}));TN(0);
+/* states */
+const SG=[{t:25,m:35,l:'SDG 2030: 25',i:31,d:[['Kerala',8],['Delhi',14],['Tamil Nadu',14],['Jammu &amp; Kashmir',16],['Maharashtra',16],['West Bengal',20],['Karnataka',21],['Punjab',22],['Telangana',22],['Himachal Pradesh',23],['Andhra Pradesh',24],['Gujarat',24]]},
+{t:12,m:20,l:'SDG 2030: 12',i:19,d:[['Kerala',4],['Delhi',8],['Tamil Nadu',9],['Maharashtra',11],['Jammu &amp; Kashmir',12],['Himachal Pradesh',12]]}];
+function SD(s){const S=SG[s],rows=S.d.concat([['India',S.i]]),X=v=>330+v/S.m*1000;let h='';
+rows.forEach((r,k)=>{const ind=k===rows.length-1,y=46+k*36+(ind?16:0);
+h+='<text x="310" y="'+(y+21)+'" text-anchor="end" font-family="IBM Plex Sans" font-size="23" font-weight="'+(ind?700:400)+'" fill="#15201B">'+r[0]+'</text><rect x="330" y="'+(y+2)+'" width="'+(r[1]/S.m*1000).toFixed(1)+'" height="26" rx="4" fill="'+(ind?'#BE651F':'#0C5E4E')+'"/><text x="'+(X(r[1])+10).toFixed(1)+'" y="'+(y+22)+'" font-family="IBM Plex Mono" font-size="20" fill="#15201B">'+r[1]+'</text>';});
+const tx=X(S.t).toFixed(1),yb=46+rows.length*36+16;
+h+='<line x1="'+tx+'" y1="30" x2="'+tx+'" y2="'+yb+'" stroke="#BE651F" stroke-width="3" stroke-dasharray="9 7"/><text x="'+(+tx+10)+'" y="26" font-family="IBM Plex Sans" font-weight="600" font-size="22" fill="#BE651F">'+S.l+'</text>';
+$('sg').innerHTML=h;pick($('sgT'),'button').forEach(b=>b.classList.toggle('on',+b.dataset.s===s));}
+pick($('sgT'),'button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();SD(+b.dataset.s);}));SD(0);
+/* rank the causes */
+const rbt=[...pick($('rk'),'button')];let rn=0;
+rbt.forEach(b=>b.prepend(document.createElement('i')));
+const ord=rbt.slice().sort((a,b)=>b.dataset.v-a.dataset.v);
+function RK(){let ok=0;rbt.forEach(b=>{const t=ord.indexOf(b)+1,g=+b.dataset.g;b.classList.add(t===g?'ok':'no');if(t===g)ok++;});
+$('rkS').innerHTML='<b>'+ok+' of 6</b> in the right place. True order on the right.';
+$('rkB').innerHTML=ord.map(b=>'<div><span>'+b.dataset.n+'</span><div class="br" style="width:'+(b.dataset.v/48.1*100).toFixed(1)+'%"></div><b>'+(+b.dataset.v).toFixed(1)+'%</b></div>').join('')+'<div class="ot"><span>All other causes</span><div class="br" style="width:'+(14.4/48.1*100).toFixed(1)+'%"></div><b>14.4%</b></div>';}
+rbt.forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();if(b.dataset.g||rn>=6)return;rn++;b.dataset.g=rn;b.classList.add('pk');b.querySelector('i').textContent=rn;if(rn===6)RK();}));
+$('rkR').addEventListener('click',e=>{e.stopPropagation();rn=0;rbt.forEach(b=>{delete b.dataset.g;b.classList.remove('pk','ok','no');b.querySelector('i').textContent='';});$('rkS').textContent='';$('rkB').innerHTML='<p class="small">The bars appear after your sixth tap.</p>';});
+/* build a baby */
+const st={age:1,ord:2,gap:2,bw:1,mb:1,ed:1},bk=$('bk');
+function BK(){pick(bk,'.tg').forEach(g=>pick(g,'button').forEach(b=>b.classList.toggle('on',+b.dataset.v===st[g.dataset.g])));
+bk.querySelector('[data-g="gap"]').parentNode.classList.toggle('off',st.ord===1);
+const F=[];
+if(st.age===0)F.push('Mother under 19: higher infant mortality; very young mothers also tend to be poorer and less educated.');
+if(st.age===2)F.push('Mother over 30: infant mortality rises again.');
+if(st.ord===1)F.push('First birth: the highest infant mortality of any birth order.');
+if(st.ord===4)F.push('Fourth birth: the risk escalates after the third.');
+if(st.ord===5)F.push('Fifth or later: worse than the third; deaths from nutritional deficiency are 3–4 times higher, mostly after the first month.');
+if(st.ord>1&&st.gap===1)F.push('A one-year gap: the highest infant mortality in the Khanna study; the older child is also weaned too early.');
+if(st.bw===0)F.push('Under 2.5 kg: low birth weight is a major determinant of infant and perinatal deaths.');
+if(st.bw===2)F.push('Over 4 kg: high birth weight also carries special risk.');
+if(st.mb===2)F.push('Twins: greater risk, largely because more of them are born small.');
+if(st.ed===0)F.push('Mother with no schooling: newborn mortality nearly twice that for mothers with secondary schooling or more.');
+$('bkN').textContent=F.length;
+$('bkL').innerHTML=F.length?F.map(f=>'<li>'+f+'</li>').join(''):'<li class="ok">No flag from these six. Poverty, feeding, sanitation and care at birth still count.</li>';}
+pick(bk,'.tg').forEach(g=>pick(g,'button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();st[g.dataset.g]=+b.dataset.v;BK();})));BK();
+/* killers and counters */
+const KP=['<b>48% of newborn deaths in India (2017).</b> Steroids before a preterm birth; warmth, breast milk and facility care after it.',
+'<b>13% of newborn deaths, with birth trauma.</b> A person trained in resuscitation at every delivery point.',
+'<b>Infections lead newborn deaths after the first week.</b> Find sick babies at home early; treat, or give the first dose and refer.',
+'<b>12% of newborn deaths, and a leading killer after the first month.</b> Awareness, early care-seeking, vaccines, breastfeeding.',
+'<b>A leading killer after the first month.</b> ORS and zinc, safe water, breastfeeding, vaccines.',
+'<b>Makes pneumonia and diarrhoea deadlier.</b> Feeding advice, growth checks, and facility care for severe acute malnutrition.'];
+const kb=[...pick($('kk'),'button')],kt=[...$('kt').children];
+function KK(k){kb.forEach((b,j)=>b.classList.toggle('on',j===k));kt.forEach(t=>t.classList.toggle('on',t.dataset.k.split(' ').includes(String(k))));$('kP').innerHTML=KP[k];}
+kb.forEach((b,j)=>b.addEventListener('click',e=>{e.stopPropagation();KK(j);}));KK(0);
+/* home visits */
+const NB='Newborn care at home: essential care for every baby, special care for preterm and low-birth-weight babies, illness spotted early and referred.';
+const VI=[['Day 1','Only after a home birth. '+NB],['Day 3','The first visit after a facility birth. '+NB],['Day 7',NB+' After a caesarean, visits start here.'],['Day 14',NB],['Day 21',NB],['Day 28',NB],['Day 42','The last newborn visit, at six weeks. '+NB],
+['3 months','With the anganwadi worker: exclusive breastfeeding to six months, vaccines on time, early childhood development.'],['6 months','Complementary feeding begins after six months; breastfeeding continues.'],['9 months','Feeding, prevention of pneumonia and diarrhoea (ORS in the kit), vaccines on time.'],['12 months','Breastfeeding into the second year with enough complementary food; IFA syrup in the kit.'],['15 months','The fifth visit: Rs 50 a visit, Rs 250 in all. Low-birth-weight babies and SNCU and NRC discharges follow this schedule too.']];
+const vd=[...document.querySelectorAll('#vsv .vd')];
+function VS(){const i=+$('vS').value;vd.forEach((d,k)=>{d.setAttribute('fill',k===i?'#BE651F':(k<i?'#15201B':'#fff'));d.setAttribute('stroke',k===i?'#BE651F':'#15201B');d.setAttribute('r',k===i?19:15);});$('vSv').textContent=VI[i][0];$('vT').innerHTML='<b>'+VI[i][0]+'.</b> '+VI[i][1];}
+$('vS').addEventListener('input',VS);VS();
+/* child survival index */
+const wr=[...document.querySelectorAll('#wf rect')];
+function US(){const u=+$('uS').value,c=(1000-u)/10,d=Math.round(u/10);$('uSv').textContent=u+' per 1000';$('uF').textContent='(1000 − '+u+') ÷ 10 = '+c.toFixed(1);$('uN').textContent=c.toFixed(1)+'%';
+wr.forEach((r,k)=>r.classList.toggle('d',k>=100-d));$('uW').innerHTML='<b>'+d+' of 100</b> children die before age five.';pick($('uP'),'button').forEach(b=>b.classList.toggle('on',+b.dataset.u===u));}
+$('uS').addEventListener('input',US);pick($('uP'),'button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('uS').value=b.dataset.u;US();}));US();
+})();
+})();</script>
+</body>
+</html>

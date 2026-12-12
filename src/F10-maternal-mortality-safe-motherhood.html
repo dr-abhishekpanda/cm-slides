@@ -1,0 +1,419 @@
+<!--meta
+{"short":"Maternal Mortality and Safe Motherhood","part":"Demography, Family Planning and RMNCH+A","title":"Maternal Mortality and <em>Safe Motherhood</em>","sub":"Who Counts as a Maternal Death; MMR, MMRate and Lifetime Risk; India and Its States; Causes and the Three Delays; Emergency Obstetric Care; Maternal Death Surveillance",
+"codes":["CM 10.4"],
+"desc":"One-hour interactive lecture on maternal mortality and safe motherhood: classifying deaths as direct, indirect, late or not maternal; the WHO definition, phrase by phrase; MMR, MMRate and lifetime risk with a fertility calculator; how maternal deaths are counted; state MMRs from SRS 2019–21 to 2021–23; global and Indian causes; when mothers die; the social roots and the three delays; emergency obstetric care signal functions; matching each cause to its counter; maternal death surveillance and response; and India's safe motherhood initiatives.",
+"notes":"60-minute plan: is this a maternal death 4 min, definition 3, four measures 5, counting 3, India's trend 3, states 4, causes 4, when mothers die 3, behind each death 3, three delays 5, emergency obstetric care 5, cause and counter 4, MDSR 5, milestones 2, quick check 3, take-home 4.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M280 470 C150 380 90 300 90 220 C90 150 140 104 200 104 C238 104 266 124 280 152 C294 124 322 104 360 104 C420 104 470 150 470 220 C470 300 410 380 280 470 Z' fill='none' stroke='#0C5E4E' stroke-width='18' stroke-linejoin='round'/><path d='M150 250 H226 L250 196 L284 314 L312 228 L330 250 H410' fill='none' stroke='#BE651F' stroke-width='14' stroke-linecap='round' stroke-linejoin='round'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 9: Indicators of MCH care (maternal mortality: definitions, measurement, causes, social correlates, preventive measures; three delays); Chapter 7: Health Programmes in India (maternal health initiatives; care during labour and childbirth).",
+"Office of the Registrar General, India. Sample Registration System: <i>Special Bulletins on Maternal Mortality in India</i>, 2019–21 to 2021–23. State-wise MMR as tabled in Lok Sabha, Unstarred Question 3474, 13 March 2026 (Press Information Bureau, Release ID 2239637).",
+"WHO, UNICEF, UNFPA, World Bank Group and UNDESA/Population Division. <i>Trends in Maternal Mortality 2000 to 2023</i>. Geneva: WHO; 2025.",
+"Cresswell JA, Alexander M, Chong MYC, et al. Global and regional causes of maternal deaths 2009–20: a WHO systematic analysis. <i>Lancet Glob Health</i> 2025;13(4):e626–e634.",
+"Ministry of Health and Family Welfare. <i>Guidelines for Maternal Death Surveillance and Response</i>. New Delhi: Government of India; 2017.",
+"WHO, UNFPA, UNICEF and AMDD. <i>Monitoring Emergency Obstetric Care: A Handbook</i>. Geneva: WHO; 2009.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 10."]}
+-->
+
+<style>
+.na{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.na button{font:inherit;font-size:25px;text-align:left;padding:16px 18px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;min-height:170px;line-height:1.25}
+.na button i{display:block;font-style:normal;font-weight:600;font-size:21px;margin-top:10px;visibility:hidden}
+.na button.on i{visibility:visible}
+.na button.on.y{border-color:var(--amber);background:var(--amber-tint)}
+.na button.on.y i{color:#8A4614}
+.na button.on.l{border-color:var(--teal);background:var(--teal-tint)}
+.na button.on.l i{color:var(--teal)}
+.na button.on.n{border-color:#A7B1AB;background:#ECEEEA}
+.na button.on.n i{color:#4B5A52}
+.df .reveal{min-height:150px;padding:18px 20px;gap:8px}
+.df .reveal .q{font-size:27px}
+.df .reveal.open .a b{font-size:23px}
+.mx{display:grid;grid-template-columns:220px 1fr;gap:12px 18px;font-size:23px;align-items:baseline}
+.mx b{color:var(--teal);font-size:25px}
+.ms .reveal{min-height:150px;padding:18px 20px;gap:8px}
+.ms .reveal .q{font-size:27px}
+.ms .reveal.open .a b{font-size:22px}
+.tg{display:flex;gap:10px;flex-wrap:wrap}
+.tg button{font:inherit;font-size:23px;font-weight:600;padding:10px 18px;border-radius:999px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer}
+.tg button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.sb{display:grid;grid-template-columns:190px 1fr 56px;gap:8px 12px;align-items:center;font-size:22px}
+.sb .tr{height:28px;border-radius:6px;background:linear-gradient(to right,transparent calc(35% - 1.5px),#BE651F calc(35% - 1.5px),#BE651F calc(35% + 1.5px),transparent calc(35% + 1.5px)),#E8ECE7;position:relative;overflow:hidden}
+.sb .tr div{height:100%;border-radius:6px;background:var(--teal);transition:width .5s;opacity:.88}
+.sb .v{font-family:var(--font-mono);font-size:21px;color:var(--ink);text-align:right}
+.sb .in{font-weight:700;color:var(--amber)}
+.sb .in + .tr div{background:var(--amber)}
+.cb{display:grid;grid-template-columns:300px 1fr 70px;gap:12px 16px;align-items:center;font-size:24px}
+.cb .bar{height:40px;border-radius:8px;background:var(--teal);transition:width .5s}
+.cb .bar.h{background:var(--amber)}
+.cb .v{font-family:var(--font-mono);font-size:24px}
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.dl .col{border:2px dashed var(--teal-tint);border-radius:14px;padding:14px;min-height:300px;display:flex;flex-wrap:wrap;gap:8px;align-content:flex-start}
+.dl .col h3{width:100%;font-size:31px;margin:0 0 4px;color:var(--teal)}
+.dl .col h3 span{display:block;font-family:var(--font-body);font-size:21px;color:var(--ink-soft);font-weight:400}
+.pool{display:flex;flex-wrap:wrap;gap:8px;min-height:60px}
+.tst{font:inherit;font-size:22px;font-weight:600;padding:8px 16px;border-radius:999px;border:2px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer}
+.tst.d1{background:#BE651F;border-color:#BE651F;color:#fff}
+.tst.d2{background:#0C5E4E;color:#fff}
+.tst.d3{background:#15201B;border-color:#15201B;color:#fff}
+.sf{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sf button{font:inherit;font-size:23px;text-align:left;padding:11px 16px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--ink);cursor:pointer;display:flex;gap:12px;align-items:center;line-height:1.2}
+.sf button::before{content:"";flex:0 0 26px;height:26px;border-radius:7px;border:2px solid var(--teal);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff;font-size:18px}
+.sf button.on{background:var(--teal-tint);border-color:var(--teal)}
+.sf button.on::before{content:"✓";background:var(--teal)}
+.sf button.c{border-style:dashed}
+.flag{font-size:24px;margin:6px 0;padding:12px 16px;border-radius:10px;background:#fff;border-left:6px solid var(--teal)}
+.flag.w{border-left-color:var(--amber);background:var(--amber-tint)}
+.cc .reveal{min-height:196px;padding:18px 20px;gap:8px}
+.cc .reveal .q{font-size:28px}
+.cc .reveal.open .a b{font-size:22px}
+.stp{display:flex;gap:8px}
+.stp button{flex:1;font:inherit;font-size:21px;font-weight:600;padding:12px 6px;border-radius:12px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer;line-height:1.2}
+.stp button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.stp button.f{border-color:var(--amber-tint);color:#8A4614}
+.stp button.f.on{background:var(--amber);border-color:var(--amber);color:#fff}
+.yr{display:flex;flex-direction:column;gap:7px}
+.yr button{font:inherit;font-family:var(--font-body);font-size:24px;font-weight:600;text-align:left;padding:8px 18px;border-radius:10px;border:2px solid var(--teal-tint);background:#fff;color:var(--teal);cursor:pointer}
+.yr button.on{background:var(--teal);border-color:var(--teal);color:#fff}
+.tw .reveal{min-height:112px;padding:14px 20px;gap:6px}
+.tw .reveal .q{font-size:26px}
+.tw .reveal.open .a b{font-size:22px}
+#mf .nd rect{fill:#fff;stroke:#BFD8D0;stroke-width:2.5}
+#mf .nd text{font-family:var(--font-body);font-size:27px;font-weight:600;fill:#0C5E4E;text-anchor:middle}
+#mf .nd text.s{font-size:22px;font-weight:400;fill:#4B5A52}
+#mf .nd.on rect{fill:#0C5E4E;stroke:#0C5E4E}
+#mf .nd.on text{fill:#fff}
+#mf .nd.f rect{stroke:#E9C9AE}
+#mf .nd.f.on rect{fill:#BE651F;stroke:#BE651F}
+.yrn{font-family:var(--font-display);font-size:92px;line-height:1;color:var(--teal);margin-bottom:14px}
+.bd .reveal{min-height:132px;padding:16px 20px;gap:8px}
+.bd .reveal .q{font-size:27px}
+.bd .reveal.open .a b{font-size:22px}
+</style>
+
+<section data-title="Is This a Maternal Death?" data-run="Opening Case" data-tab="Tap Each Death" data-src="Park 27e, Ch 9: Maternal mortality (WHO definitions of maternal, direct, indirect, late maternal and pregnancy-related deaths)">
+  <h2 class="xs">Eight Deaths. <em>Which Are Maternal?</em></h2>
+  <div class="na" id="mc">
+    <button class="y">Bleeds heavily 2 hours after delivery<i>Maternal: direct</i></button>
+    <button class="y">Fits at 34 weeks; dies of eclampsia<i>Maternal: direct</i></button>
+    <button class="y">Rheumatic heart disease; heart failure at 30 weeks<i>Maternal: indirect</i></button>
+    <button class="n">Killed in a road accident at 20 weeks<i>Not maternal: accidental</i></button>
+    <button class="y">Sepsis after an unsafe abortion at 10 weeks<i>Maternal: direct</i></button>
+    <button class="l">Cardiomyopathy 3 months after delivery<i>Late maternal death</i></button>
+    <button class="y">Severe anaemia and malaria at 28 weeks<i>Maternal: indirect</i></button>
+    <button class="n">Snakebite 10 days after delivery<i>Not maternal: coincidental</i></button>
+  </div>
+  <p class="small mt20 frag">Amber: maternal deaths. Teal: late maternal. Grey: not maternal, but still counted as pregnancy-related deaths.</p>
+  <aside class="notes"><p>0:00–0:04. Let the class vote on each death before tapping. Direct obstetric deaths, in Park's words, result "from obstetric complications of the pregnant state (pregnancy, labour and puerperium), from interventions, omissions, incorrect treatment, or from a chain of events resulting from any of the above." Indirect deaths result "from previous existing disease or disease that developed during pregnancy and which was not due to direct obstetric causes, but which was aggravated by physiological effects of pregnancy." A late maternal death is "the death of a woman from direct or indirect obstetric causes, after more than 42 days but less than one year after termination of pregnancy." A pregnancy-related death counts any death while pregnant or within 42 days, "irrespective of the cause of death (obstetric and non-obstetric)", so the accident and the snakebite count there.</p></aside>
+</section>
+
+<section data-title="The Definition" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Maternal mortality ratio (WHO definition of maternal death)">
+  <h2 class="xs">The Definition, <em>Phrase by Phrase</em></h2>
+  <blockquote class="clip sm" style="padding:30px 44px 28px"><p style="font-size:28px;margin:0">A maternal death is "the death of a woman while pregnant or within 42 days of termination of pregnancy, irrespective of the duration and site of pregnancy, from any cause related to or aggravated by the pregnancy or its management but not from unintentional or incidental causes."</p></blockquote>
+  <div class="cols c4 g20 mt30 df">
+    <button class="reveal"><span class="q">"Within 42 days"</span><span class="a"><b>From 42 days to a year after: a late maternal death</b></span></button>
+    <button class="reveal"><span class="q">"Duration and site"</span><span class="a"><b>Ectopic, molar and early abortion deaths all count</b></span></button>
+    <button class="reveal"><span class="q">"Related to or aggravated by"</span><span class="a"><b>Direct and indirect deaths</b></span></button>
+    <button class="reveal"><span class="q">"Not unintentional or incidental"</span><span class="a"><b>Accidents and incidental deaths are left out</b></span></button>
+  </div>
+  <aside class="notes"><p>0:04–0:07. This is the WHO (ICD-10) definition as Park gives it. Each phrase settles a common argument: the 42-day limit; the inclusion of ectopic pregnancy and abortion whatever the duration; the split into direct and indirect deaths; and the exclusion of accidental and incidental causes. Park notes that "The maternal mortality rate, the direct obstetric rate and the indirect obstetric rate are fine measures of the quality of maternity services."</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: Counting Maternal Deaths">
+  <div class="big-n">1</div>
+  <h2>Counting<br><em>Maternal Deaths</em></h2>
+  <p>Four measures, six methods, and where India and its states stand.</p>
+  <aside class="notes"><p>0:07.</p></aside>
+</section>
+
+<section data-title="Four Measures" data-tab="Move the Sliders" data-src="Park 27e, Ch 9: MMR, MMRate, lifetime risk and PM; SRS method for lifetime risk (35 × MMRate)">
+  <h2 class="xs">One Count of Deaths, <em>Four Measures</em></h2>
+  <div class="cols c55 g28 top">
+    <div class="mx">
+      <b>MMR</b><span>Maternal deaths per 100,000 <b style="font-size:23px;color:var(--ink)">live births</b>: the risk per birth</span>
+      <b>MMRate</b><span>Maternal deaths per 100,000 <b style="font-size:23px;color:var(--ink)">women aged 15–49</b>: also reflects fertility</span>
+      <b>Lifetime risk</b><span>The chance that a girl of 15 will one day die of a maternal cause</span>
+      <b>PM</b><span>Maternal deaths as a share of all deaths of women aged 15–49</span>
+    </div>
+    <div>
+      <div class="ctl"><label for="qM">MMR <b id="qMv"></b></label><input type="range" id="qM" min="10" max="400" step="2" value="88"></div>
+      <div class="ctl"><label for="qG">Births per 1000 women aged 15–49 <b id="qGv"></b></label><input type="range" id="qG" min="30" max="200" step="1" value="70"></div>
+      <div class="cols c2 g20 mt10">
+        <div class="stat"><div class="n" id="qR"></div><div class="l">MMRate, per 100,000<br>women aged 15–49</div></div>
+        <div class="stat"><div class="n" id="qL" style="font-size:64px"></div><div class="l">Lifetime risk</div></div>
+      </div>
+    </div>
+  </div>
+  <p class="small mt20 frag">Same MMR, half the births: the MMRate and the lifetime risk halve too. Family planning saves mothers.</p>
+  <aside class="notes"><p>0:07–0:12. Park: MMR "quantifies the risk of maternal death relative to the number of live births"; the MMRate "captures both the risk of maternal death per pregnancy or per birth ... and the level of fertility in the population". Lifetime risk is "the probability that a 15 year-old girl (in the year of the estimate) will eventually die from a maternal cause". The calculator uses MMRate = MMR × births per woman-year, and lifetime risk ≈ 35 × MMRate, the reproductive span used by SRS (2018–20: MMRate 6.0 and lifetime risk 0.21% for India). The births slider is illustrative; it is not a current SRS figure. Note the denominator: MMR is not a true rate because live births are not the population at risk.</p></aside>
+</section>
+
+<section data-title="How Deaths Are Counted" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Approaches for measuring maternal mortality; SRS (RHIME)">
+  <h2 class="xs">How Are Maternal Deaths <em>Found</em>?</h2>
+  <div class="cols c3 g20 ms">
+    <button class="reveal"><span class="q">Civil registration</span><span class="a"><b>Routine registration of births and deaths: the ideal source</b></span></button>
+    <button class="reveal"><span class="q">Household survey</span><span class="a"><b>Where registration is incomplete</b></span></button>
+    <button class="reveal"><span class="q">Sisterhood method</span><span class="a"><b>Ask adults about the survival of all their adult sisters</b></span></button>
+    <button class="reveal"><span class="q">RAMOS</span><span class="a"><b>Investigate every death of a woman aged 15–49 in an area</b></span></button>
+    <button class="reveal"><span class="q">Verbal autopsy</span><span class="a"><b>Cause from interviews with family, where no doctor certified it</b></span></button>
+    <button class="reveal"><span class="q">Census</span><span class="a"><b>A few added questions; no sampling error</b></span></button>
+  </div>
+  <p class="small mt20 frag">India's figures come from the Sample Registration System, which reviews every death in its sample households by verbal autopsy with medical evaluation (RHIME).</p>
+  <aside class="notes"><p>0:12–0:15. Park lists these six approaches for countries without complete civil registration. RAMOS stands for reproductive-age mortality studies. Since 2000, SRS has used RHIME, "Representative, Re-sampled, Routine Household Interview of Mortality with Medical Evaluation", which Park calls "an enhanced form of 'verbal autopsy'". Ask: which method would you use in a district where half the deaths are never registered? Globally, the UN inter-agency estimate for 2023 is an MMR of 197 per 100,000 live births, about 260,000 deaths; sub-Saharan Africa accounts for 70% of them.</p></aside>
+</section>
+
+<section data-title="India's Fall" data-tab="Tap to Reveal" data-src="SRS Special Bulletins on Maternal Mortality, 2011–13 to 2021–23; Park 27e, Ch 9: MMR in India">
+  <h2 class="xs">India's MMR: <em>Nearly Halved in a Decade</em></h2>
+  <svg viewBox="0 0 1400 450" style="width:100%;height:auto" aria-label="India's maternal mortality ratio by SRS period: 167 in 2011–13, 130, 122, 113, 103, 97, 93, 88 and 88 in 2021–23">
+    <g font-family="IBM Plex Mono" font-size="18" fill="#5B6B63">
+      <text x="110" y="20">Per 100,000 live births</text>
+      <line x1="110" y1="400" x2="1385" y2="400" stroke="#15201B" stroke-width="2"/>
+      <line x1="110" y1="297.2" x2="1385" y2="297.2" stroke="#DDE3DE"/><text x="98" y="303" text-anchor="end">50</text>
+      <line x1="110" y1="194.4" x2="1385" y2="194.4" stroke="#DDE3DE"/><text x="98" y="200" text-anchor="end">100</text>
+      <line x1="110" y1="91.7" x2="1385" y2="91.7" stroke="#DDE3DE"/><text x="98" y="98" text-anchor="end">150</text>
+      <text x="98" y="406" text-anchor="end">0</text>
+      <text x="140" y="432" text-anchor="middle">2011–13</text><text x="500" y="432" text-anchor="middle">2014–16</text><text x="620" y="432" text-anchor="middle">2015–17</text><text x="740" y="432" text-anchor="middle">2016–18</text><text x="860" y="432" text-anchor="middle">2017–19</text><text x="980" y="432" text-anchor="middle">2018–20</text><text x="1100" y="432" text-anchor="middle">2019–21</text><text x="1220" y="432" text-anchor="middle">2020–22</text><text x="1340" y="432" text-anchor="middle">2021–23</text>
+    </g>
+    <line x1="110" y1="194.4" x2="1050" y2="194.4" stroke="#0C5E4E" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="130" y="184" font-family="IBM Plex Sans" font-size="22" fill="#0C5E4E">National Health Policy 2017: 100 by 2020</text>
+    <line x1="110" y1="256.1" x2="1385" y2="256.1" stroke="#BE651F" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="130" y="246" font-family="IBM Plex Sans" font-size="22" fill="#BE651F">SDG target: below 70 by 2030</text>
+    <polyline points="140,56.7 500,132.8 620,149.2 740,167.7 860,188.3 980,200.6 1100,208.8 1220,219.1 1340,219.1" fill="none" stroke="#0C5E4E" stroke-width="5" stroke-linejoin="round"/>
+    <g fill="#0C5E4E"><circle cx="140" cy="56.7" r="9"/><circle cx="500" cy="132.8" r="9"/><circle cx="620" cy="149.2" r="9"/><circle cx="740" cy="167.7" r="9"/><circle cx="860" cy="188.3" r="9"/><circle cx="980" cy="200.6" r="9"/><circle cx="1100" cy="208.8" r="9"/><circle cx="1220" cy="219.1" r="9"/><circle cx="1340" cy="219.1" r="9"/></g>
+    <g font-family="Fraunces" font-size="28" fill="#15201B" text-anchor="middle"><text x="168" y="50" text-anchor="start">167</text><text x="500" y="116">130</text><text x="620" y="132">122</text><text x="740" y="151">113</text><text x="860" y="171">103</text><text x="980" y="183">97</text><text x="1100" y="191">93</text><text x="1220" y="202">88</text><text x="1340" y="202">88</text></g>
+  </svg>
+  <div class="cols c2 g20 mt10 tw">
+    <button class="reveal"><span class="q">At the recent pace, when does India reach 70?</span><span class="a"><b>97 to 88 over three bulletins, about 3 points a year: 18 more points takes about six years</b></span></button>
+    <button class="reveal"><span class="q">What changed?</span><span class="a"><b>Nine in ten births now in institutions, with free delivery, drugs and transport</b></span></button>
+  </div>
+  <aside class="notes"><p>0:15–0:18. SRS special bulletins, plotted at the middle year of each period; there was no bulletin between 2011–13 and 2014–16. Park: "the MMR has reduced from 167 per lakh live births in 2011-13 to 97 per lakh live births in 2018-2020", meeting the National Health Policy 2017 goal of 100 by 2020. The last two bulletins both read 88. The pace question is a classroom calculation, not a projection: it assumes the 2018–20 to 2021–23 slope continues. Institutional births were 90.6% in NFHS-6 (2023–24). The government links the fall to JSY, JSSK, PMSMA, LaQshya and SUMAN; the data here cannot separate their effects.</p></aside>
+</section>
+
+<section data-title="India and Its States" data-tab="Tap a Period" data-src="SRS Special Bulletins on Maternal Mortality, 2019–21 to 2021–23, as tabled in Lok Sabha (PIB, 13 March 2026)">
+  <h2 class="xs">MMR by State: India Is <em>Many Countries</em></h2>
+  <div class="tg" id="sP"><button data-p="0">2019–21</button><button data-p="1">2020–22</button><button class="on" data-p="2">2021–23</button><span class="small" id="sN" style="margin-left:16px;align-self:center"></span></div>
+  <div class="cols c2 g28 mt20">
+    <div class="sb" id="sA"></div>
+    <div class="sb" id="sB"></div>
+  </div>
+  <p class="tiny mt20"><span style="color:#BE651F;font-weight:600">Amber line: SDG target of 70.</span> India fell from 167 in 2011–13 to 88 in 2021–23, past the National Health Policy target of 100.</p>
+  <aside class="notes"><p>0:18–0:22. MMR per 100,000 live births, SRS three-year periods. The ranking follows 2021–23. Points to raise: Assam fell from 167 to 110; Odisha rose from 135 to 153; Kerala went from 20 to 30. State estimates rest on few deaths, and SRS prints a 95% confidence interval beside each one; for the smaller states these intervals are wide, so a small move between bulletins is not a trend. India met the National Health Policy 2017 goal of 100 by 2020 (97 in 2018–20) but the last two bulletins both show 88. [INSERT: your district's maternal deaths from MDSR reporting, if you can share them]</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Why Mothers Die">
+  <div class="big-n">2</div>
+  <h2>Why Mothers<br><em>Die</em></h2>
+  <p>The medical causes, the timing, and the delays behind them.</p>
+  <aside class="notes"><p>0:22.</p></aside>
+</section>
+
+<section data-title="Causes" data-tab="Tap a View" data-src="Cresswell et al., Lancet Glob Health 2025 (WHO, 2009–20); Park 27e, Ch 9: Causes (SRS 2001–03)">
+  <h2 class="xs">The Medical <em>Causes</em></h2>
+  <div class="tg" id="cV"><button class="on" data-v="0">World, 2009–20</button><button data-v="1">India, 2001–03</button></div>
+  <div class="cb mt30" id="cB"></div>
+  <p class="small mt20" id="cT"></p>
+  <aside class="notes"><p>0:22–0:26. World: WHO's systematic analysis of deaths in 2009–20 (Cresswell et al., 2025) found haemorrhage 27%, indirect causes 23% and hypertensive disorders 16%; sepsis, abortion, embolism and other direct causes make up most of the remaining third, but the abstract does not give their separate shares. India: Park gives the SRS 2001–03 survey, "haemorrhage (38 per cent), sepsis (11 per cent), hypertension (5 per cent), obstructed labour (5 per cent), abortion (8 per cent) and other conditions (34 per cent)", and calls anaemia "not only the leading cause of death but also an aggravating factor in haemorrhage, sepsis and toxaemia". The Indian breakdown is old; MDSR reports from your state are more current. Park's earlier WHO figure (severe bleeding 25%, infections 15%, unsafe abortion 13%, eclampsia 12%, obstructed labour 8%, other direct 8%, indirect 20%) still appears in many exam answers.</p></aside>
+</section>
+
+<section data-title="When Mothers Die" data-src="Park 27e, Ch 9: Maternal mortality (timing of maternal deaths)">
+  <h2 class="xs">When Do Mothers <em>Die</em>?</h2>
+  <svg viewBox="0 0 1400 330" style="width:100%;height:auto" aria-label="Timing of maternal deaths: 11 to 17 per cent during childbirth; 50 to 70 per cent after birth, of which 45 per cent in the first 24 hours and more than two-thirds in the first week">
+    <rect x="40" y="120" width="520" height="80" rx="12" fill="#DCEBE6"/><text x="300" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="28" fill="#0C5E4E">Pregnancy</text>
+    <rect x="570" y="120" width="170" height="80" rx="12" fill="#0C5E4E"/><text x="655" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="26" font-weight="600" fill="#fff">Birth</text>
+    <rect x="750" y="120" width="610" height="80" rx="12" fill="#BE651F"/><text x="1055" y="168" text-anchor="middle" font-family="IBM Plex Sans" font-size="28" font-weight="600" fill="#fff">After birth, to 42 days</text>
+    <text x="655" y="96" text-anchor="middle" font-family="Fraunces" font-size="44" fill="#0C5E4E">11–17%</text>
+    <text x="1055" y="96" text-anchor="middle" font-family="Fraunces" font-size="44" fill="#BE651F">50–70%</text>
+    <g font-family="IBM Plex Sans" font-size="30" fill="#15201B"><rect x="756" y="236" width="12" height="12" rx="2" fill="#BE651F"/><text x="780" y="248">45% of these in the first 24 hours</text><rect x="756" y="284" width="12" height="12" rx="2" fill="#BE651F"/><text x="780" y="296">Over two-thirds in the first week</text></g>
+  </svg>
+  <p class="lede mt20 frag" style="font-size:32px">Risk peaks in the first two days after birth: skilled care at birth, then a close watch for 48 hours.</p>
+  <aside class="notes"><p>0:26–0:29. Park: "A woman is most vulnerable at the post-partum period. About 50-70 per cent maternal deaths occur in the postpartum period of which 45 per cent deaths occur in the first 24 hours after delivery and more than two-thirds during the first week. Between 11-17 per cent of maternal deaths occur during child birth itself." And: "Maternal deaths mostly occur from the third trimester to the first week after birth (with the exception of deaths due to complications of abortion)." This is why a 48-hour stay after delivery matters, and why the ASHA's first postnatal visits come early.</p></aside>
+</section>
+
+<section data-title="Behind Each Death" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Maternal mortality (morbidity; social correlates); Ch 9: Three delays">
+  <h2 class="xs">Behind <em>Each Death</em></h2>
+  <div class="cols c46 g28 top">
+    <div class="stat"><div class="n" style="font-size:120px">20</div><div class="l" style="font-size:26px">women survive with illness or lasting harm for every woman who dies</div></div>
+    <div class="cols c2 g20 bd">
+      <button class="reveal"><span class="q">Age</span><span class="a"><b>Safest from 20 to 30; risk rises outside this range</b></span></button>
+      <button class="reveal"><span class="q">Spacing</span><span class="a"><b>Short birth intervals raise the risk</b></span></button>
+      <button class="reveal"><span class="q">Parity</span><span class="a"><b>High parity raises the risk</b></span></button>
+      <button class="reveal"><span class="q">And more</span><span class="a"><b>Poverty, customs and beliefs, poor nutrition, violence against women</b></span></button>
+    </div>
+  </div>
+  <p class="small mt30 frag">"The social factors often precede the medical causes and make pregnancy and child-birth a risky venture."</p>
+  <aside class="notes"><p>0:29–0:32. Park: "For every woman who dies from causes related to pregnancy or childbirth, it is estimated that there are 20 others who suffer pregnancy-related illness or experience other severe consequences." The three social correlates in Park are age ("The optimal child-bearing years are between the ages of 20 and 30 years"), birth interval and parity, alongside "economic circumstances, cultural practices and beliefs, nutritional status, environmental conditions and violence against women". Ask for an example of each from the field. [INSERT: one maternal death review from your district, anonymised, if you have one you may share]</p></aside>
+</section>
+
+<section data-title="The Three Delays" data-tab="Tap Each Fix" data-src="Park 27e, Ch 9: The three delays; Ch 7: Maternal health initiatives">
+  <h2 class="xs">Three Delays: <em>Which One Does It Fix?</em></h2>
+  <div class="pool" id="dPool">
+    <button class="tst" data-d="3">Blood at the FRU</button>
+    <button class="tst" data-d="1">Knowing the danger signs</button>
+    <button class="tst" data-d="2">Free ambulance</button>
+    <button class="tst" data-d="1">Birth plan with the ASHA</button>
+    <button class="tst" data-d="3">Staff on duty round the clock</button>
+    <button class="tst" data-d="2">Birth waiting home</button>
+    <button class="tst" data-d="1">Her own say at home</button>
+    <button class="tst" data-d="3">No denial of care</button>
+    <button class="tst" data-d="2">A delivery point within reach</button>
+  </div>
+  <div class="dl mt20">
+    <div class="col" id="d1"><h3>1 · Deciding<span>to seek care</span></h3></div>
+    <div class="col" id="d2"><h3>2 · Reaching<span>the right facility</span></h3></div>
+    <div class="col" id="d3"><h3>3 · Receiving<span>good care inside</span></h3></div>
+  </div>
+  <p class="tiny mt10"><button class="btn sm" id="dR">Start again</button></p>
+  <aside class="notes"><p>0:32–0:37. Park: "A large number of maternal and child deaths are attributable to the 'three delays': (1) the delay in deciding to seek care, (2) the delay in reaching the appropriate health facility, and (3) the delay in receiving quality care once inside an institution." Some fixes act on more than one delay; the chips sit where their main effect lies. Free transport is a JSSK entitlement; birth waiting homes serve remote and tribal areas; "no denial of care" is the SUMAN promise. MDSR reviews ask exactly this question for every death: which delay, and whose?</p></aside>
+</section>
+
+<section class="section" data-title="Part 3: Saving Mothers">
+  <div class="big-n">3</div>
+  <h2>Saving<br><em>Mothers</em></h2>
+  <p>Emergency obstetric care, a counter for each cause, and a review of every death.</p>
+  <aside class="notes"><p>0:37.</p></aside>
+</section>
+
+<section data-title="Emergency Obstetric Care" data-tab="Tick What It Does" data-src="WHO, UNFPA, UNICEF and AMDD: Monitoring Emergency Obstetric Care (2009); Park 27e, Ch 7: Care during labour and childbirth">
+  <h2 class="xs">Is This an <em>EmOC Facility</em>?</h2>
+  <div class="cols c64 g28 top">
+    <div class="sf" id="sf">
+      <button><span>Parenteral antibiotics</span></button>
+      <button><span>Parenteral uterotonics (oxytocin)</span></button>
+      <button><span>Parenteral anticonvulsants (MgSO<sub>4</sub>)</span></button>
+      <button><span>Manual removal of placenta</span></button>
+      <button><span>Removal of retained products</span></button>
+      <button><span>Assisted vaginal delivery</span></button>
+      <button><span>Newborn resuscitation with bag and mask</span></button>
+      <button class="c"><span>Caesarean section</span></button>
+      <button class="c"><span>Blood transfusion</span></button>
+    </div>
+    <div>
+      <p class="flag w" id="sfO"></p>
+      <p class="small mt20">Aim: at least <b>5 EmOC facilities</b>, 1 of them comprehensive, for every <b>5 lakh</b> people.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:37–0:42. The signal functions are from the WHO, UNFPA, UNICEF and AMDD handbook (2009). A facility counts as basic EmOC only if it performed all seven basic functions in the last three months; comprehensive EmOC adds caesarean section and blood transfusion (dashed). Ask: which function does your nearest CHC most often lack? In many facility assessments it is assisted vaginal delivery. Park Ch 7: basic EmOC can cut intrapartum-related newborn deaths by 40%, comprehensive EmOC by 40%, while "skilled attendance at birth alone without access to the emergency component has a smaller effect at 25%".</p></aside>
+</section>
+
+<section data-title="Cause and Counter" data-tab="Tap to Reveal" data-src="Park 27e, Ch 9: Preventive and social measures; Ch 7: Care during labour and childbirth">
+  <h2 class="xs">A Counter for <em>Each Cause</em></h2>
+  <div class="cols c3 g20 cc">
+    <button class="reveal"><span class="q">Haemorrhage</span><span class="a"><b>Active management of the third stage: oxytocin within a minute of birth; blood at the FRU</b></span></button>
+    <button class="reveal"><span class="q">Pre-eclampsia, eclampsia</span><span class="a"><b>BP and urine albumin at every visit; magnesium sulphate; timely delivery</b></span></button>
+    <button class="reveal"><span class="q">Sepsis</span><span class="a"><b>Six cleans at birth; antibiotics; early postnatal checks</b></span></button>
+    <button class="reveal"><span class="q">Unsafe abortion</span><span class="a"><b>Safe abortion under the MTP Act; contraception after it</b></span></button>
+    <button class="reveal"><span class="q">Obstructed labour</span><span class="a"><b>Partograph in labour; timely caesarean section at the FRU</b></span></button>
+    <button class="reveal"><span class="q">Anaemia</span><span class="a"><b>IFA for 180 days, deworming, test and treat</b></span></button>
+  </div>
+  <aside class="notes"><p>0:42–0:46. Park's preventive measures to lower MMR: early registration; at least four antenatal check-ups; dietary supplementation and correction of anaemia; prevention of infection and haemorrhage in the puerperium; prevention of complications such as eclampsia, malpresentation and ruptured uterus; treatment of medical conditions; anti-malaria and tetanus prophylaxis; clean delivery; trained village-level workers; institutional delivery for women with a bad obstetric history or risk factors; family planning; "Identification of every maternal death, and searching for its cause"; and safe abortion services. Active management of the third stage, as taught in the national skilled birth attendance training: oxytocin 10 IU intramuscularly within one minute of birth, controlled cord traction, and uterine massage after the placenta. Where home births persist, the RMNCH+A strategy lists misoprostol, distributed to selected women in the 8th month for use in the third stage of labour.</p></aside>
+</section>
+
+<section data-title="MDSR" data-tab="Tap Each Step" data-src="MoHFW: Guidelines for Maternal Death Surveillance and Response (2017)">
+  <h2 class="xs">Maternal Death Surveillance <em>and Response</em></h2>
+  <div class="stp" id="st">
+    <button class="on" data-s="0">A death</button>
+    <button data-s="1">24 hours</button>
+    <button data-s="2">1 week</button>
+    <button data-s="3">3 weeks</button>
+    <button data-s="4">Every month</button>
+    <button data-s="5">Every quarter</button>
+    <button class="f" data-s="6">In a facility</button>
+  </div>
+  <div class="panel tl mt20" id="stT" style="font-size:27px;min-height:150px;padding:24px 32px"></div>
+  <svg viewBox="0 0 1440 270" style="width:100%;height:auto;margin-top:22px" id="mf" aria-label="MDSR chain: ASHA, ANM, block office, verbal autopsy team, CMO's district committee, District Collector; hospitals report to the district committee">
+    <defs><marker id="mfa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0C5E4E"/></marker></defs>
+    <g stroke="#0C5E4E" stroke-width="3" fill="none" marker-end="url(#mfa)"><path d="M210 62 H242"/><path d="M456 62 H488"/><path d="M702 62 H734"/><path d="M948 62 H980"/><path d="M1194 62 H1226"/><path d="M1089 176 V112"/></g>
+    <g class="nd" data-n="0"><rect x="0" y="16" width="210" height="92" rx="14"/><text x="105" y="56">ASHA</text><text x="105" y="88" class="s">notifies</text></g>
+    <g class="nd" data-n="1"><rect x="246" y="16" width="210" height="92" rx="14"/><text x="351" y="56">ANM</text><text x="351" y="88" class="s">verifies</text></g>
+    <g class="nd" data-n="2"><rect x="492" y="16" width="210" height="92" rx="14"/><text x="597" y="56">BMO</text><text x="597" y="88" class="s">block office</text></g>
+    <g class="nd" data-n="3"><rect x="738" y="16" width="210" height="92" rx="14"/><text x="843" y="56">Team of 3</text><text x="843" y="88" class="s">verbal autopsy</text></g>
+    <g class="nd" data-n="4"><rect x="984" y="16" width="210" height="92" rx="14"/><text x="1089" y="56">CMO</text><text x="1089" y="88" class="s">committee</text></g>
+    <g class="nd" data-n="5"><rect x="1230" y="16" width="210" height="92" rx="14"/><text x="1335" y="56">Collector</text><text x="1335" y="88" class="s">district head</text></g>
+    <g class="nd f" data-n="6"><rect x="984" y="178" width="210" height="88" rx="14"/><text x="1089" y="216">Hospital</text><text x="1089" y="248" class="s">facility review</text></g>
+  </svg>
+  <p class="small mt10">Surveillance means action: every review ends with a fix.</p>
+  <aside class="notes"><p>0:46–0:51. From the MoHFW MDSR guidelines (2017). All deaths of women aged 15 to 49, whatever the cause, "will be notified by the primary informant to the ANM and Block Medical Officer ... within 24 hours of death"; the ASHA is the primary informant and receives Rs 200 for reporting within 24 hours. The ANM verifies whether the woman was pregnant or within 42 days of delivery and sends Form 1 to the block office within the first week. Every maternal death is investigated by verbal autopsy (Form 5) "within three weeks of reporting" by a three-member team. The District MDSR Committee, chaired by the CMO, meets monthly; the District Collector reviews a sample of deaths quarterly, with relatives and the providers who attended. In medical colleges, district and sub-district hospitals and CHCs with more than 1000 deliveries a year, the medical officer who treated her completes the facility review form (Form 4) within 24 hours and the facility committee meets monthly, filing NIL reports when there are no deaths. Every maternal death, including one in a facility, also gets a community review.</p></aside>
+</section>
+
+<section data-title="Safe Motherhood in India" data-tab="Tap a Year" data-src="Park 27e, Ch 7: Maternal health initiatives (JSSK, PMSMA, SUMAN, LaQshya, midwifery initiative); MoHFW MDSR guidelines (2017)">
+  <h2 class="xs">Safe Motherhood in India: <em>The Milestones</em></h2>
+  <div class="cols c46 g28 top">
+    <div class="yr" id="yr"><button class="on" data-y="0">1992 · CSSM</button><button data-y="1">1997 · RCH</button><button data-y="2">2005 · NRHM and JSY</button><button data-y="3">2011 · JSSK</button><button data-y="4">2013 · RMNCH+A</button><button data-y="5">2016 · PMSMA</button><button data-y="6">2017 · LaQshya and MDSR</button><button data-y="7">2018 · Midwifery</button><button data-y="8">2019 · SUMAN</button></div>
+    <div>
+      <div class="panel tl" id="yrT" style="font-size:29px;min-height:380px;padding:30px 36px"></div>
+      <p class="small mt20">Entitlements and management of these schemes: F17.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:51–0:53. JSSK (1 June 2011): free delivery including caesarean section, free drugs and consumables, diagnostics and blood, free diet up to 3 days after a normal delivery and 7 days after a caesarean, and free transport from home, between facilities and back. PMSMA (June 2016): "a minimum package of antenatal care services (including investigations and drugs) is being provided to the beneficiaries on the 9th day of every month", with private specialists volunteering. LaQshya (2017): quality in labour rooms and maternity theatres. Midwifery initiative (December 2018): nurse practitioners in midwifery. SUMAN (10 October 2019): "assured, dignified, respectful and quality healthcare at no cost and zero tolerance for denial of services". The 2026 government statement adds Extended PMSMA for tracking high-risk pregnancies, birth waiting homes, and obstetric high-dependency and intensive care units.</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on Park 27e, Ch 9 and the MDSR guidelines (2017)">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c2 g28 top">
+    <div class="mcq" data-ans="1"><p style="font-size:29px">A woman with rheumatic heart disease dies of heart failure at 32 weeks. Her death is:</p>
+      <button class="opt">A direct maternal death</button>
+      <button class="opt">An indirect maternal death</button>
+      <button class="opt">A late maternal death</button>
+      <button class="opt">Not a maternal death</button>
+      <p class="fb" data-fb="A pre-existing disease aggravated by pregnancy: an indirect maternal death."></p></div>
+    <div class="mcq" data-ans="0"><p style="font-size:29px">Under MDSR, the ASHA reports the death of any woman aged 15–49 within:</p>
+      <button class="opt">24 hours</button>
+      <button class="opt">7 days</button>
+      <button class="opt">3 weeks</button>
+      <button class="opt">42 days</button>
+      <p class="fb" data-fb="Within 24 hours, to the ANM and the Block Medical Officer, for every woman aged 15–49."></p></div>
+  </div>
+  <aside class="notes"><p>0:53–0:56. The second question catches students who think only maternal deaths are notified: the ASHA reports every death of a woman aged 15 to 49, and the ANM sorts out which are maternal.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>A <b>maternal death</b>: pregnant or within 42 days, from a cause related to or aggravated by the pregnancy; never accidental or incidental.</li>
+    <li><b>MMR</b> is per 100,000 live births; the MMRate and lifetime risk also carry fertility.</li>
+    <li>India: <b>167 to 88</b> in a decade; states range from 30 to 153; the SDG target is below 70.</li>
+    <li><b>Haemorrhage</b> leads; most deaths come around birth and in the first day after it. Think in <b>three delays</b>.</li>
+    <li>Every birth within reach of <b>EmOC</b>; every maternal death notified in 24 hours and <b>reviewed</b>.</li>
+  </ol>
+  <aside class="notes"><p>0:56–1:00. Ask each student to name the delay they think kills most mothers in their own district, and one fix within a doctor's control.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i),f=x=>Math.round(x).toLocaleString('en-IN');
+['mc'].forEach(id=>$(id).querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');})));
+/* measures */
+function Q(){const m=+$('qM').value,g=+$('qG').value;$('qMv').textContent=m;$('qGv').textContent=g;const r=m*g/1000,lt=r*35/1e5;$('qR').textContent=r.toFixed(1);$('qL').textContent='1 in '+f(1/lt);}
+['qM','qG'].forEach(i=>$(i).addEventListener('input',Q));Q();
+/* states */
+const S=[['Odisha',135,136,153],['Chhattisgarh',132,141,146],['Madhya Pradesh',175,159,142],['Uttar Pradesh',151,141,141],['Assam',167,125,110],['Bihar',100,91,104],['West Bengal',109,105,104],['Uttarakhand',100,104,91],['Punjab',98,92,90],['Haryana',106,89,89],['India',93,88,88],['Rajasthan',102,87,86],['Karnataka',63,58,68],['Telangana',45,50,59],['Jharkhand',51,50,54],['Gujarat',53,55,51],['Maharashtra',38,36,36],['Tamil Nadu',49,38,35],['Andhra Pradesh',46,47,30],['Kerala',20,18,30]];
+const row=r=>'<span'+(r[0]=='India'?' class="in"':'')+'>'+r[0]+'</span><div class="tr"><div></div></div><span class="v"></span>';
+$('sA').innerHTML=S.slice(0,10).map(row).join('');$('sB').innerHTML=S.slice(10).map(row).join('');
+const bars=[...$('sA').querySelectorAll('.tr div'),...$('sB').querySelectorAll('.tr div')],vals=[...$('sA').querySelectorAll('.v'),...$('sB').querySelectorAll('.v')];
+function SP(p){S.forEach((r,i)=>{const v=r[p+1];bars[i].style.width=(v/200*100)+'%';vals[i].textContent=v;});const n=S.filter(r=>r[0]!='India'&&r[p+1]>70).length;$('sN').textContent=n+' of these 19 states above 70';}
+$('sP').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('sP').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));SP(+b.dataset.p);}));SP(2);
+/* causes */
+const CV=[[['Haemorrhage',27,1],['Indirect causes',23],['Hypertensive disorders',16],['All other causes',34]],[['Haemorrhage',38,1],['Sepsis',11],['Abortion',8],['Hypertensive disorders',5],['Obstructed labour',5],['Other conditions',34]]];
+const CT=['Indirect causes are pre-existing or new diseases made worse by pregnancy: anaemia, heart disease, hepatitis, malaria, tuberculosis.','Old data, but the order has held: bleeding first. Anaemia worsens haemorrhage, sepsis and toxaemia.'];
+function CVs(v){$('cB').innerHTML=CV[v].map(r=>'<span>'+r[0]+'</span><div><div class="bar'+(r[2]?' h':'')+'" style="width:'+(r[1]/40*100)+'%"></div></div><span class="v">'+r[1]+'%</span>').join('');$('cT').textContent=CT[v];}
+$('cV').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('cV').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));CVs(+b.dataset.v);}));CVs(0);
+/* delays */
+const pool=$('dPool'),chips=[...pool.querySelectorAll('.tst')];
+chips.forEach(c=>c.addEventListener('click',e=>{e.stopPropagation();if(c.parentNode!==pool)return;const d=c.dataset.d;c.classList.add('d'+d);$('d'+d).appendChild(c);}));
+$('dR').addEventListener('click',e=>{e.stopPropagation();chips.forEach(c=>{c.classList.remove('d1','d2','d3');pool.appendChild(c);});});
+/* EmOC */
+const sf=[...$('sf').querySelectorAll('button')],SN=['parenteral antibiotics','uterotonics','anticonvulsants','manual removal of placenta','removal of retained products','assisted vaginal delivery','newborn resuscitation','caesarean section','blood transfusion'];
+function SF(){const on=sf.map(b=>b.classList.contains('on')),b7=on.slice(0,7).every(x=>x),c2=on[7]&&on[8],el=$('sfO');const miss=SN.filter((n,i)=>i<7&&!on[i]);
+if(!on.some(x=>x)){el.className='flag';el.innerHTML='Tick each function the facility performed <b>in the last three months</b>.';}
+else if(b7&&c2){el.className='flag';el.innerHTML='<b>Comprehensive EmOC:</b> all nine signal functions.';}
+else if(b7){el.className='flag';el.innerHTML='<b>Basic EmOC:</b> all seven basic functions.'+(on[7]||on[8]?' Needs both caesarean section and blood for comprehensive.':'');}
+else{el.className='flag w';el.innerHTML='<b>Not yet EmOC.</b> Missing: '+miss.join(', ')+'.';}}
+sf.forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();b.classList.toggle('on');SF();}));SF();
+/* MDSR */
+const ST=['<b>An ASHA learns that a woman aged 15–49 has died</b>, whatever the cause: illness, accident, childbirth. She is the primary informant.','<b>Within 24 hours:</b> the ASHA notifies the ANM and the Block Medical Officer (Form 1). She receives Rs 200 for reporting in time.','<b>Within the first week:</b> the ANM checks whether the woman was pregnant or within 42 days of delivery, and sends the countersigned form to the block office.','<b>Within 3 weeks:</b> a three-member team interviews the family using the verbal autopsy form (Form 5): cause, and which delays.','<b>Every month:</b> the District MDSR Committee, chaired by the CMO, reviews the deaths and assigns corrective actions.','<b>Every quarter:</b> the District Collector reviews a sample of deaths with the family and the providers who attended. Accountability, not blame.','<b>Death in a hospital</b> with over 1000 deliveries a year: the medical officer who treated her completes the facility review (Form 4) within 24 hours; the facility committee meets every month, even with no deaths.'];
+const NM=[[0],[0,1,2],[1,2],[3],[4],[5],[6,4]],nds=[...document.querySelectorAll('#mf .nd')];
+function STs(i){$('stT').innerHTML=ST[i];nds.forEach(g=>g.classList.toggle('on',NM[i].includes(+g.dataset.n)));}
+$('st').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('st').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));STs(+b.dataset.s);}));STs(0);
+/* milestones */
+const YR=['<b>1992 · Child Survival and Safe Motherhood (CSSM).</b> Safe motherhood joins child survival as one national programme.','<b>1997 · Reproductive and Child Health (RCH) programme.</b> Launched on 15 October; weaker districts got more support, and referral units for emergency obstetric care.','<b>2005 · NRHM and Janani Suraksha Yojana.</b> ASHAs in every village; cash for delivering in an institution; RCH phase II.','<b>2011 · Janani Shishu Suraksha Karyakram.</b> Free delivery, caesarean section, drugs, diagnostics, diet, blood and transport.','<b>2013 · RMNCH+A strategy.</b> One continuum of care from adolescence to childhood; 184 high-priority districts.','<b>2016 · PMSMA.</b> Fixed-day antenatal check-ups by doctors on the 9th of every month.','<b>2017 · LaQshya and MDSR.</b> Quality labour rooms and maternity theatres; revised maternal death surveillance guidelines.','<b>2018 · Midwifery initiative.</b> Nurse practitioners in midwifery, trained to international standards.','<b>2019 · SUMAN.</b> Assured, free, respectful care; zero tolerance for denial of services.'];
+function YRs(i){const m=YR[i].match(/^<b>(\d{4}) · (.*?)<\/b>(.*)$/);$('yrT').innerHTML='<div class="yrn">'+m[1]+'</div><b>'+m[2]+'</b>'+m[3];}
+$('yr').querySelectorAll('button').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation();$('yr').querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));YRs(+b.dataset.y);}));YRs(0);
+})();
+</script>
