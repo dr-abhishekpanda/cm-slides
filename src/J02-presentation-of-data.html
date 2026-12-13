@@ -1,0 +1,464 @@
+<!--meta
+{"short":"Presentation of Data","part":"Biostatistics","title":"Presentation <br>of <em>Data</em>","sub":"78 Ages; Fix This Table; Grouping the Data; Stem and Leaf; Bar Charts, Three Ways; Histogram and Frequency Polygon; Zero or Not?; Pie or Bar?; Four More Diagrams; Which Chart?",
+"codes":["CM 6.2"],
+"desc":"One-hour interactive lecture on presenting statistical data: why raw data must be arranged; the principles of a good table; frequency distribution tables, class intervals and the number of groups; the stem-and-leaf display; simple, multiple and component bar charts; the histogram and frequency polygon; the line diagram and honest axes; pie charts and why bars are easier to read; pictograms, statistical maps and the scatter diagram; and choosing the right chart for the data.",
+"notes":"60-minute plan: opening 6 min, fixing a table 8, grouping the data 4, stem and leaf 4, bar charts 6, histogram and frequency polygon 7, zero or not 6, pie or bar 4, four more diagrams 4, which chart 6, quick check 2, take-home 2, section breaks 1.",
+"art":"<svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='#0C5E4E' stroke='#F4F5F1' stroke-width='4'><rect x='92' y='356' width='72' height='120'/><rect x='164' y='216' width='72' height='260'/><rect x='236' y='136' width='72' height='340'/><rect x='308' y='256' width='72' height='220'/><rect x='380' y='336' width='72' height='140'/><rect x='452' y='406' width='72' height='70'/></g><polyline points='128,356 200,216 272,136 344,256 416,336 488,406' fill='none' stroke='#BE651F' stroke-width='10' stroke-linejoin='round' stroke-linecap='round'/><g fill='#BE651F'><circle cx='128' cy='356' r='11'/><circle cx='200' cy='216' r='11'/><circle cx='272' cy='136' r='11'/><circle cx='344' cy='256' r='11'/><circle cx='416' cy='336' r='11'/><circle cx='488' cy='406' r='11'/></g><path d='M70 476 H540' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/></svg>",
+"refs":["Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (presentation of statistical data: tabulation, frequency distribution tables, charts and diagrams).",
+"Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 27th ed. Jabalpur: Banarsidas Bhanot; 2023. Chapter 8: Demography and Family Planning (Table 9, sex ratio in India, Census 1901–2001). Office of the Registrar General and Census Commissioner, India. <i>Census of India 2011</i>.",
+"Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.",
+"International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i> (provisional); and <i>NFHS-5, 2019–21: India Fact Sheet</i>. Mumbai: IIPS.",
+"Cleveland WS, McGill R. Graphical perception: theory, experimentation, and application to the development of graphical methods. <i>J Am Stat Assoc</i>. 1984;79(387):531–54.",
+"NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications."]}
+-->
+
+<style>
+.awi{font-size:26px;line-height:1.35;color:var(--ink-soft);margin:0 0 14px}
+.awi b{color:var(--teal)}
+.aww{display:grid;grid-template-columns:820px 1fr;gap:30px;align-items:start}
+#awG{display:grid;grid-template-columns:repeat(13,1fr);gap:6px}
+#awG span{font:500 25px var(--font-mono);text-align:center;padding:7px 0;border-radius:8px;background:var(--card);border:1.5px solid var(--line);color:var(--ink);transition:background .3s}
+#awG span.g0,#awG span.g2,#awG span.g4{background:var(--teal-tint);border-color:#A9C9BF}
+#awG span.g1,#awG span.g3{background:var(--amber-tint);border-color:var(--amber-soft)}
+.awc{display:flex;gap:12px;margin-top:16px;align-items:center}
+.awp{padding:18px 24px;min-height:430px}
+.awp h3{font-size:28px;color:var(--teal);margin:0 0 12px}
+#awV{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin-bottom:14px}
+#awV button{font:inherit;font-size:21px;font-weight:600;padding:12px 0;border-radius:10px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer}
+#awV button.on{border-color:var(--amber);background:var(--amber-tint)}
+#awT{width:100%;border-collapse:collapse;display:none}
+#awT.on{display:table}
+#awT th{font-size:19px;font-weight:600;color:var(--ink-soft);text-align:left;padding:4px 6px;border-bottom:2px solid var(--ink)}
+#awT td{font-size:23px;padding:5px 6px;border-bottom:1px solid var(--line);vertical-align:middle}
+#awT td:last-child,#awT th:last-child{text-align:right;font-family:var(--font-mono)}
+#awT td svg{vertical-align:middle;margin-right:4px}
+#awF{font-size:23px;line-height:1.38;color:var(--ink);margin:12px 0 0;max-width:none}
+#awF b{color:var(--teal)}
+.ftw2{display:grid;grid-template-columns:740px 1fr;gap:34px;align-items:start}
+.ftb{padding:20px 24px;min-height:360px;background:#fff}
+.fz{cursor:pointer;border-radius:8px;outline:3px dashed transparent;outline-offset:3px;transition:outline-color .2s}
+.fz:hover{outline-color:#C9D1CC}
+.fz.found{outline:3px solid var(--amber)}
+.fzt{font-size:23px;color:var(--ink-faint);padding:8px 10px;border:2px dashed #C9D1CC;border-radius:8px;margin:0 0 14px}
+.btab{border-collapse:collapse;width:100%}
+.btab td{font-size:24px;padding:10px 10px;border:1.5px solid var(--line);text-align:center}
+.gtab{border-collapse:collapse;width:100%;display:none}
+.gtab caption{text-align:left;font-size:24px;line-height:1.3;color:var(--ink);padding:0 0 10px;caption-side:top}
+.gtab caption b{color:var(--teal)}
+.gtab th{font-size:22px;font-weight:600;text-align:left;padding:8px 12px;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.gtab td{font-size:25px;padding:8px 12px;border-bottom:1px solid var(--line)}
+.gtab th:last-child,.gtab td:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.gtfn{font-size:19px;line-height:1.35;color:var(--ink-soft);margin:10px 0 0;display:none}
+.ftb.fixed .btab,.ftb.fixed .fzw{display:none}
+.ftb.fixed .gtab{display:table}
+.ftb.fixed .gtfn{display:block}
+.fzw p{font-size:22px;color:var(--ink-faint);margin:12px 0 0}
+.prl{display:grid;gap:6px}
+.prl div{font-size:22px;line-height:1.3;padding:7px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink-soft)}
+.prl div b{font-family:var(--font-mono);font-weight:600;margin-right:8px;color:var(--ink-faint)}
+.prl div.on{border-color:var(--amber);background:var(--amber-tint);color:var(--ink)}
+.prl div.on b{color:var(--amber)}
+.ftc{display:flex;gap:14px;align-items:center;margin-top:12px}
+#fxN{font-size:23px;color:var(--ink-soft);margin:0}
+#fxN b{color:var(--amber);font-size:30px;font-family:var(--font-display)}
+#fxT{font-size:23px;line-height:1.38;min-height:66px;margin:10px 0 0;color:var(--ink);max-width:none}
+#fxT b{color:var(--teal)}
+.gdw{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.gdw .reveal{min-height:230px;padding:18px 24px}
+.gdw .reveal .q{font-family:var(--font-display);font-size:36px;color:var(--teal);line-height:1.1}
+.gdw .reveal.open .a b{font-size:24px;line-height:1.38}
+.gdf{font-size:24px;line-height:1.4;margin-top:20px;padding:12px 22px}
+.gdf b{color:var(--teal)}
+.slw{display:grid;grid-template-columns:420px 1fr;gap:40px;align-items:start}
+.sli{font-size:25px;line-height:1.38;color:var(--ink-soft);margin:0 0 14px}
+#slV{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
+#slV span{font:500 28px var(--font-mono);padding:6px 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--ink)}
+#slV span.used{opacity:.35}
+#slV span.now{border-color:var(--amber);background:var(--amber-tint);opacity:1}
+.slc{display:flex;gap:12px;flex-wrap:wrap}
+.slp{padding:16px 28px}
+.slt{border-collapse:collapse}
+.slt th{font-size:21px;font-weight:600;color:var(--ink-soft);padding:2px 18px 8px;text-align:left}
+.slt td{font:500 34px var(--font-mono);padding:6px 18px;color:var(--ink);height:52px}
+.slt td:first-child{color:var(--teal);text-align:right;border-right:3px solid var(--ink)}
+.slt td span{display:inline-block;margin-right:16px}
+.slt td span.nw{color:var(--amber)}
+#slT{font-size:24px;line-height:1.38;margin:14px 0 0;color:var(--ink);max-width:none;min-height:66px}
+#slT b{color:var(--teal)}
+.bcc{display:flex;gap:12px;align-items:center;margin:0 0 6px}
+.bcc .btn.on{background:var(--teal);color:var(--paper)}
+#bcV,#hgV,#zrV{width:1300px;height:auto;display:block}
+#bcT,#hgT,#zrT{font-size:24px;line-height:1.38;color:var(--ink);margin:4px 0 0;max-width:none;min-height:66px}
+#bcT b,#hgT b,#zrT b{color:var(--teal)}
+.hgc{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:0 0 4px}
+.hgc .btn.on{background:var(--teal);color:var(--paper)}
+.hgc .sep{width:24px}
+.pbw{display:grid;grid-template-columns:600px 1fr;gap:40px;align-items:center}
+#pbV{width:600px;height:440px;display:block}
+.pbq{font-size:27px;line-height:1.35;color:var(--ink);margin:0 0 14px}
+#pbB{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px}
+#pbB button{font:inherit;font-family:var(--font-display);font-size:36px;padding:8px 0;border-radius:12px;border:2px solid var(--teal);background:#fff;color:var(--teal);cursor:pointer}
+#pbB button.on{background:var(--amber-tint);border-color:var(--amber);color:var(--ink)}
+#pbT{font-size:24px;line-height:1.4;color:var(--ink);min-height:120px;margin:12px 0 0;max-width:none}
+#pbT b{color:var(--teal)}
+.fdw{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.fdw .reveal{min-height:520px;padding:16px 20px;gap:8px}
+.fdw .reveal .q{font-family:var(--font-display);font-size:32px;color:var(--teal);line-height:1.1}
+.fdw .reveal svg{width:100%;height:auto;display:block;margin:4px 0}
+.fdw .reveal.open .a b{font-size:22px;line-height:1.38}
+#wcS .szs{grid-template-columns:repeat(5,1fr)}
+#wcS .sz{min-height:214px}
+#wcS .spool{display:grid;grid-template-columns:repeat(3,1fr);min-height:0}
+#wcS .spool .sc{font-size:20px}
+.spool{display:flex;flex-wrap:wrap;gap:10px;min-height:56px;margin-bottom:14px}
+.sc{font:inherit;font-size:21px;font-weight:600;padding:8px 15px;border-radius:10px;border:2px solid #C9D1CC;background:#fff;color:var(--ink);cursor:pointer;line-height:1.2;text-align:left}
+.sc.sel{border-color:var(--amber);background:var(--amber-tint)}
+.sc.wrong{animation:shk .5s}
+.sc.ok{cursor:default;border-color:rgba(21,32,27,.12);background:rgba(255,255,255,.85);font-size:17px;padding:5px 9px}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.szs{display:grid;gap:12px}
+.sz{border:2px dashed #B9C2BC;border-radius:14px;padding:10px 12px;cursor:pointer;background:#fff}
+.sz h4{margin:0;font-size:25px;font-family:var(--font-body);color:var(--teal);line-height:1.2}
+.sz .sub{font-size:18px;color:var(--ink-soft);margin:2px 0 8px;line-height:1.25}
+.szl{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.sfb{font-size:23px;min-height:34px;margin-top:12px;line-height:1.35;max-width:none}
+.sfb b{color:var(--teal)}
+.srs{margin-left:12px}
+.qc3 .mcq p{font-size:25px;line-height:1.3}
+.qc3 .mcq .opt{font-size:22px}
+</style>
+
+<section data-title="78 Ages" data-run="Opening Case" data-tab="Guess, Then Sort" data-src="Park 28e, Ch 21: frequency distribution table, ages of 78 patients admitted to a hospital with poliomyelitis (counts made here from the printed list)">
+  <h2 class="xs">What Do <em>78 Ages</em> Tell You?</h2>
+  <p class="awi">The ages of <b>78 patients</b> admitted to a hospital with poliomyelitis. Which five-year age group had the most?</p>
+  <div class="aww">
+    <div>
+      <div id="awG"></div>
+      <div class="awc"><button class="btn solid" id="awS">Sort</button><button class="btn" id="awC">Count</button><button class="btn sm" id="awZ">Start Again</button></div>
+    </div>
+    <div class="panel awp">
+      <h3 id="awH">Your Guess</h3>
+      <div id="awV"><button>0–4</button><button>5–9</button><button>10–14</button><button>15–19</button><button>20–24</button></div>
+      <table id="awT"><thead><tr><th>Age</th><th>Tally</th><th>Patients</th></tr></thead><tbody></tbody></table>
+      <p id="awF">Guess first. Then sort, then count.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:00–0:06. Give the class 20 seconds to guess from the jumble, and take a show of hands. Then sort (the colours mark the five-year groups) and count. The point: 78 unarranged numbers say almost nothing; the same numbers in a table answer the question at a glance. Park uses this list to build a frequency distribution table. A careful count of the list as printed gives 35, 19, 10, 8 and 6. Park's table prints 35, 18, 11, 8 and 6. The totals agree (78), so one age has moved between the 5–9 and 10–14 groups in the printed table. The slide uses the counts from the list. If a student's count differs from the textbook, that is the reason. The data are old: polio of this kind is gone from India, which was certified polio-free in 2014.</p></aside>
+</section>
+
+<section class="section" data-title="Part 1: Tables">
+  <h2>Tables<br><em>Come First</em></h2>
+  <p>"Tabulation is the first step before the data is used for analysis or interpretation."</p>
+  <aside class="notes"><p>0:06. Park: "Statistical data, once collected, must be arranged purposively, in order to bring out the important points clearly and strikingly." The methods of presentation are tables, charts, diagrams, graphs, pictures and special curves. "Tables are devices for presenting data simply from masses of statistical data."</p></aside>
+</section>
+
+<section data-title="Fix This Table" data-tab="Find the Faults" data-src="Park 28e, Ch 21: general principles of designing tables (a) to (h); Table 1, population of some states (Census of India, 2011, provisional totals)">
+  <h2 class="xs">Fix <em>This Table</em></h2>
+  <div class="ftw2">
+    <div>
+      <div class="panel ftb" id="fxB">
+        <div class="fzw">
+          <div class="fz fzt" data-f="ab">&nbsp;</div>
+          <table class="btab fz" data-f="g">
+            <tr><td><span class="fz" data-f="c">St.</span></td><td class="fz" data-f="d">MP</td><td class="fz" data-f="d">UP</td><td class="fz" data-f="d">AP</td><td class="fz" data-f="d">Bihar</td></tr>
+            <tr><td><span class="fz" data-f="c2">Pop</span></td><td>72597565</td><td>199581477</td><td>84665533</td><td>103804637</td></tr>
+          </table>
+          <div class="fz fzt" data-f="h" style="margin:14px 0 0">&nbsp;</div>
+        </div>
+        <table class="gtab">
+          <caption><b>Table 1.</b> Population of four states of India, 1 March 2011</caption>
+          <thead><tr><th>State</th><th>Population</th></tr></thead>
+          <tbody><tr><td>Uttar Pradesh</td><td>19,95,81,477</td></tr><tr><td>Bihar</td><td>10,38,04,637</td></tr><tr><td>Andhra Pradesh*</td><td>8,46,65,533</td></tr><tr><td>Madhya Pradesh</td><td>7,25,97,565</td></tr></tbody>
+        </table>
+        <p class="gtfn">*Before Telangana was formed in 2014. Provisional totals.<br>Source: Census of India, 2011.</p>
+      </div>
+      <div class="ftc"><p id="fxN">Faults found: <b id="fxC">0</b> of 5</p><button class="btn solid" id="fxF">Fix It</button><button class="btn sm" id="fxZ">Start Again</button></div>
+      <p id="fxT">Tap anything that is wrong with this table.</p>
+    </div>
+    <div class="prl" id="fxP">
+      <div data-p="a"><b>a</b>Number every table</div>
+      <div data-p="b"><b>b</b>A brief, self-explanatory title</div>
+      <div data-p="c"><b>c</b>Clear, concise headings</div>
+      <div data-p="d"><b>d</b>Order by size or importance; or by time, alphabet or place</div>
+      <div data-p="e"><b>e</b>Percentages or averages to be compared, placed close</div>
+      <div data-p="f"><b>f</b>No table too large</div>
+      <div data-p="g"><b>g</b>Vertical rather than horizontal</div>
+      <div data-p="h"><b>h</b>Footnotes where necessary</div>
+    </div>
+  </div>
+  <aside class="notes"><p>0:06–0:14. Park's general principles: "(a) The tables should be numbered e.g., Table 1, Table 2, etc. (b) A title must be given to each table. The title must be brief and self-explanatory, (c) The headings of columns or rows should be clear and concise, (d) The data must be presented according to size or importance; chronologically, alphabetically or geographically, (e) If percentages or averages are to be compared, they should be placed as close as possible, (f) No table should be too large, (g) Most people find a vertical arrangement better than a horizontal one because, it is easier to scan the data from top to bottom than from left to right, (h) Foot notes may be given, where necessary, providing explanatory notes or additional information." The five faults: no number or title (a, b); cryptic headings (c); a random order (d); a horizontal layout (g); no footnote or source (h). The fixed table orders by size; Park's own Table 1 lists the same states alphabetically, which (d) also allows. Ask why the footnote on Andhra Pradesh matters: a reader comparing with later figures would otherwise be misled. Park's figures are the provisional Census totals; the final totals differ slightly. Writing large numbers with Indian digit grouping (lakhs and crores) also helps the reader.</p></aside>
+</section>
+
+<section data-title="Grouping the Data" data-tab="Tap Each Card" data-src="Park 28e, Ch 21: frequency distribution table (class intervals, frequency, number of groups, merits); Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019 (open groups at the extremes)">
+  <h2 class="xs">Grouping <em>the Data</em></h2>
+  <div class="gdw">
+    <div class="reveal"><div class="q">Class Interval</div><div class="a"><b>The range of each group, such as 0–4 or 5–9 years.</b></div></div>
+    <div class="reveal"><div class="q">Frequency</div><div class="a"><b>The number of observations in each group.</b></div></div>
+    <div class="reveal"><div class="q">How Many Groups?</div><div class="a"><b>At most 20 when there is a lot of data; at least 5 when there is not much.</b></div></div>
+    <div class="reveal"><div class="q">How Wide?</div><div class="a"><b>Equal class intervals, as far as possible, so that groups can be compared.</b></div></div>
+    <div class="reveal"><div class="q">Open Ends?</div><div class="a"><b>Only at the extremes, such as "60 and above" or "under 1".</b></div></div>
+    <div class="reveal"><div class="q">What It Shows</div><div class="a"><b>How many fall in each group, where the main concentration lies, the range, and the shape.</b></div></div>
+  </div>
+  <p class="panel tl gdf">For a continuous variable, write limits that <b>cannot overlap</b>: haemoglobin 10.0–10.9, 11.0–11.9 g/dL.</p>
+  <aside class="notes"><p>0:14–0:18. Park: "In a frequency distribution table, the data is first split up into convenient groups (class intervals) and the number of items (frequency) which occur in each group is shown in the adjacent column ... As a practical rule, it might be stated that when there is large data, a maximum of 20 groups, and when there is not much data, a minimum of 5 groups, could be conveniently taken. As far as possible, the class intervals should be equal, so that observations could be compared. The merits of a frequency distribution table are, that it shows at a glance how many individual observations are in a group, and where the main concentration lies. It also shows the range, and the shape of distribution." Kaliyadan and Kulkarni: group sizes should ideally be equal, "except in extreme ends where open groups are used". Ask: in which group does a haemoglobin of 10.95 g/dL go, if the classes are written 10–11 and 11–12? That is why limits must not overlap; record values to the precision the limits use.</p></aside>
+</section>
+
+<section data-title="Stem and Leaf" data-tab="Add Each Value" data-src="Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019: stem-and-leaf plot of the weights of 10 patients (Table 1)">
+  <h2 class="xs">Stem <em>and Leaf</em></h2>
+  <div class="slw">
+    <div>
+      <p class="sli">The weights of 10 patients, in kg. The <b>stem</b> is the tens digit; the <b>leaf</b> is the units digit.</p>
+      <div id="slV"></div>
+      <div class="slc"><button class="btn solid" id="slA">Add the Next Value</button><button class="btn" id="slO">Sort the Leaves</button><button class="btn sm" id="slZ">Start Again</button></div>
+      <p id="slT">Add the values one by one.</p>
+    </div>
+    <div class="panel slp">
+      <table class="slt"><thead><tr><th>Stem</th><th>Leaf</th></tr></thead><tbody id="slB"></tbody></table>
+    </div>
+  </div>
+  <aside class="notes"><p>0:18–0:22. Kaliyadan and Kulkarni's example: 56, 34, 48, 43, 87, 78, 54, 62, 61, 59 kg. "The "stem" records the value of the "ten's" place (or higher) and the "leaf" records the value in the "one's" place." They call the stem-and-leaf diagram "a more accurate form of description" than a frequency table: unlike a grouped table, it keeps every original value. Turn the finished display on its side and it is a histogram. It works for small data sets; for hundreds of values, use a frequency table.</p></aside>
+</section>
+
+<section class="section" data-title="Part 2: Charts and Diagrams">
+  <h2>A Picture<br><em>Is Remembered</em></h2>
+  <p>"Diagrams are better retained in the memory than statistical tables."</p>
+  <aside class="notes"><p>0:22. Park: charts and diagrams "have a powerful impact on the imagination of people ... The impact of the picture depends on the way it is drawn ... The data that is to be presented by diagrams ought to be simple. Then there is no risk that the reader will misunderstand. However, simplicity may be obtained only at the expense of details and accuracy ... If we want the real study, we have to go back to the original data."</p></aside>
+</section>
+
+<section data-title="Bar Charts, Three Ways" data-tab="Switch the Chart" data-src="NFHS-6 (2023–24, provisional) and NFHS-5 (2019–21) India fact sheets: vaccination at 12–23 months (second measles dose at 24–35 months); household population under 15 and aged 60 or above (15–59 by subtraction). Park 28e, Ch 21: bar charts">
+  <h2 class="xs">Bar Charts, <em>Three Ways</em></h2>
+  <div class="bcc"><button class="btn sm on" data-t="s">Simple</button><button class="btn sm" data-t="m">Multiple</button><button class="btn sm" data-t="c">Component</button></div>
+  <svg id="bcV" viewBox="0 0 1300 460" role="img" aria-label="Bar chart"></svg>
+  <p id="bcT"></p>
+  <aside class="notes"><p>0:22–0:28. Park: "Bar charts are merely a way of presenting a set of numbers by the length of a bar ... the length of the bar is proportional to the magnitude to be represented. Bar charts are a popular media of presenting statistical data because they are easy to prepare, and enable values to be compared visually." Simple bars may be vertical or horizontal; "the bars are usually separated by appropriate spaces"; "a suitable scale must be chosen". In a multiple (compound) bar chart, "two or more bars can be grouped together". A component bar chart divides each bar into its parts. Data: NFHS-6 India fact sheet (2023–24, provisional) and NFHS-5: BCG 95.0 (95.2), measles first dose 91.7 (87.9), pentavalent 3 doses 89.2 (87.0), hepatitis B birth dose 77.6 (67.4), measles second dose 71.8 (58.6), this one at 24–35 months. Age structure of the household population: under 15, 25.5% (26.5% in NFHS-5); 60 or older, 12.9% (11.8%); the 15–59 share is worked out by subtraction. The bars are ordered by size, the same rule as for tables.</p></aside>
+</section>
+
+<section data-title="Histogram and Frequency Polygon" data-tab="Change the Width" data-src="Park 28e, Ch 21: histogram and frequency polygon; ages of 78 patients with poliomyelitis (counts made here from the printed list)">
+  <h2 class="xs">Histogram and <em>Frequency Polygon</em></h2>
+  <div class="hgc"><span style="font-size:23px;color:var(--ink-soft)">Class width:</span><button class="btn sm" data-w="2">2 years</button><button class="btn sm" data-w="3">3 years</button><button class="btn sm on" data-w="5">5 years</button><button class="btn sm" data-w="10">10 years</button><span class="sep"></span><button class="btn sm amber" id="hgP">Show the Polygon</button></div>
+  <svg id="hgV" viewBox="0 0 1300 450" role="img" aria-label="Histogram of the ages of 78 polio patients"></svg>
+  <p id="hgT"></p>
+  <aside class="notes"><p>0:28–0:35. Park: a histogram "is a pictorial diagram of frequency distribution. It consists of a series of blocks. The class intervals are given along the horizontal axis and the frequencies along the vertical axis. The area of each block or rectangle is proportional to the frequency." The frequency polygon "is obtained by joining the mid-points of the histogram blocks"; it is often closed at the mid-points of the empty classes on either side. Try each width. Two years gives 13 groups, ragged for 78 values. Ten years gives 3, too few, and hides the peak under five. Five years gives 5 groups, Park's minimum, and shows the shape clearly. The blocks touch because age is continuous; bars for categories stand apart. With unequal class widths, the height must be adjusted so that area, not height, stays proportional to the frequency.</p></aside>
+</section>
+
+<section data-title="Zero or Not?" data-tab="Switch Type and Axis" data-src="Park 27e, Ch 8, Table 9 (Census 1901–2001); Census 2011 final (943). Park 28e, Ch 21: line diagram">
+  <h2 class="xs">Zero <em>or Not?</em></h2>
+  <div class="hgc"><button class="btn sm" data-z="bar">Bars</button><button class="btn sm on" data-z="line">Line</button><span class="sep"></span><button class="btn sm" data-a="0">Axis From 0</button><button class="btn sm on" data-a="900">Axis From 900</button></div>
+  <svg id="zrV" viewBox="0 0 1300 450" role="img" aria-label="Sex ratio in India, 1901 to 2011"></svg>
+  <p id="zrT"></p>
+  <aside class="notes"><p>0:35–0:41. Females per 1,000 males in India at each census: 972, 964, 955, 950, 945, 946, 941, 930, 934, 927, 933 and 943 (1901 to 2011; Park 27e Table 9, with the 2011 final figure). Park: "Line diagrams are used to show the trend of events with the passage of time." Try all four combinations. A bar encodes the value by its length, so a bar chart must start at zero: from 900, the 1901 bar looks about 2.7 times the 1991 bar, though 972 is only about 5% more than 927. A line encodes change by its slope, so a line diagram may start above zero if the axis is clearly labelled. Ask: which version would a newspaper choose for a dramatic headline? Park uses a simple bar chart of these data (1901–2001) as its first example of a bar chart (Fig. 1). Its scanned axis labels run from 900 to 970, so its axis appears to start at 900: check the printed figure, and if so, ask the class to judge it with what they have just seen.</p></aside>
+</section>
+
+<section data-title="Pie or Bar?" data-tab="Guess, Then Switch" data-src="Park 28e, Ch 21: pie charts; Cleveland WS, McGill R, J Am Stat Assoc 1984 (graphical perception). Shares are illustrative">
+  <h2 class="xs">Pie <em>or Bar?</em></h2>
+  <div class="pbw">
+    <svg id="pbV" viewBox="0 0 600 440" role="img" aria-label="Five shares shown as a pie or as bars"></svg>
+    <div>
+      <p class="pbq">Five blocks' shares of a district's TB notifications. <b>Which block has the largest share?</b></p>
+      <div id="pbB"><button>A</button><button>B</button><button>C</button><button>D</button><button>E</button></div>
+      <button class="btn solid" id="pbS">Show as Bars</button>
+      <p id="pbT">Guess from the pie first.</p>
+    </div>
+  </div>
+  <aside class="notes"><p>0:41–0:45. The shares are illustrative: A 21%, B 19%, C 22%, D 18%, E 20%. Most people cannot rank five similar slices by angle, but read the same values instantly as bars on a common baseline. Cleveland and McGill (1984) ranked the judgements a chart asks the eye to make: position along a common scale is read most accurately; length, direction and angle come next; area after that. In their experiments, the same values were judged more accurately as bars than as pie slices. Park: "Instead of comparing the length of a bar, the areas of segments of a circle are compared. The area of each segment depends upon the angle. Pie charts are extremely popular with the laity, but not with statisticians who consider them inferior to bar charts." If you must use a pie: parts of one whole only, few slices, and labels with the percentages.</p></aside>
+</section>
+
+<section data-title="Four More Diagrams" data-tab="Tap Each Card" data-src="Park 28e, Ch 21: pictogram; statistical maps (shaded and dot maps); scatter diagram (fat and sugar intake in 41 countries, after Yudkin, Lancet 1964). Drawings are schematic">
+  <h2 class="xs">Four More <em>Diagrams</em></h2>
+  <div class="fdw">
+    <div class="reveal"><div class="q">Pictogram</div>
+      <svg viewBox="0 0 280 200" aria-hidden="true"><g fill="#0C5E4E"><g id="pgM"><circle cx="20" cy="14" r="10"/><path d="M6 58 V36 a14 14 0 0 1 28 0 V58 Z"/></g><use href="#pgM" x="45"/><use href="#pgM" x="90"/><use href="#pgM" x="135"/><use href="#pgM" x="180"/><use href="#pgM" x="225"/><use href="#pgM" y="70"/><use href="#pgM" x="45" y="70"/><use href="#pgM" x="90" y="70"/></g><g fill="#BE651F"><use href="#pgM" y="140"/><use href="#pgM" x="45" y="140"/></g><svg x="90" y="140" width="22" height="60" overflow="hidden"><use href="#pgM" fill="#BE651F"/></svg></svg>
+      <div class="a"><b>Small pictures or symbols stand for numbers, for "the man in the street". Part of a symbol shows a smaller number. In essence, a bar chart.</b></div></div>
+    <div class="reveal"><div class="q">Shaded Map</div>
+      <svg viewBox="0 0 280 200" aria-hidden="true"><g stroke="#F4F5F1" stroke-width="3"><path d="M20 30 L110 18 L120 90 L40 100 Z" fill="#0C5E4E"/><path d="M110 18 L200 26 L196 84 L120 90 Z" fill="#7FB3A6"/><path d="M200 26 L262 40 L256 110 L196 84 Z" fill="#DCEAE5"/><path d="M40 100 L120 90 L130 170 L50 180 Z" fill="#7FB3A6"/><path d="M120 90 L196 84 L256 110 L240 176 L130 170 Z" fill="#0C5E4E"/></g></svg>
+      <div class="a"><b>For data by area. Districts are shaded in different colours, or intensities of one colour, explained in a key.</b></div></div>
+    <div class="reveal"><div class="q">Dot Map</div>
+      <svg viewBox="0 0 280 200" aria-hidden="true"><path d="M24 40 L140 16 L258 44 L246 170 L120 186 L30 160 Z" fill="#fff" stroke="#0C5E4E" stroke-width="3"/><g fill="#BE651F"><circle cx="150" cy="96" r="6"/><circle cx="164" cy="104" r="6"/><circle cx="142" cy="112" r="6"/><circle cx="170" cy="88" r="6"/><circle cx="156" cy="120" r="6"/><circle cx="178" cy="112" r="6"/><circle cx="136" cy="92" r="6"/><circle cx="160" cy="80" r="6"/><circle cx="70" cy="70" r="6"/><circle cx="214" cy="150" r="6"/><circle cx="96" cy="150" r="6"/></g><rect x="150" y="98" width="10" height="10" fill="#0C5E4E"/></svg>
+      <div class="a"><b>Each dot marks a case, or a fixed number of cases, where it occurred. A cluster points to a common source.</b></div></div>
+    <div class="reveal"><div class="q">Scatter Diagram</div>
+      <svg viewBox="0 0 280 200" aria-hidden="true"><path d="M30 10 V180 H270" fill="none" stroke="#15201B" stroke-width="3"/><path d="M40 168 L262 30" stroke="#BE651F" stroke-width="3" stroke-dasharray="8 6"/><g fill="#0C5E4E"><circle cx="50" cy="160" r="6"/><circle cx="68" cy="140" r="6"/><circle cx="80" cy="152" r="6"/><circle cx="98" cy="126" r="6"/><circle cx="112" cy="134" r="6"/><circle cx="130" cy="106" r="6"/><circle cx="146" cy="114" r="6"/><circle cx="160" cy="90" r="6"/><circle cx="178" cy="96" r="6"/><circle cx="196" cy="70" r="6"/><circle cx="214" cy="78" r="6"/><circle cx="232" cy="52" r="6"/><circle cx="250" cy="46" r="6"/></g></svg>
+      <div class="a"><b>The relationship between two variables. If the dots cluster round a straight line, the relationship is linear; if they do not, there is probably none.</b></div></div>
+  </div>
+  <aside class="notes"><p>0:45–0:49. Park: pictograms "are a popular method of presenting data to the "man in the street" and to those who cannot understand orthodox charts ... a picture of doctor to represent the population per physician ... Fractions of the picture can be used to represent numbers smaller than the value of a whole symbol. In essence, pictograms are a form of bar charts." Statistical maps: "When statistical data refer to geographic administrative areas, it is presented either as "Shaded Maps" or "Dot maps" according to suitability. The shaded maps are used to present data of varying size." Scatter: Park's example shows a positive correlation between fat and sugar intake in the average diets of 41 countries (Yudkin, 1964); "If the dots cluster round a straight line, it shows evidence of a relationship of a linear nature. If there is no such cluster, it is probable that there is no relationship between the variables." The dot-map drawing echoes John Snow's map of cholera deaths around a pump (C10). Correlation is taken further in J07.</p></aside>
+</section>
+
+<section data-title="Which Chart?" data-tab="Tap a Card, Then a Box" data-src="Park 28e, Ch 21: charts and diagrams; Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019 (bar charts for non-continuous variables, histograms for continuous). Teaching examples">
+  <h2 class="xs">Which <em>Chart?</em></h2>
+  <div class="srt" id="wcS">
+    <div class="spool">
+      <button class="sc" data-z="h" data-fb="Histogram: birth weight is continuous.">Birth weights of 320 newborns</button>
+      <button class="sc" data-z="l" data-fb="Line: a trend over time.">Monthly malaria cases over five years</button>
+      <button class="sc" data-z="b" data-fb="Bar: separate categories, compared side by side.">Anaemia prevalence in five states</button>
+      <button class="sc" data-z="s" data-fb="Scatter: two variables measured on the same countries.">Fat intake against sugar intake, 41 countries</button>
+      <button class="sc" data-z="p" data-fb="Pie, at a pinch: four parts of one whole. A component bar also works.">A district health budget, split four ways</button>
+      <button class="sc" data-z="h" data-fb="Histogram: a continuous measurement, grouped.">Haemoglobin of 200 schoolgirls</button>
+      <button class="sc" data-z="l" data-fb="Line: infant mortality year by year.">Infant mortality rate, 2011 to 2023</button>
+      <button class="sc" data-z="b" data-fb="Bar: one value for each vaccine.">Coverage of five vaccines</button>
+      <button class="sc" data-z="s" data-fb="Scatter: one dot per student.">Height against weight of 60 students</button>
+      <button class="sc" data-z="h" data-fb="Histogram: diastolic pressure is a continuous measurement.">Diastolic BP of 500 women aged 45–64</button>
+      <button class="sc" data-z="l" data-fb="Line: daily counts over a year.">Daily OPD attendance over a year</button>
+      <button class="sc" data-z="p" data-fb="Pie, at a pinch: the shares of a single whole.">Share of hospital deaths by five causes</button>
+    </div>
+    <div class="szs">
+      <div class="sz" data-z="b"><h4>Bar Chart</h4><div class="sub">Compare categories</div><div class="szl"></div></div>
+      <div class="sz" data-z="h"><h4>Histogram</h4><div class="sub">Spread of a continuous variable</div><div class="szl"></div></div>
+      <div class="sz" data-z="l"><h4>Line Diagram</h4><div class="sub">Trend over time</div><div class="szl"></div></div>
+      <div class="sz" data-z="p"><h4>Pie Chart</h4><div class="sub">Parts of one whole, few parts</div><div class="szl"></div></div>
+      <div class="sz" data-z="s"><h4>Scatter Diagram</h4><div class="sub">Two variables together</div><div class="szl"></div></div>
+    </div>
+    <p class="sfb">Tap a card, then its box.<button class="btn sm srs">Reset</button></p>
+  </div>
+  <aside class="notes"><p>0:49–0:55. Kaliyadan and Kulkarni: bar charts for non-continuous variables and histograms for continuous ones; pie charts show "how a total quantity is divided among its constituent variables"; scatter diagrams show the relationship between two variables. Expect debate on the two pie cards: a bar chart or a component bar would serve as well, and many statisticians would prefer it. The anaemia card could also be a shaded map if there were many states. The rule underneath: first decide the type of variable (J1), then the purpose (compare, show spread, show trend, show parts, show relationship).</p></aside>
+</section>
+
+<section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on this lecture">
+  <h2 class="xs">Quick Check</h2>
+  <div class="cols c3 g28 top qc3">
+    <div class="mcq" data-ans="2"><p>In a histogram, the frequency of each class is shown by the block's:</p>
+      <button class="opt">Height</button>
+      <button class="opt">Width</button>
+      <button class="opt">Area</button>
+      <button class="opt">Colour</button>
+      <p class="fb" data-fb="Area. With equal class widths, height tells the same story; with unequal widths, only area is right."></p></div>
+    <div class="mcq" data-ans="1"><p>Joining the mid-points of the tops of histogram blocks gives a:</p>
+      <button class="opt">Line diagram</button>
+      <button class="opt">Frequency polygon</button>
+      <button class="opt">Pie chart</button>
+      <button class="opt">Scatter diagram</button>
+      <p class="fb" data-fb="A frequency polygon: the same distribution, drawn as a line."></p></div>
+    <div class="mcq" data-ans="1"><p>The value axis of a bar chart must start at:</p>
+      <button class="opt">The smallest value</button>
+      <button class="opt">Zero</button>
+      <button class="opt">Any round number</button>
+      <button class="opt">The mean</button>
+      <p class="fb" data-fb="Zero: a bar's length is the value. Cut the axis and the bars mislead."></p></div>
+  </div>
+  <aside class="notes"><p>0:55–0:58. Question 1 checks the definition of a histogram. Question 2 checks the frequency polygon. Question 3 checks honest axes.</p></aside>
+</section>
+
+<section data-title="Take-Home" data-src="Summary of this lecture">
+  <h2 class="xs">Take-Home</h2>
+  <ol class="steps" style="font-size:28px">
+    <li>Raw numbers say little. <b>Arrange them</b>, first in a table.</li>
+    <li>A good table is <b>numbered</b>, <b>titled</b>, clearly headed, ordered, vertical, and has a <b>source</b>.</li>
+    <li>Group data into <b>5 to 20</b> equal class intervals. The table shows concentration, range and shape.</li>
+    <li><b>Bars</b> for categories, <b>histograms</b> for continuous data, <b>lines</b> for trends, <b>scatter</b> for two variables together.</li>
+    <li>Bars <b>start at zero</b>. Prefer bars to pies.</li>
+  </ol>
+  <aside class="notes"><p>0:58–1:00. Field task: for the research question you wrote after J1, draw the empty shells of the tables you will need (number, title, headings, footnote) and sketch one chart for each main variable. Bring them to J3, where the numbers get summarised.</p></aside>
+</section>
+
+<script>
+(function(){const $=i=>document.getElementById(i);
+const stop=e=>e.stopPropagation();
+const NS='http://www.w3.org/2000/svg';
+/* sorter */
+function sorter(id,done){const r=$(id),chips=[...r.querySelectorAll('.sc')],zones=[...r.querySelectorAll('.sz')],pool=r.querySelector('.spool'),fb=r.querySelector('.sfb'),btn=r.querySelector('.srs'),start=fb.innerHTML.replace(btn.outerHTML,'');let sel=null;
+const say=h=>{fb.innerHTML=h;fb.appendChild(btn);};
+chips.forEach(c=>c.addEventListener('click',e=>{if(c.classList.contains('ok'))return;stop(e);if(sel===c){c.classList.remove('sel');sel=null;return;}chips.forEach(x=>x.classList.remove('sel'));sel=c;c.classList.add('sel');}));
+zones.forEach(z=>z.addEventListener('click',e=>{stop(e);if(!sel)return;const c=sel;sel=null;c.classList.remove('sel');
+if(c.dataset.z===z.dataset.z){c.classList.add('ok');z.querySelector('.szl').appendChild(c);const n=chips.filter(x=>x.classList.contains('ok')).length;say((c.dataset.fb||'Right.')+(n===chips.length?' <b>'+done+'</b>':''));}
+else{c.classList.add('wrong');say('Not there. Try another box.');setTimeout(()=>c.classList.remove('wrong'),600);}}));
+btn.addEventListener('click',e=>{stop(e);sel=null;chips.forEach(c=>{c.classList.remove('ok','sel','wrong');pool.appendChild(c);});say(start);});}
+sorter('wcS','All twelve placed. Decide the type of variable first, then the purpose.');
+/* polio ages */
+const AGES=[8,24,18,5,6,12,4,3,3,2,3,23,9,18,16,1,2,3,5,11,13,15,9,11,11,7,10,6,9,5,16,20,4,3,3,3,10,3,2,1,6,9,3,7,14,8,1,4,6,4,15,22,2,1,4,7,1,12,3,23,4,19,6,2,2,4,14,2,2,21,3,2,9,3,2,1,7,19];
+const GR=['0–4','5–9','10–14','15–19','20–24'];
+function tally(n){let h='';const full=Math.floor(n/5),r=n%5;
+const g=k=>{let s='<svg width="'+(k*7+6)+'" height="26" viewBox="0 0 '+(k*7+6)+' 26">';for(let i=0;i<Math.min(k,4);i++)s+='<line x1="'+(4+i*7)+'" y1="3" x2="'+(4+i*7)+'" y2="23" stroke="#15201B" stroke-width="2.4"/>';if(k===5)s+='<line x1="1" y1="20" x2="30" y2="6" stroke="#BE651F" stroke-width="2.4"/>';return s+'</svg>';};
+for(let i=0;i<full;i++)h+=g(5);if(r)h+=g(r);return h;}
+let awSorted=false,awCounted=false,awGuess=-1;
+const awV=[...document.querySelectorAll('#awV button')];
+function awDraw(){const a=awSorted?[...AGES].sort((x,y)=>x-y):AGES;$('awG').innerHTML=a.map(v=>'<span'+(awSorted?' class="g'+Math.floor(v/5)+'"':'')+'>'+v+'</span>').join('');}
+function awTable(){const c=[0,0,0,0,0];AGES.forEach(v=>c[Math.floor(v/5)]++);$('awT').querySelector('tbody').innerHTML=c.map((n,k)=>'<tr><td>'+GR[k]+'</td><td>'+tally(n)+'</td><td>'+n+'</td></tr>').join('')+'<tr><td><b>Total</b></td><td></td><td><b>78</b></td></tr>';return c;}
+function awReset(){awSorted=false;awCounted=false;awGuess=-1;awV.forEach(b=>b.classList.remove('on'));$('awV').style.display='';$('awT').classList.remove('on');$('awH').textContent='Your Guess';$('awF').innerHTML='Guess first. Then sort, then count.';awDraw();}
+awV.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);if(awCounted)return;awGuess=k;awV.forEach(x=>x.classList.toggle('on',x===b));$('awF').innerHTML='Your guess: <b>'+GR[k]+'</b>. Now sort the numbers.';}));
+$('awS').addEventListener('click',e=>{stop(e);awSorted=true;awDraw();$('awF').innerHTML='Sorted, and coloured by five-year group. Now count.';});
+$('awC').addEventListener('click',e=>{stop(e);awSorted=true;awDraw();awCounted=true;awTable();$('awV').style.display='none';$('awT').classList.add('on');$('awH').textContent='Frequency Table';
+$('awF').innerHTML=(awGuess===0?'<b>Right:</b> ':awGuess>0?'<b>Not '+GR[awGuess]+'.</b> ':'')+'<b>0–4 years</b> holds 35 of 78, nearly half.';});
+$('awZ').addEventListener('click',e=>{stop(e);awReset();});
+awReset();
+/* fix this table */
+const fz=[...document.querySelectorAll('#fxB .fz')],prl=[...document.querySelectorAll('#fxP div')];
+const FX={ab:['ab','<b>No number and no title.</b> Every table needs both: "Table 1" and a brief, self-explanatory title.'],
+c:['c','<b>Unclear headings.</b> "St." and "Pop" should say State and Population.'],c2:['c','<b>Unclear headings.</b> "St." and "Pop" should say State and Population.'],
+d:['d','<b>No order.</b> Arrange by size, or alphabetically, or by region.'],
+g:['g','<b>Horizontal.</b> A vertical table is easier to scan, top to bottom.'],
+h:['h','<b>No footnote, no source.</b> Where do the numbers come from, and when?']};
+const fxGroups=['ab','c','d','g','h'];
+function fxFound(){return fxGroups.filter(k=>fz.some(z=>z.classList.contains('found')&&FX[z.dataset.f][0]===k)).length;}
+fz.forEach(z=>z.addEventListener('click',e=>{stop(e);const d=FX[z.dataset.f];fz.filter(x=>FX[x.dataset.f][0]===d[0]).forEach(x=>x.classList.add('found'));
+d[0].split('').forEach(p=>prl.forEach(r=>{if(r.dataset.p===p)r.classList.add('on');}));const n=fxFound();$('fxC').textContent=n;
+$('fxT').innerHTML=d[1]+(n===5?' <b>All five found.</b> Now fix it.':'');}));
+$('fxF').addEventListener('click',e=>{stop(e);const on=$('fxB').classList.toggle('fixed');$('fxF').textContent=on?'Show the Faulty One':'Fix It';
+$('fxT').innerHTML=on?'<b>Numbered, titled, clearly headed, ordered by size, vertical, with a footnote and source.</b>':'Tap anything that is wrong with this table.';});
+$('fxZ').addEventListener('click',e=>{stop(e);fz.forEach(z=>z.classList.remove('found'));prl.forEach(r=>r.classList.remove('on'));$('fxC').textContent='0';$('fxB').classList.remove('fixed');$('fxF').textContent='Fix It';$('fxT').innerHTML='Tap anything that is wrong with this table.';});
+/* stem and leaf */
+const SL=[56,34,48,43,87,78,54,62,61,59];let slN=0,slSorted=false;
+function slDraw(){const rows={};for(let s=3;s<=8;s++)rows[s]=[];SL.slice(0,slN).forEach((v,k)=>rows[Math.floor(v/10)].push([v%10,k===slN-1]));
+$('slB').innerHTML=Object.keys(rows).map(s=>{let l=rows[s];if(slSorted)l=[...l].sort((a,b)=>a[0]-b[0]);return '<tr><td>'+s+'</td><td>'+l.map(x=>'<span'+(x[1]&&!slSorted?' class="nw"':'')+'>'+x[0]+'</span>').join('')+'</td></tr>';}).join('');
+$('slV').innerHTML=SL.map((v,k)=>'<span class="'+(k<slN-1?'used':k===slN-1?'now':'')+'">'+v+'</span>').join('');
+$('slA').textContent=slN===SL.length?'All Added':'Add the Next Value';}
+$('slA').addEventListener('click',e=>{stop(e);if(slN===SL.length)return;slN++;slSorted=false;slDraw();const v=SL[slN-1];
+$('slT').innerHTML=slN===SL.length?'<b>All ten added.</b> Now sort the leaves in each row.':v+' kg: stem <b>'+Math.floor(v/10)+'</b>, leaf <b>'+(v%10)+'</b>.';});
+$('slO').addEventListener('click',e=>{stop(e);slSorted=true;slDraw();$('slT').innerHTML=slN===SL.length?'<b>Every value is still there.</b> Turn the display on its side: it is a histogram.':'Leaves sorted. Add the rest.';});
+$('slZ').addEventListener('click',e=>{stop(e);slN=0;slSorted=false;slDraw();$('slT').innerHTML='Add the values one by one.';});
+slDraw();
+/* chart helpers */
+const T=(x,y,s,o)=>{o=o||{};return '<text x="'+x+'" y="'+y+'" font-family="'+(o.f||'IBM Plex Sans')+'" font-size="'+(o.s||20)+'" fill="'+(o.c||'#15201B')+'" text-anchor="'+(o.a||'middle')+'"'+(o.w?' font-weight="'+o.w+'"':'')+'>'+s+'</text>';};
+function axes(x0,x1,y0,y1,lo,hi,step,fmt,lab){let s='';for(let v=lo;v<=hi+1e-9;v+=step){const y=y1-(v-lo)/(hi-lo)*(y1-y0);s+='<line x1="'+x0+'" y1="'+y+'" x2="'+x1+'" y2="'+y+'" stroke="'+(v===lo?'#15201B':'#D7DCD1')+'" stroke-width="'+(v===lo?2.5:1.2)+'"/>'+T(x0-12,y+6,fmt(v),{a:'end',s:18,f:'IBM Plex Mono',c:'#4B5A52'});}
+if(lab)s+='<text transform="translate(24,'+((y0+y1)/2)+') rotate(-90)" font-family="IBM Plex Sans" font-size="19" fill="#4B5A52" text-anchor="middle">'+lab+'</text>';return s;}
+/* bar charts */
+const VAC=[['BCG',95.2,95.0],['Measles 1',87.9,91.7],['Pentavalent 3',87.0,89.2],['Hep B birth dose',67.4,77.6],['Measles 2',58.6,71.8]];
+const AGEC=[['NFHS-5 (2019–21)',26.5,61.7,11.8],['NFHS-6 (2023–24)',25.5,61.6,12.9]];
+const BCT={s:'<b>Simple bar chart:</b> one bar for each category, separated by spaces. Children who received each vaccine, NFHS-6 (2023–24): aged 12–23 months, or 24–35 for the second measles dose.',
+m:'<b>Multiple bar chart:</b> two or more bars grouped together, here one for each survey. The biggest gains are in the second measles dose and the hepatitis B birth dose.',
+c:'<b>Component bar chart:</b> each bar is a whole, divided into its parts. The household population by age group; the share aged 60 or above is growing.'};
+function bc(t){const X0=110,X1=1270,Y0=30,Y1=380;let s=axes(X0,X1,Y0,Y1,0,100,20,v=>v+'%','Per cent');
+const y=v=>Y1-v/100*(Y1-Y0);
+if(t==='s'){const bw=(X1-X0)/5;VAC.forEach((d,k)=>{const cx=X0+bw*(k+.5),h=d[2];s+='<rect x="'+(cx-62)+'" y="'+y(h)+'" width="124" height="'+(Y1-y(h))+'" fill="#0C5E4E"/>'+T(cx,y(h)-10,h.toFixed(1),{s:22,w:600,c:'#0C5E4E'})+T(cx,Y1+34,d[0],{s:21});});}
+if(t==='m'){const bw=(X1-X0)/5;VAC.forEach((d,k)=>{const cx=X0+bw*(k+.5);[[d[1],'#9CC3B8',-1],[d[2],'#0C5E4E',1]].forEach(b=>{const x=b[2]<0?cx-88:cx+4;s+='<rect x="'+x+'" y="'+y(b[0])+'" width="84" height="'+(Y1-y(b[0]))+'" fill="'+b[1]+'"/>'+T(x+42,y(b[0])-8,b[0].toFixed(1),{s:19,w:600,c:b[2]<0?'#4B5A52':'#0C5E4E'});});s+=T(cx,Y1+34,d[0],{s:21});});
+s+='<rect x="840" y="0" width="22" height="22" fill="#9CC3B8"/>'+T(870,18,'NFHS-5 (2019–21)',{a:'start',s:19})+'<rect x="1066" y="0" width="22" height="22" fill="#0C5E4E"/>'+T(1096,18,'NFHS-6 (2023–24)',{a:'start',s:19});}
+if(t==='c'){const cols=['#BE651F','#0C5E4E','#08493C'],names=['Under 15','15–59','60 or above'];AGEC.forEach((d,k)=>{const cx=X0+(X1-X0)*(k===0?.3:.62);let acc=0;[d[1],d[2],d[3]].forEach((v,j)=>{const yb=y(acc),yt=y(acc+v);s+='<rect x="'+(cx-110)+'" y="'+yt+'" width="220" height="'+(yb-yt)+'" fill="'+cols[j]+'" stroke="#F4F5F1" stroke-width="2"/>'+T(cx,(yb+yt)/2+8,v.toFixed(1)+'%',{s:22,w:600,c:'#fff'});acc+=v;});s+=T(cx,Y1+34,d[0],{s:21});});
+names.forEach((n,j)=>{s+='<rect x="1060" y="'+(110+j*44)+'" width="24" height="24" fill="'+cols[j]+'"/>'+T(1094,(128+j*44),n,{a:'start',s:20});});}
+$('bcV').innerHTML=s;$('bcT').innerHTML=BCT[t];document.querySelectorAll('.bcc .btn').forEach(b=>b.classList.toggle('on',b.dataset.t===t));}
+document.querySelectorAll('.bcc .btn').forEach(b=>b.addEventListener('click',e=>{stop(e);bc(b.dataset.t);}));bc('s');
+/* histogram */
+let hgW=5,hgPoly=false;
+const HGT={2:'<b>2-year classes: 13 groups.</b> Detailed, but ragged for only 78 values.',3:'<b>3-year classes: 9 groups.</b> The peak at 3–5 years shows.',5:'<b>5-year classes: 5 groups,</b> the minimum for small data. The shape is clear: most cases are under five.',10:'<b>10-year classes: 3 groups.</b> Too few: the peak under five disappears into 0–9.'};
+function hg(){const X0=110,X1=1270,Y0=30,Y1=370,AX=30;const c={};AGES.forEach(v=>{const k=Math.floor(v/hgW);c[k]=(c[k]||0)+1;});const K=Math.floor(24/hgW);const mx=Math.max(...Object.values(c));const top=Math.ceil(mx/10)*10;
+let s=axes(X0,X1,Y0,Y1,0,top,10,v=>v,'Patients');const x=a=>X0+a/AX*(X1-X0),y=v=>Y1-v/top*(Y1-Y0);const pts=[];
+for(let k=0;k<=K;k++){const n=c[k]||0,xa=x(k*hgW),xb=x((k+1)*hgW);s+='<rect x="'+xa+'" y="'+y(n)+'" width="'+(xb-xa)+'" height="'+(Y1-y(n))+'" fill="#0C5E4E" fill-opacity="'+(hgPoly?.45:.9)+'" stroke="#F4F5F1" stroke-width="2"/>'+T((xa+xb)/2,y(n)-8,n,{s:19,w:600,c:'#0C5E4E'});pts.push([(xa+xb)/2,y(n)]);}
+for(let a=0;a<=AX;a+=5)s+='<line x1="'+x(a)+'" y1="'+Y1+'" x2="'+x(a)+'" y2="'+(Y1+8)+'" stroke="#15201B" stroke-width="2"/>'+T(x(a),Y1+32,a,{s:19,f:'IBM Plex Mono',c:'#4B5A52'});
+s+=T((X0+X1)/2,Y1+66,'Age (completed years)',{s:20,c:'#4B5A52'});
+if(hgPoly){s+='<polyline points="'+pts.map(p=>p.join(',')).join(' ')+'" fill="none" stroke="#BE651F" stroke-width="5" stroke-linejoin="round"/>'+pts.map(p=>'<circle cx="'+p[0]+'" cy="'+p[1]+'" r="8" fill="#BE651F"/>').join('');}
+$('hgV').innerHTML=s;$('hgT').innerHTML=HGT[hgW]+(hgPoly?' The <b>frequency polygon</b> joins the mid-points of the block tops.':'');
+document.querySelectorAll('.hgc .btn[data-w]').forEach(b=>b.classList.toggle('on',+b.dataset.w===hgW));$('hgP').textContent=hgPoly?'Hide the Polygon':'Show the Polygon';}
+document.querySelectorAll('.hgc .btn[data-w]').forEach(b=>b.addEventListener('click',e=>{stop(e);hgW=+b.dataset.w;hg();}));
+$('hgP').addEventListener('click',e=>{stop(e);hgPoly=!hgPoly;hg();});hg();
+/* zero or not */
+const SR=[[1901,972],[1911,964],[1921,955],[1931,950],[1941,945],[1951,946],[1961,941],[1971,930],[1981,934],[1991,927],[2001,933],[2011,943]];let zrT='line',zrA=900;
+const ZRT={'line900':'<b>A line diagram</b> shows a trend over time. Starting the axis above zero is acceptable for a line, if it is clearly labelled: the eye reads the slope.',
+'line0':'<b>Honest, but flat.</b> The fall from 972 to 927 almost vanishes. For a line, zooming in is allowed.',
+'bar0':'<b>Honest.</b> Each bar\'s length matches its value. But a 5% fall is hard to see.',
+'bar900':'<b>Misleading.</b> The 1901 bar now looks about 2.7 times the 1991 bar, yet 972 is only about 5% more than 927. Bars must start at zero.'};
+function zr(){const X0=110,X1=1270,Y0=20,Y1=370,lo=zrA,hi=1000;let s=axes(X0,X1,Y0,Y1,lo,hi,lo===0?200:20,v=>v,'Females per 1,000 males');
+const bw=(X1-X0)/SR.length,x=k=>X0+bw*(k+.5),y=v=>Y1-(v-lo)/(hi-lo)*(Y1-Y0);
+if(zrT==='bar')SR.forEach((d,k)=>{s+='<rect x="'+(x(k)-34)+'" y="'+y(d[1])+'" width="68" height="'+(Y1-y(d[1]))+'" fill="#0C5E4E"/>';});
+else s+='<polyline points="'+SR.map((d,k)=>x(k)+','+y(d[1])).join(' ')+'" fill="none" stroke="#0C5E4E" stroke-width="5" stroke-linejoin="round"/>'+SR.map((d,k)=>'<circle cx="'+x(k)+'" cy="'+y(d[1])+'" r="8" fill="#0C5E4E"/>').join('');
+SR.forEach((d,k)=>{s+=T(x(k),y(d[1])-14,d[1],{s:18,w:600,c:'#BE651F',f:'IBM Plex Mono'})+T(x(k),Y1+32,d[0],{s:19,f:'IBM Plex Mono',c:'#4B5A52'});});
+$('zrV').innerHTML=s;$('zrT').innerHTML=ZRT[zrT+zrA];document.querySelectorAll('.hgc .btn[data-z]').forEach(b=>b.classList.toggle('on',b.dataset.z===zrT));document.querySelectorAll('.hgc .btn[data-a]').forEach(b=>b.classList.toggle('on',+b.dataset.a===zrA));}
+document.querySelectorAll('.hgc .btn[data-z]').forEach(b=>b.addEventListener('click',e=>{stop(e);zrT=b.dataset.z;zr();}));
+document.querySelectorAll('.hgc .btn[data-a]').forEach(b=>b.addEventListener('click',e=>{stop(e);zrA=+b.dataset.a;zr();}));zr();
+/* pie or bar */
+const PB=[['A',21],['B',19],['C',22],['D',18],['E',20]],PC=['#0C5E4E','#BE651F','#3D6E7A','#7FB3A6','#E9B98D'];let pbBars=false,pbG=-1;
+function pb(){let s='';if(!pbBars){const cx=300,cy=220,r=200;let a0=-Math.PI/2;PB.forEach((d,k)=>{const a1=a0+d[1]/100*2*Math.PI,lg=(a1-a0)>Math.PI?1:0,mid=(a0+a1)/2;
+s+='<path d="M'+cx+' '+cy+' L'+(cx+r*Math.cos(a0))+' '+(cy+r*Math.sin(a0))+' A'+r+' '+r+' 0 '+lg+' 1 '+(cx+r*Math.cos(a1))+' '+(cy+r*Math.sin(a1))+' Z" fill="'+PC[k]+'" stroke="#F4F5F1" stroke-width="3"/>'+T(cx+r*.68*Math.cos(mid),cy+r*.68*Math.sin(mid)+12,d[0],{s:34,w:600,c:'#fff',f:'Fraunces'});a0=a1;});}
+else{const X0=60,Y1=380,bw=100;s+='<line x1="40" y1="'+Y1+'" x2="590" y2="'+Y1+'" stroke="#15201B" stroke-width="2.5"/>';PB.forEach((d,k)=>{const h=d[1]*15,x=X0+k*bw+10;s+='<rect x="'+x+'" y="'+(Y1-h)+'" width="76" height="'+h+'" fill="'+PC[k]+'"/>'+T(x+38,Y1+34,d[0],{s:30,w:600,f:'Fraunces'})+T(x+38,Y1-h-10,d[1]+'%',{s:21,w:600,c:'#15201B'});});}
+$('pbV').innerHTML=s;$('pbS').textContent=pbBars?'Show as a Pie':'Show as Bars';}
+const pbb=[...document.querySelectorAll('#pbB button')];
+pbb.forEach((b,k)=>b.addEventListener('click',e=>{stop(e);pbG=k;pbb.forEach(x=>x.classList.toggle('on',x===b));$('pbT').innerHTML='You chose <b>'+PB[k][0]+'</b>. Now switch to bars and check.';}));
+$('pbS').addEventListener('click',e=>{stop(e);pbBars=!pbBars;pb();if(pbBars)$('pbT').innerHTML=(pbG===2?'<b>Right: C, at 22%.</b> ':pbG>=0?'<b>It was C, at 22%.</b> ':'<b>C, at 22%.</b> ')+'On bars the order is obvious; on a pie, five similar angles are hard to rank.';else $('pbT').innerHTML='Guess from the pie first.';});
+pb();
+})();
+</script>

@@ -34,6 +34,14 @@ for p in sorted(Path(__file__).resolve().parent.parent.glob("src/*.html")):
     for rx, name in [(LABELS, "label"), (SRCNAMES, "source name in body")]:
         for m in re.finditer(rx, text, re.I if name == "label" else 0):
             report(p.stem, name, text[max(0, m.start() - 50):m.end() + 30].replace("\n", " "))
+    # on-screen strings the tag stripper misses: feedback attributes and script string literals
+    shown = [m.group(1) for m in re.finditer(r'data-(?:fb|t|ok|msg|why|tip)="([^"]*)"', t_nometa)]
+    for sc in re.findall(r"<script>(.*?)</script>", t_nometa, flags=re.S):
+        shown += [m.group(1) for m in re.finditer(r"'((?:[^'\\\n]|\\.){6,})'", sc)]
+    for s_ in shown:
+        for rx, name in [(LABELS, "label in feedback"), (SRCNAMES, "source name in feedback")]:
+            for m in re.finditer(rx, s_, re.I if name.startswith("label") else 0):
+                report(p.stem, name, s_[max(0, m.start() - 50):m.end() + 30])
     if re.search(r'class="eyebrow"', t):
         report(p.stem, "eyebrow used", "")
     for m in re.finditer(OPENERS, t_nometa):
