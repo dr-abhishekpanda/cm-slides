@@ -17,7 +17,7 @@ Sampling (CM 6.4) is left to J05, and tests of significance (CM 6.3) to J06 and 
 
 **From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages:**
 
-When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the printed 28th-edition pages. The wording is the same in both editions.
+Every Park quotation in this deck has been checked against your photographs of the printed 28th-edition pages.
 
 - The distinction between data, information and intelligence, with the two quotations on pages 8 and 9 (printed page 983).
 - The definitions of primary and secondary data, with the census and hospital-records example (page 10; printed pages 987 and 988).

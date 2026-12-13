@@ -1,6 +1,6 @@
 # CM Lecture Decks
 
-One-hour interactive lecture decks for Community Medicine (MBBS). The decks are organised by topic and mapped to the NMC CBME 2024 competencies. Content follows Park's Textbook of PSM first, then other standard textbooks, then current Government of India and WHO sources.
+One-hour interactive lecture decks for Community Medicine (MBBS). The decks are organised by topic and mapped to the NMC CBME 2024 competencies. Content follows Park's Textbook of Preventive and Social Medicine (28th edition, 2025) first, then other standard textbooks, then current Government of India and WHO sources.
 
 ## Layout
 
@@ -72,6 +72,7 @@ Only public-domain, CC0, CC BY and CC BY-SA files are accepted. To use your own 
 
 - Verbatim textbook text appears in quotation marks; the source is named in the page footer.
 - No source names in slide bodies; speaker notes may name them.
+- Park is cited from the 28th edition (2025) only.
 - Local figures appear as `[INSERT: …]` placeholders, never invented numbers.
 
 Prepared by: Dr. Abhishek Panda, MD Community Medicine · support@dr-abhishekpanda-cm.app · #CM-APP

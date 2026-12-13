@@ -12,7 +12,7 @@
 
 **From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages (printed pages 988 to 990):**
 
-When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the 28th-edition pages. The wording is the same.
+Every Park quotation in this deck has been checked against your photographs of the printed 28th-edition pages.
 
 - The opening sentence on arranging data "purposively", and the definition of a table (section page 3 notes).
 - The eight general principles of designing tables, (a) to (h), quoted in full in the notes for page 4.
@@ -20,7 +20,7 @@ When I built this deck, I checked the quotations against a chapter file that tur
 - The frequency distribution table, class intervals, "a maximum of 20 groups ... a minimum of 5 groups", equal class intervals and the merits of the table (page 5 notes).
 - The list of 78 ages of polio patients and Park's Table 3 (pages 2 and 9). See the count difference below.
 - Bar charts (simple, multiple, component), the histogram ("The area of each block or rectangle is proportional to the frequency"), the frequency polygon, the line diagram, the pie chart ("extremely popular with the laity, but not with statisticians"), the pictogram, shaded and dot maps, and the scatter diagram with its source (Yudkin, Lancet 1964). These are quoted in the notes for pages 8 to 13.
-- Fig. 1, a simple bar chart of India's sex ratio (printed page 989). It plots 972 in 1901 to 933 in 2001, and adds a 2011 bar of 940, the provisional Census figure, under a title that still says 1901 to 2001. Page 10 now takes its series from this figure, with the final 2011 figure of 943; the source line and the notes say so. The earlier source, Park 27e Chapter 8, is gone from the deck. See the axis point below.
+- Fig. 1, a simple bar chart of India's sex ratio (printed page 989). It plots 972 in 1901 to 933 in 2001, and adds a 2011 bar of 940, the provisional Census figure, under a title that still says 1901 to 2001. Page 10 now takes its series from this figure, with the final 2011 figure of 943; the source line and the notes say so. See the axis point below.
 
 **From two other textbooks in your Drive folder (added in this review):**
 

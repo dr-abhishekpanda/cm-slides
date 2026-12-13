@@ -18,7 +18,7 @@
 
 **From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages (printed pages 990 to 993):**
 
-When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the 28th-edition pages. The numbers are the same. Two quotations needed correcting:
+Every Park quotation and number in this deck has been checked against your photographs of the printed 28th-edition pages. Two quotations needed correcting:
 
 - The list of averages now reads "(1) The Arithmetic Mean, (2) Median, and (3) The Mode". The deck had dropped "(1) The".
 - The definition of the SD now reads "Root-Means-Square-Deviation". The 28th edition prints it with spaced dashes ("Root – Means – Square – Deviation"), which the deck writes as hyphens. The deck had "Root-Means Square-Deviation".
