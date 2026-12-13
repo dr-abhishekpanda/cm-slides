@@ -1,6 +1,6 @@
 # CM Lecture Deck Repository: Topic Map
 
-**Status:** Approved v1.0. Built so far: Parts C, D, E, G and H, and B17 (see `index.html`). Topic-wise, ordered by Park 28e chapters. Each row is one one-hour interactive lecture (LGT). SGT/DOAP sessions are not listed separately.
+**Status:** Approved v1.0. Built so far: Parts C, D, E, F, G and H, and B17 (see `index.html`). Topic-wise, ordered by Park 28e chapters. Each row is one one-hour interactive lecture (LGT). SGT/DOAP sessions are not listed separately.
 **Codes:** NMC CBME 2024, Vol II, Community Medicine (20 topics, 136 competencies).
 **Count:** 133 lectures in total.
 
