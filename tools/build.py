@@ -51,14 +51,26 @@ def embed(m):
     return f'src="data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}"'
 
 
+PRESENTER = ('<div class="presenter" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" '
+             'aria-label="Presenter\'s name, designation and affiliation" '
+             'data-ph="[Presenter\'s Name, Designation &amp; Affiliation]" '
+             'title="Click to type the presenter\'s name, designation and affiliation"></div>')
+
+
+def run_head(first, second=None):
+    """Running head: first part teal, second part amber (styled in deck.css)."""
+    s = f"<b>{first}</b>" + (f'<span class="dot"> · </span><span class="r2">{second}</span>' if second else "")
+    return f'<div class="run"><span>{s}</span><span class="pn"></span></div>'
+
+
 def slide(attrs, body, short):
     a = dict(re.findall(r'([\w-]+)="([^"]*)"', attrs))
     title = a.get("data-title", "")
     run = a.get("data-run", title)
     cls = a.get("class", "")
-    head = f'<div class="run"><span><b>{short}</b> · {run}</span><span class="pn"></span></div>'
+    head = run_head(short, run)
     if "section" in cls.split():
-        head = f'<div class="run"><span><b>{short}</b></span><span class="pn"></span></div>'
+        head = run_head(short)
     foot = ""
     srcs = [f'<span class="src">{a["data-src"]}</span>'] if a.get("data-src") else []
     imgs = []
@@ -91,18 +103,34 @@ def build(path):
     if sm:
         script, rest = sm.group(1), rest[:sm.start()]
     short = meta["short"]
-    slides = [slide(a, b, short) for a, b in re.findall(r"<section([^>]*)>(.*?)</section>", rest, re.S)]
+    found = re.findall(r"<section([^>]*)>(.*?)</section>", rest, re.S)
+    slides = [slide(a, b, short) for a, b in found]
     codes = "".join(f'<span class="chip">{c}</span>' for c in meta.get("codes", []))
-    title = (f'<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · {meta.get("part","")}</span>'
-             f'<span class="pn"></span></div>{meta.get("art","")}<h1{' class="long"' if len(re.sub(r"<[^>]+>", "", meta["title"])) > 26 else ""}>{meta["title"]}</h1><p class="sub">{meta.get("sub","")}</p>'
-             f'<div class="codes">{codes}</div><div class="by">{AUTHOR}</div><div class="tag">#CM-APP</div>'
-             f'<aside class="notes"><p>{meta.get("notes","")}</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>')
+    # Contents page (page 2): the topic list from meta "sub", each item linked to its page
+    items = [x.strip() for x in meta.get("sub", "").split(";") if x.strip()]
+    contents = ""
+    if len(items) >= 3:
+        norm = lambda s: re.sub(r"[^a-z0-9]+", " ", html.unescape(re.sub(r"<[^>]+>", "", s)).lower()).strip()
+        where = {}
+        for j, (a, _) in enumerate(found):
+            where.setdefault(norm(dict(re.findall(r'([\w-]+)="([^"]*)"', a)).get("data-title", "")), j + 3)
+        lis = "".join(f'<li><a class="ti" href="#s{where[norm(it)]}"><span class="pg">{where[norm(it)]:02d}</span><span>{it}</span></a></li>'
+                      if norm(it) in where else f'<li><span class="ti"><span class="pg"></span><span>{it}</span></span></li>' for it in items)
+        contents = (f'<section class="slide contents" data-title="Contents">{run_head(short, "Contents")}'
+                    f'<h2>Contents</h2><ol class="toc-list{" many" if len(items) > 14 else ""}">{lis}</ol>'
+                    '<aside class="notes"><p>The topics for this hour. Each one links to its page; O opens the full page list.</p></aside></section>')
+    sub = "" if contents or not meta.get("sub") else f'<p class="sub">{meta["sub"]}</p>'
+    title = (f'<section class="slide title" data-title="Title">{run_head("Community Medicine", meta.get("part", ""))}'
+             f'{meta.get("art","")}<h1{' class="long"' if len(re.sub(r"<[^>]+>", "", meta["title"])) > 26 else ""}>{meta["title"]}</h1>{sub}'
+             f'<div class="codes">{codes}</div>{PRESENTER}<div class="tag">#CM-APP</div>'
+             f'<aside class="notes"><p>{meta.get("notes","")}</p><p>Before you start, click the line at the bottom left and type your name, designation and affiliation; this browser remembers it for every deck.</p>'
+             '<p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>')
     refs = "".join(f"<li>{r}</li>" for r in meta.get("refs", []))
-    ref = (f'<section class="slide" data-title="References"><div class="run"><span><b>{short}</b> · References</span><span class="pn"></span></div>'
+    ref = (f'<section class="slide" data-title="References">{run_head(short, "References")}'
            f'<h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px">{refs}</ol>'
            f'<div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6">{AUTHOR}</div>'
            f'<div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>')
-    body = "\n".join([title] + slides + [ref])
+    body = "\n".join([title] + ([contents] if contents else []) + slides + [ref])
     body = re.sub(r'src="img/([^"]+)"', embed, body)
     page_title = html.unescape(re.sub(r"<[^>]+>", "", meta["title"])).strip()
     inner = (f'<title>{page_title}</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n'
@@ -116,7 +144,7 @@ def build(path):
     OUT.mkdir(exist_ok=True); ART.mkdir(parents=True, exist_ok=True)
     (OUT / path.name).write_text(full)
     (ART / path.name).write_text(inner)
-    print(f"built {path.stem}: {len(slides) + 2} slides, {len(full)//1024} KB")
+    print(f"built {path.stem}: {len(slides) + 2 + bool(contents)} slides, {len(full)//1024} KB")
 
 
 if __name__ == "__main__":

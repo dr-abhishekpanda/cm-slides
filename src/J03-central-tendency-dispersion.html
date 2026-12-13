@@ -163,17 +163,17 @@
   <h2 class="xs">Which Average <em>When?</em></h2>
   <div class="srt" id="waS">
     <div class="spool">
-      <button class="sc" data-z="md" data-fb="Median: one patient who stays for months would drag the mean.">Days in ICU after organophosphorus poisoning</button>
+      <button class="sc" data-z="md" data-fb="Median: one patient who stays for months would drag the mean.">Days in ICU after<br>organophosphorus poisoning</button>
       <button class="sc" data-z="mn" data-fb="Mean: a measurement with a roughly symmetric spread.">Haemoglobin of 200 schoolgirls</button>
       <button class="sc" data-z="mo" data-fb="Mode: blood groups have no order, so only the commonest makes sense.">Blood groups of 300 donors</button>
       <button class="sc" data-z="md" data-fb="Median: a few rich households pull the mean up.">Monthly income of households in a village</button>
       <button class="sc" data-z="mn" data-fb="Mean: close to symmetric; report it with the SD.">Birth weights of 320 newborns</button>
-      <button class="sc" data-z="md" data-fb="Median: a few late cases make a long tail to the right.">Incubation periods in a food poisoning outbreak</button>
+      <button class="sc" data-z="md" data-fb="Median: a few late cases make a long tail to the right.">Incubation periods<br>in a food poisoning outbreak</button>
       <button class="sc" data-z="mo" data-fb="Mode: complaints are categories with no order.">Commonest complaint in an OPD</button>
       <button class="sc" data-z="mn" data-fb="Mean: symmetric, with no extreme values.">Heights of 60 medical students</button>
       <button class="sc" data-z="md" data-fb="Median: ordered categories, without equal distances between them.">Pain rated none, mild, moderate or severe</button>
       <button class="sc" data-z="md" data-fb="Median: one outlier moves the mean, not the median.">Weights of 15 children, one of them 86 kg</button>
-      <button class="sc" data-z="mo" data-fb="Mode: methods are categories with no order.">Contraceptive method used by 400 couples</button>
+      <button class="sc" data-z="mo" data-fb="Mode: methods are categories with no order.">Contraceptive method<br>used by 400 couples</button>
       <button class="sc" data-z="mn" data-fb="Mean: a symmetric measurement in healthy people.">Pulse rates of 100 healthy students</button>
     </div>
     <div class="szs">
@@ -299,19 +299,19 @@
 <section data-title="Quick Check" data-tab="Tap an Option" data-src="Teaching questions based on this lecture">
   <h2 class="xs">Quick Check</h2>
   <div class="cols c3 g28 top qc3">
-    <div class="mcq" data-ans="2"><p>In a distribution with a long tail to the right, the largest of the three averages is usually the:</p>
+    <div class="mcq" data-ans="2"><p>In a distribution with a long tail<br>to the right, the largest of the<br>three averages is usually the:</p>
       <button class="opt">Mode</button>
       <button class="opt">Median</button>
       <button class="opt">Mean</button>
       <button class="opt">They are equal</button>
       <p class="fb" data-fb="The mean: the tail pulls it furthest."></p></div>
-    <div class="mcq" data-ans="1"><p>The deviations of a set of values from their mean add up to:</p>
+    <div class="mcq" data-ans="1"><p>The deviations of a set of values<br>from their mean add up to:</p>
       <button class="opt">The range</button>
       <button class="opt">Zero</button>
       <button class="opt">The SD</button>
       <button class="opt">n − 1</button>
       <p class="fb" data-fb="Zero, always. So the mean deviation ignores the signs, and the SD squares them."></p></div>
-    <div class="mcq" data-ans="2"><p>One very large value is added to a set of values. Which changes least?</p>
+    <div class="mcq" data-ans="2"><p>One very large value is added<br>to a set of values.<br>Which changes least?</p>
       <button class="opt">The mean</button>
       <button class="opt">The range</button>
       <button class="opt">The median</button>
@@ -325,8 +325,8 @@
   <h2 class="xs">Take-Home</h2>
   <ol class="steps" style="font-size:27px">
     <li>Describe a set of measurements with a <b>centre</b> and a <b>spread</b>, always together, with n.</li>
-    <li><b>Mean:</b> uses every value, but extreme values pull it. <b>Median:</b> the middle value, robust to outliers. <b>Mode:</b> the commonest value, the only average for categories with no order.</li>
-    <li><b>Symmetric data:</b> mean (SD). <b>Skewed data:</b> median (IQR). The tail names the skew, and the mean follows the tail.</li>
+    <li><b>Mean:</b> uses every value, but extreme values pull it.<br><b>Median:</b> the middle value, robust to outliers.<br><b>Mode:</b> the commonest value, the only average for categories with no order.</li>
+    <li><b>Symmetric data:</b> mean (SD). <b>Skewed data:</b> median (IQR).<br>The tail names the skew, and the mean follows the tail.</li>
     <li><b>SD:</b> deviations, squares, sum, divide by n − 1, square root.</li>
     <li><b>Box plot:</b> the median, the quartiles, the whiskers and the outliers in one picture.</li>
   </ol>
@@ -364,10 +364,10 @@ ic();
 /* mean, median, mode */
 const DBP=[83,75,81,79,71,95,75,77,84,90],D20=[85,75,81,79,71,95,75,77,75,90,71,75,79,95,75,77,84,75,81,75];
 let avM='mean',av9=false;const avX=v=>80+(v-69)*(1180/28);
-const AVT={mean:'<b>Mean = 810 ÷ 10 = 81.0 mmHg.</b> Every value counts, and the mean is their balance point. One abnormal value can pull it, as the incomes showed.',
-median:'<b>Median = (79 + 81) ÷ 2 = 80 mmHg.</b> Arrange the values in order first. With an even number of values, take the average of the two middle ones.',
-median9:'<b>Median = 79 mmHg,</b> the 5th of 9 values in order. With an odd number of values, the middle one is the median.',
-mode:'<b>Mode = 75 mmHg:</b> 7 of these 20 readings. Easy to see and not affected by extreme values, but often poorly defined, so it is little used in medical statistics.'};
+const AVT={mean:'<b>Mean = 810 ÷ 10 = 81.0 mmHg.</b><br>Every value counts, and the mean is their balance point. One abnormal value can pull it, as the incomes showed.',
+median:'<b>Median = (79 + 81) ÷ 2 = 80 mmHg.</b><br>Arrange the values in order first. With an even number of values, take the average of the two middle ones.',
+median9:'<b>Median = 79 mmHg,</b> the 5th of 9 values in order.<br>With an odd number of values, the middle one is the median.',
+mode:'<b>Mode = 75 mmHg:</b> 7 of these 20 readings.<br>Easy to see and not affected by extreme values, but often poorly defined, so it is little used in medical statistics.'};
 function av(){const d=avM==='mode'?D20:(avM==='median'&&av9?DBP.slice(0,9):DBP),srt=d.slice().sort((a,b)=>a-b),n=srt.length;
 const mid=avM==='median'?(n%2?[(n-1)/2]:[n/2-1,n/2]):[],tiles=avM==='mean'?d:srt;
 $('avK').innerHTML=tiles.map((v,i)=>'<span class="tk'+((avM==='median'&&mid.includes(i))||(avM==='mode'&&v===75)?' md':'')+'">'+v+'</span>').join('');
@@ -449,11 +449,11 @@ $('sdN').addEventListener('click',e=>{stop(e);sdN=!sdN;sdb();});sdb();
 /* quartiles and box plot */
 const KW=[30,35,37,38,38,38,42,42,44,46,47,48,51,53,86];let bxS=0,bxO=false;
 const bX=v=>70+(v-25)*(1190/65),mIdx=(s,k)=>k%2?[s+(k-1)/2]:[s+k/2-1,s+k/2];
-const BXT=['Weights of 15 children, in kg, in order. Find the middle value, then the middle of each half.',
-'<b>Median = 42 kg,</b> the 8th of 15 values: seven lie below it and seven above. It is the 50th percentile.',
-'<b>Q1 = 38 kg and Q3 = 48 kg:</b> the middles of the lower and upper seven values, the 25th and 75th percentiles. The interquartile range, 10 kg, holds the middle half of the children.',
-'<b>The box plot:</b> the box spans Q1 to Q3, the line inside is the median, and the whiskers reach the lowest and highest values within 1.5 × IQR of the box. The 86 lies beyond 48 + 15 = 63, so it is drawn as an outlier.'];
-const BXO='<b>Without the 86:</b> the mean falls from 45.0 to 42.1 kg and the SD halves, from 13.0 to 6.5. The median stays at 42, and the IQR changes by 1 kg. The median and IQR are robust.';
+const BXT=['Weights of 15 children, in kg, in order.<br>Find the middle value, then the middle of each half.',
+'<b>Median = 42 kg,</b> the 8th of 15 values: seven lie below it and seven above.<br>It is the 50th percentile.',
+'<b>Q1 = 38 kg and Q3 = 48 kg:</b> the middles of the lower and upper seven values, the 25th and 75th percentiles.<br>The interquartile range, 10 kg, holds the middle half of the children.',
+'<b>The box plot:</b> the box spans Q1 to Q3, the line inside is the median, and the whiskers reach the lowest and highest values within 1.5 × IQR of the box.<br>The 86 lies beyond 48 + 15 = 63, so it is drawn as an outlier.'];
+const BXO='<b>Without the 86:</b> the mean falls from 45.0 to 42.1 kg and the SD halves, from 13.0 to 6.5.<br>The median stays at 42, and the IQR changes by 1 kg. The median and IQR are robust.';
 function bx(){const a=bxO?KW.slice(0,14):KW,n=a.length,h=Math.floor(n/2),md=mIdx(0,n),q1=mIdx(0,h),q3=mIdx(Math.ceil(n/2),h);
 const val=ix=>ix.reduce((p,i)=>p+a[i],0)/ix.length,M=val(md),Q1=val(q1),Q3=val(q3),iqr=Q3-Q1,fen=Q3+1.5*iqr,lof=Q1-1.5*iqr;
 const inF=a.filter(v=>v<=fen&&v>=lof),wLo=Math.min(...inF),wHi=Math.max(...inF),outs=a.filter(v=>v>fen||v<lof);
@@ -489,7 +489,7 @@ s+=T(280,336,'Age in completed years',{s:16,c:'#4B5A52'});
 [['mode',3,'Mode 3','#15201B','end',62],['median',6,'Median 6','#08493C','middle',40],['mean',7.83,'Mean 7.8','#BE651F','start',62]].forEach(d=>{if(!dsO[d[0]])return;const x=X(d[1]);
 s+='<line x1="'+x+'" y1="'+(d[5]+6)+'" x2="'+x+'" y2="290" stroke="'+d[3]+'" stroke-width="3"/>'+T(d[4]==='end'?x-5:d[4]==='start'?x+5:x,d[5],d[2],{a:d[4],s:17,w:600,c:d[3]});});
 $('dsH').innerHTML=s;}
-const dsT0='Work out each measure from the sorted list, then tap to check it. Then answer the two questions.';
+const dsT0='Work out each measure from the sorted list, then tap to check it.<br>Then answer the two questions.';
 const dsTiles=[...document.querySelectorAll('#dsG .dst')];
 dsTiles.forEach(t=>t.addEventListener('click',e=>{stop(e);const o=t.classList.toggle('open');t.querySelector('b').textContent=o?t.dataset.v:'?';if(t.dataset.k){dsO[t.dataset.k]=o;dsDraw();}}));
 const DSOK={dsQ1:'<b>Right:</b> mean 7.8, median 6, mode 3. Mode, then median, then mean, from left to right: the order of a tail to the right.',dsQ2:'<b>Right:</b> with a long tail, the median and IQR describe the typical patient better than the mean and SD.'};

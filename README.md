@@ -42,6 +42,10 @@ node tools/layout_check.js decks/*.html     # content running into the footer or
 node tools/qa.js decks/*.html               # click every widget; report script errors, NaN output, overflow
 ```
 
+```bash
+node tools/wrap_check.js decks/X.html       # lines that end in one stray word, or sentences that could start on a new line
+```
+
 ## Presenting
 
 | Key | Action |
@@ -53,6 +57,7 @@ node tools/qa.js decks/*.html               # click every widget; report script 
 | F | Full screen |
 | B | Blank screen |
 | Click the clock | Start or pause the 60-minute timer |
+| Click the line at the bottom of page 1 | Type the presenter's name, designation and affiliation (remembered by this browser for every deck) |
 
 Optional live polls: set `window.POLL_URL` in the built deck (or in `tools/build.py`) to a Mentimeter, Slido or Google Form link. A QR code then appears on pages that have a poll box.
 
@@ -74,5 +79,16 @@ Only public-domain, CC0, CC BY and CC BY-SA files are accepted. To use your own 
 - No source names in slide bodies; speaker notes may name them.
 - Park is cited from the 28th edition (2025) only.
 - Local figures appear as `[INSERT: …]` placeholders, never invented numbers.
+
+## Page Design Rules
+
+- **Page 1, title:** the title, the CBME codes and an editable line, [Presenter's Name, Designation & Affiliation]. No author byline here.
+- **Page 2, Contents:** built from the `sub` list in the meta block. Each topic links to its page.
+- **Last page, References:** the "Prepared by" byline and #CM-APP.
+- **Running head:** larger, in two colours. The first part is teal ("Community Medicine" on the title page, the deck's short title elsewhere); the second part is amber (the Part, or the page topic).
+- **Title and page headings:** bold, teal, upright. No italics.
+- **Section headings** (the Part pages): amber, upright.
+- **Line breaks by sense:** in ledes, prompts, captions and cards, start a new sentence or phrase on a new line where it reads better. Lines need not be the same length.
+- No eyebrows. Page numbers read "PAGE 03".
 
 Prepared by: Dr. Abhishek Panda, MD Community Medicine · support@dr-abhishekpanda-cm.app · #CM-APP

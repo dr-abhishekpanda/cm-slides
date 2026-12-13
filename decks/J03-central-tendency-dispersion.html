@@ -16,6 +16,7 @@
   --line:#D7DCD1; --line-soft:#E4E7DD;
   --teal:#0C5E4E; --teal-deep:#08493C; --teal-tint:#DCEAE5;
   --amber:#BE651F; --amber-tint:#F0E2D2; --amber-soft:#E9B98D;
+  --teal-light:#6FBFA8; --amber-light:#E8A15E; /* brand teal and amber, lightened for the deep-teal section sheets */
   --danger:#A23B2B; --info:#3D6E7A;
   --surround:#18231E;
   --font-display:"Fraunces",Georgia,"Times New Roman",serif;
@@ -44,8 +45,11 @@ button{font:inherit;color:inherit}
 .slide::after{content:"";position:absolute;top:0;bottom:0;left:120px;width:2px;background:var(--amber);opacity:.35;pointer-events:none}
 .slide > *{position:relative;z-index:1}
 .run{position:absolute!important;top:40px;left:168px;right:120px;display:flex;justify-content:space-between;gap:30px;
-  font-family:var(--font-mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
-.run b{color:var(--teal);font-weight:500}
+  font-family:var(--font-mono);font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.run > span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run b{color:var(--teal);font-weight:600}
+.run .r2{color:var(--amber);font-weight:500}
+.run .pn{flex:none}
 .foot{position:absolute!important;left:168px;right:120px;bottom:26px;display:flex;flex-direction:column;gap:2px;
   font-family:var(--font-mono);font-size:15px;letter-spacing:.04em;color:var(--ink-faint);line-height:1.35}
 .foot span::before{color:var(--amber)}
@@ -60,6 +64,10 @@ h2{font-size:66px;line-height:1.04;letter-spacing:-.022em;margin-bottom:30px;max
 h3{font-size:40px;line-height:1.1;letter-spacing:-.012em}
 h2.s{font-size:54px} h2.xs{font-size:46px;margin-bottom:22px}
 em{font-style:italic;color:var(--teal)}
+/* title and page headings: bold, teal, upright throughout */
+h1,h2{font-weight:700;color:var(--teal)}
+h1{letter-spacing:-.022em} h2{letter-spacing:-.012em}
+h1 em,h2 em{font-style:normal;color:inherit}
 .am{color:var(--amber)} .tl{color:var(--teal)} .dg{color:var(--danger)}
 p{margin:0 0 18px;max-width:1180px}
 .lede{font-size:40px;color:var(--ink-soft);line-height:1.3}
@@ -89,6 +97,19 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.title .codes{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;max-width:900px}
 .slide.title .by{position:absolute!important;left:168px;bottom:64px;font-family:var(--font-mono);font-size:19px;letter-spacing:.03em;color:var(--ink-soft);line-height:1.6}
 .slide.title .by b{color:var(--ink);font-weight:500}
+.slide.title .presenter{position:absolute!important;left:156px;bottom:56px;min-width:660px;max-width:900px;min-height:54px;padding:8px 12px;
+  font-family:var(--font-body);font-size:28px;line-height:1.35;color:var(--ink);white-space:pre-line;
+  border:2px dashed transparent;border-radius:10px;cursor:text;outline:none}
+.slide.title .presenter:hover,.slide.title .presenter:focus{border-color:var(--line);background:rgba(255,255,255,.55)}
+.slide.title .presenter:empty::before,.slide.title .presenter.empty::before{content:attr(data-ph);color:var(--ink-faint)}
+
+/* contents sheet (page 2) */
+.slide.contents .toc-list{list-style:none;margin:6px 0 0;padding:0;columns:2;column-gap:72px;max-width:1312px}
+.slide.contents .toc-list li{break-inside:avoid;border-bottom:1px solid var(--line)}
+.slide.contents .toc-list .ti{display:flex;align-items:baseline;gap:22px;padding:13px 8px;font-size:31px;line-height:1.25;color:var(--ink);text-decoration:none;border-radius:8px}
+.slide.contents .toc-list a.ti:hover,.slide.contents .toc-list a.ti:focus-visible{background:var(--teal-tint);color:var(--teal)}
+.slide.contents .toc-list .pg{flex:none;width:44px;font-family:var(--font-mono);font-size:22px;letter-spacing:.04em;color:var(--amber)}
+.slide.contents .toc-list.many .ti{font-size:27px;padding:9px 8px}
 .slide.title .tag{position:absolute!important;right:120px;bottom:64px;font-family:var(--font-mono);font-size:22px;letter-spacing:.14em;color:var(--amber)}
 .slide.title .art{position:absolute!important;right:110px;top:140px;width:560px;height:560px}
 
@@ -96,9 +117,11 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.section{background:var(--teal-deep);color:#EAF2EE}
 .slide.section::before{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
 .slide.section::after{background:var(--amber-soft);opacity:.5}
-.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--amber-soft)}
-.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:italic;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
-.slide.section h2{font-size:104px;color:#F4F5F1;margin-top:150px;max-width:950px}
+.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--teal-light)} .slide.section .run .r2{color:var(--amber-light)}
+.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:normal;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
+/* section headings: amber, upright */
+.slide.section h2{font-size:104px;color:var(--amber-light);font-weight:450;margin-top:150px;max-width:950px}
+.slide.section h2 em{color:inherit;font-style:normal}
 .slide.section p{color:rgba(234,242,238,.82);font-size:36px;max-width:820px}
 .slide.section em{color:var(--amber-soft)}
 
@@ -342,8 +365,9 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
 </head>
 <body>
 <div id="viewport"><div id="stage">
-<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · Biostatistics</span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M70 400 C110 400 130 150 190 140 C250 130 290 260 360 330 C410 380 460 395 500 400 Z' fill='#DCEAE5' stroke='#0C5E4E' stroke-width='8'/><line x1='186' y1='142' x2='186' y2='400' stroke='#15201B' stroke-width='6'/><line x1='233' y1='158' x2='233' y2='400' stroke='#0C5E4E' stroke-width='6'/><line x1='274' y1='210' x2='274' y2='400' stroke='#BE651F' stroke-width='6'/><path d='M60 400 H510' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/><line x1='100' y1='468' x2='170' y2='468' stroke='#BE651F' stroke-width='6'/><line x1='300' y1='468' x2='400' y2='468' stroke='#BE651F' stroke-width='6'/><rect x='170' y='440' width='130' height='56' fill='#F0E2D2' stroke='#BE651F' stroke-width='6'/><line x1='225' y1='440' x2='225' y2='496' stroke='#0C5E4E' stroke-width='6'/><circle cx='470' cy='468' r='11' fill='none' stroke='#BE651F' stroke-width='6'/></svg><h1 class="long">Central Tendency <br>and <em>Dispersion</em></h1><p class="sub">What Is the Typical Income?; Mean, Median and Mode; Which Average When?; Shape Moves the Averages; Same Mean, Different Spread; Range and Mean Deviation; Build the Standard Deviation; Quartiles and the Box Plot; Describe This Data Set</p><div class="codes"><span class="chip">CM 6.4</span><span class="chip">CM 6.6</span></div><div class="by"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 6 min, the three averages 9, which average 6, shape 5, same mean and different spread 3, range and mean deviation 5, standard deviation 9, quartiles and box plot 7, describing a data set 6, quick check 2, take-home 2.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
-<section class="slide has-tab" data-title="What Is the Typical Income?"><div class="run"><span><b>Central Tendency and Dispersion</b> · Opening Case</span><span class="pn"></span></div>
+<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b><span class="dot"> · </span><span class="r2">Biostatistics</span></span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M70 400 C110 400 130 150 190 140 C250 130 290 260 360 330 C410 380 460 395 500 400 Z' fill='#DCEAE5' stroke='#0C5E4E' stroke-width='8'/><line x1='186' y1='142' x2='186' y2='400' stroke='#15201B' stroke-width='6'/><line x1='233' y1='158' x2='233' y2='400' stroke='#0C5E4E' stroke-width='6'/><line x1='274' y1='210' x2='274' y2='400' stroke='#BE651F' stroke-width='6'/><path d='M60 400 H510' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/><line x1='100' y1='468' x2='170' y2='468' stroke='#BE651F' stroke-width='6'/><line x1='300' y1='468' x2='400' y2='468' stroke='#BE651F' stroke-width='6'/><rect x='170' y='440' width='130' height='56' fill='#F0E2D2' stroke='#BE651F' stroke-width='6'/><line x1='225' y1='440' x2='225' y2='496' stroke='#0C5E4E' stroke-width='6'/><circle cx='470' cy='468' r='11' fill='none' stroke='#BE651F' stroke-width='6'/></svg><h1 class="long">Central Tendency <br>and <em>Dispersion</em></h1><div class="codes"><span class="chip">CM 6.4</span><span class="chip">CM 6.6</span></div><div class="presenter" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Presenter's name, designation and affiliation" data-ph="[Presenter's Name, Designation &amp; Affiliation]" title="Click to type the presenter's name, designation and affiliation"></div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 6 min, the three averages 9, which average 6, shape 5, same mean and different spread 3, range and mean deviation 5, standard deviation 9, quartiles and box plot 7, describing a data set 6, quick check 2, take-home 2.</p><p>Before you start, click the line at the bottom left and type your name, designation and affiliation; this browser remembers it for every deck.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
+<section class="slide contents" data-title="Contents"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Contents</span></span><span class="pn"></span></div><h2>Contents</h2><ol class="toc-list"><li><a class="ti" href="#s3"><span class="pg">03</span><span>What Is the Typical Income?</span></a></li><li><a class="ti" href="#s5"><span class="pg">05</span><span>Mean, Median and Mode</span></a></li><li><a class="ti" href="#s6"><span class="pg">06</span><span>Which Average When?</span></a></li><li><a class="ti" href="#s7"><span class="pg">07</span><span>Shape Moves the Averages</span></a></li><li><a class="ti" href="#s9"><span class="pg">09</span><span>Same Mean, Different Spread</span></a></li><li><a class="ti" href="#s10"><span class="pg">10</span><span>Range and Mean Deviation</span></a></li><li><a class="ti" href="#s11"><span class="pg">11</span><span>Build the Standard Deviation</span></a></li><li><a class="ti" href="#s12"><span class="pg">12</span><span>Quartiles and the Box Plot</span></a></li><li><a class="ti" href="#s13"><span class="pg">13</span><span>Describe This Data Set</span></a></li></ol><aside class="notes"><p>The topics for this hour. Each one links to its page; O opens the full page list.</p></aside></section>
+<section class="slide has-tab" data-title="What Is the Typical Income?"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Opening Case</span></span><span class="pn"></span></div>
   <h2 class="xs">What Is the <em>Typical Income?</em></h2>
   <div class="icw">
     <div>
@@ -368,7 +392,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <p>An average "implies a value in the distribution, around which the other values are distributed".</p>
   <aside class="notes"><p>0:06. Park: "The word "average" implies a value in the distribution, around which the other values are distributed. It gives a mental picture of the central value. There are several kinds of averages, of which the commonly used are: (1) The Arithmetic Mean, (2) Median, and (3) The Mode." The measures of central tendency answer one question: what single value best represents the group?</p></aside>
 </section>
-<section class="slide has-tab" data-title="Mean, Median and Mode"><div class="run"><span><b>Central Tendency and Dispersion</b> · Mean, Median and Mode</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Mean, Median and Mode"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Mean, Median and Mode</span></span><span class="pn"></span></div>
   <h2 class="xs">Mean, Median <em>and Mode</em></h2>
   <div class="tbar" id="avB"><button class="btn sm on" data-v="mean">Mean</button><button class="btn sm" data-v="median">Median</button><button class="btn sm" data-v="mode">Mode</button><span class="sep"></span><button class="btn sm amber" id="avN">Use 9 Values</button></div>
   <div id="avK"></div>
@@ -377,21 +401,21 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <aside class="notes"><p>0:06–0:15. Mean: "the diastolic blood pressure of 10 individuals was 83, 75, 81, 79, 71, 95, 75, 77, 84, 90. The total was 810. The mean is 810 divided by 10 which is 81.0." Park on its merits: "The advantages of the mean are that it is easy to calculate and understand. The disadvantages are that sometimes it may be unduly influenced by abnormal values in the distribution. Sometimes it may even look ridiculous; for instance, the average number of children born to a woman in a certain place was found to be 4.76, which never occurs in reality. Nevertheless, the arithmetic mean is by far the most useful of the statistical averages." The dot plot shows the mean as the balance point: the distances to the left of 81 exactly balance those to the right, which the second part of the lecture uses.</p>
   <p>Median: "the data is first arranged in an ascending or descending order of magnitude, and then the value of the middle observation is located". With 9 readings the median is 79; with 10, "the median will be 79+81 divided by 2 which is 80". The 9 readings used here are the first nine of the ten. Mode: in Park's 20 readings, 75 occurs 7 times. "The advantages of mode are that it is easy to understand, and is not affected by the extreme items. The disadvantages are that the exact location is often uncertain and is often not clearly defined. Therefore, mode is not often used in biological or medical statistics." A set can have two modes (bimodal) or none.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: diastolic blood pressure of 10 individuals (mean and median), 9 individuals (median) and 20 individuals (mode)</span></div><div class="tab">Tap Each Average</div></section>
-<section class="slide has-tab" data-title="Which Average When?"><div class="run"><span><b>Central Tendency and Dispersion</b> · Which Average When?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Which Average When?"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Which Average When?</span></span><span class="pn"></span></div>
   <h2 class="xs">Which Average <em>When?</em></h2>
   <div class="srt" id="waS">
     <div class="spool">
-      <button class="sc" data-z="md" data-fb="Median: one patient who stays for months would drag the mean.">Days in ICU after organophosphorus poisoning</button>
+      <button class="sc" data-z="md" data-fb="Median: one patient who stays for months would drag the mean.">Days in ICU after<br>organophosphorus poisoning</button>
       <button class="sc" data-z="mn" data-fb="Mean: a measurement with a roughly symmetric spread.">Haemoglobin of 200 schoolgirls</button>
       <button class="sc" data-z="mo" data-fb="Mode: blood groups have no order, so only the commonest makes sense.">Blood groups of 300 donors</button>
       <button class="sc" data-z="md" data-fb="Median: a few rich households pull the mean up.">Monthly income of households in a village</button>
       <button class="sc" data-z="mn" data-fb="Mean: close to symmetric; report it with the SD.">Birth weights of 320 newborns</button>
-      <button class="sc" data-z="md" data-fb="Median: a few late cases make a long tail to the right.">Incubation periods in a food poisoning outbreak</button>
+      <button class="sc" data-z="md" data-fb="Median: a few late cases make a long tail to the right.">Incubation periods<br>in a food poisoning outbreak</button>
       <button class="sc" data-z="mo" data-fb="Mode: complaints are categories with no order.">Commonest complaint in an OPD</button>
       <button class="sc" data-z="mn" data-fb="Mean: symmetric, with no extreme values.">Heights of 60 medical students</button>
       <button class="sc" data-z="md" data-fb="Median: ordered categories, without equal distances between them.">Pain rated none, mild, moderate or severe</button>
       <button class="sc" data-z="md" data-fb="Median: one outlier moves the mean, not the median.">Weights of 15 children, one of them 86 kg</button>
-      <button class="sc" data-z="mo" data-fb="Mode: methods are categories with no order.">Contraceptive method used by 400 couples</button>
+      <button class="sc" data-z="mo" data-fb="Mode: methods are categories with no order.">Contraceptive method<br>used by 400 couples</button>
       <button class="sc" data-z="mn" data-fb="Mean: a symmetric measurement in healthy people.">Pulse rates of 100 healthy students</button>
     </div>
     <div class="szs">
@@ -403,7 +427,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:15–0:21. Ali and Bhaskar: "Mean may be influenced profoundly by the extreme variables. For example, the average stay of organophosphorus poisoning patients in ICU may be influenced by a single patient who stays in ICU for around 5 months because of septicaemia. The extreme values are called outliers." The working rule: a measurement with a roughly symmetric spread, the mean; skewed data, outliers or ordered categories, the median; categories with no order, the mode, the only average that makes sense for them. Accept argument on the pain card: some teachers report the mode for ordinal data, but the median uses the order and is usually preferred. Kaliyadan and Kulkarni go further and call the median "the best measure of central tendency" of the three; most statisticians would say that the choice depends on the type and shape of the data, which is the next page.</p></aside>
 <div class="foot"><span class="src">Ali Z, Bhaskar SB, Indian J Anaesth 2016 (outliers and the mean: ICU stay); Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019 (outliers, mean and median). Teaching examples</span></div><div class="tab">Tap a Card, Then a Box</div></section>
-<section class="slide has-tab" data-title="Shape Moves the Averages"><div class="run"><span><b>Central Tendency and Dispersion</b> · Shape Moves the Averages</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Shape Moves the Averages"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Shape Moves the Averages</span></span><span class="pn"></span></div>
   <h2 class="xs">Shape Moves <em>the Averages</em></h2>
   <div class="tbar" id="shB"><button class="btn sm on" data-s="sym">Symmetric</button><button class="btn sm" data-s="pos">Tail to the Right</button><button class="btn sm" data-s="neg">Tail to the Left</button></div>
   <svg id="shV" viewBox="0 0 1300 372" role="img" aria-label="Distribution curve with the mode, median and mean marked"></svg>
@@ -415,7 +439,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <p>"There must be individual variations." The question is how to measure them.</p>
   <aside class="notes"><p>0:26. Park opens dispersion with a standard: "The daily calorie requirement of a normal adult doing sedentary work is laid down as 2,400 calories. This clearly is not universally true. There must be individual variations ... The questions that arise are: What is normal variation? And how to measure the variation?" The 2,400 figure is the textbook's illustration; check current ICMR-NIN values before quoting any requirement. Park lists the range, the mean or average deviation, and the standard deviation. The interquartile range follows from the median.</p></aside>
 </section>
-<section class="slide has-tab" data-title="Same Mean, Different Spread"><div class="run"><span><b>Central Tendency and Dispersion</b> · Same Mean, Different Spread</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Same Mean, Different Spread"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Same Mean, Different Spread</span></span><span class="pn"></span></div>
   <h2 class="xs">Same Mean, <em>Different Spread</em></h2>
   <p class="smi">Three groups of ten diastolic readings, in mmHg. Each group has a mean of 81.</p>
   <svg id="smV" viewBox="0 0 1300 345" role="img" aria-label="Three dot plots with the same mean and different spreads"></svg>
@@ -423,7 +447,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <div class="smf"><button class="btn solid" id="smB">Show the Spread</button><p id="smT"></p></div>
   <aside class="notes"><p>0:26–0:29. Group B is Park's set of ten diastolic readings. Groups A and C are made up so that their means are also exactly 81. Ask the class to describe each group in one number; when everyone says 81, show the spread. Group A: range 6, SD 1.8. Group B: range 24, SD 7.3. Group C: range 42, SD 13.1. A mean alone could hide a ward that holds both hypertensive and hypotensive patients.</p></aside>
 <div class="foot"><span class="src">Group B: Park 28e, Ch 21, diastolic blood pressure of 10 individuals. Groups A and C are illustrative</span></div><div class="tab">Show the Spread</div></section>
-<section class="slide has-tab" data-title="Range and Mean Deviation"><div class="run"><span><b>Central Tendency and Dispersion</b> · Range and Mean Deviation</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Range and Mean Deviation"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Range and Mean Deviation</span></span><span class="pn"></span></div>
   <h2 class="xs">Range and <em>Mean Deviation</em></h2>
   <div class="mdw">
     <table class="dvt" id="mdG">
@@ -445,7 +469,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:29–0:34. Park: "The range is by far the simplest measure of dispersion. It is defined as the difference between the highest and lowest figures in a given sample ... The range is expressed as 71 to 95 or by the actual difference (24). If we have grouped data, the range is taken as the difference between the mid-points of the extreme categories. The range is not of much practical importance, because it indicates only the extreme values between the two values and nothing about the dispersion of values between the two extreme values." Park's range example uses a slightly different set of ten readings, with 94 in place of 84; the range is 71 to 95 in both. Mean deviation: "It is the average of the deviations from the arithmetic mean", worked on the same ten readings. The deviations total 56 when the signs are ignored, and 56 ÷ 10 = 5.6 mmHg. The signed deviations always total zero, which is why the signs must go: the mean deviation drops them, and the standard deviation squares them. Mahajan: "Though simple and easy, mean deviation is not used in statistical analyses being of less mathematical value, particularly in drawing inferences."</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: the range and the mean deviation, diastolic blood pressure of 10 individuals; Mahajan's Methods in Biostatistics 8e, Ch 4</span></div><div class="tab">Next Step</div></section>
-<section class="slide has-tab" data-title="Build the Standard Deviation"><div class="run"><span><b>Central Tendency and Dispersion</b> · Build the Standard Deviation</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Build the Standard Deviation"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Build the Standard Deviation</span></span><span class="pn"></span></div>
   <h2 class="xs">Build the <em>Standard Deviation</em></h2>
   <div class="mdw">
     <table class="dvt" id="sdG">
@@ -469,7 +493,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <aside class="notes"><p>0:34–0:43. Park: the standard deviation "is defined as "Root-Means-Square-Deviation."" The steps: "(a) First of all, take the deviation of each value from the arithmetic mean ... (b) Then, square each deviation ... (c) Add up the squared deviations ... (d) Divide the result by the number of observations n [or (n-1) in case the sample size is less than 30] (e) Then take the square root, which gives the standard deviation." For these ten readings the sum of squares is 482; 482 ÷ 9 = 53.56; √53.56 = 7.32 mmHg. Park prints "53.55 = 7.31": 482 ÷ 9 is 53.555..., which rounds to 53.56, and its square root, 7.318, rounds to 7.32.</p>
   <p>On n − 1: Park keeps n for samples above 30 and uses n − 1 below that. Ali and Bhaskar explain n − 1 as the degrees of freedom. Mahajan's biostatistics textbook divides by "the number of observations minus one" for every sample, and calls the square root the "root-mean squared deviation". Statistical packages divide by n − 1 by default when they compute the SD of a sample; with large samples the two differ little. Strictly, n − 1 makes the variance an unbiased estimate of the population variance; the SD itself is still very slightly low. The variance is in squared units (mmHg²), which is why the square root is taken. "The larger the standard deviation, the greater the dispersion of values about the mean." The coefficient of variation, SD ÷ mean × 100 (here 9.0%), compares spread between variables measured in different units; it is not in Park's chapter, but Mahajan lists it among the measures of dispersion. The next lecture (J4) gives the SD its full meaning, through the normal curve.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: steps (a) to (e) for the standard deviation, diastolic blood pressure of 10 individuals; Ali Z, Bhaskar SB, Indian J Anaesth 2016 (n − 1 and degrees of freedom); Mahajan's Methods in Biostatistics 8e, Ch 4 (n − 1 for every sample)</span></div><div class="tab">Next Step</div></section>
-<section class="slide has-tab" data-title="Quartiles and the Box Plot"><div class="run"><span><b>Central Tendency and Dispersion</b> · Quartiles and the Box Plot</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Quartiles and the Box Plot"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Quartiles and the Box Plot</span></span><span class="pn"></span></div>
   <h2 class="xs">Quartiles and <em>the Box Plot</em></h2>
   <div class="tbar"><button class="btn sm" id="bxM">1 · Median</button><button class="btn sm" id="bxQ">2 · Quartiles</button><button class="btn sm" id="bxP">3 · Box Plot</button><span class="sep"></span><button class="btn sm amber" id="bxR">Remove the 86</button></div>
   <svg id="bxV" viewBox="0 0 1300 316" role="img" aria-label="Weights of 15 children as dots, with the quartiles and a box plot"></svg>
@@ -480,7 +504,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <aside class="notes"><p>0:43–0:50. Kaliyadan and Kulkarni's 15 weights, in order: 30, 35, 37, 38, 38, 38, 42, 42, 44, 46, 47, 48, 51, 53 and 86 kg. They give the mean (45), the median ("the 8th value – 42"), the mode (38) and the range (86 − 30 = 56), and define the interquartile range as the range "between the 25th percentile and 75th percentile". Ali and Bhaskar: "In percentiles, we rank the observations into 100 equal parts ... The median is the 50th percentile." The quartiles here are the medians of the lower and upper seven values: Q1 = 38, Q3 = 48. Software uses several rules and may give slightly different quartiles (Excel's QUARTILE.INC gives Q3 = 47.5 for these data), so say which rule you used.</p>
   <p>The box plot shown is the usual form: a box from Q1 to Q3, a line at the median, whiskers to the most extreme values within 1.5 × IQR of the box, and separate points beyond. Kaliyadan and Kulkarni describe the box plot as showing the mean as well; some versions add a marker for it. Growth charts use percentiles in the same way: a child on the 3rd percentile is lighter than 97 of 100 children of the same age and sex in the reference population.</p></aside>
 <div class="foot"><span class="src">Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019: weights of 15 paediatric patients; median, quartiles, interquartile range and the box plot. Ali Z, Bhaskar SB, Indian J Anaesth 2016 (percentiles)</span></div><div class="tab">Build the Box</div></section>
-<section class="slide has-tab" data-title="Describe This Data Set"><div class="run"><span><b>Central Tendency and Dispersion</b> · Describe This Data Set</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Describe This Data Set"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Describe This Data Set</span></span><span class="pn"></span></div>
   <h2 class="xs">Describe This <em>Data Set</em></h2>
   <div class="dsw">
     <div>
@@ -506,22 +530,22 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <aside class="notes"><p>0:50–0:56. CBME competency CM 6.6 asks every student to perform descriptive statistics on a given data set and interpret them. Use the sorted list of the 78 ages from the last lecture. The median is the mean of the 39th and 40th values (both 6). Q1 is the 20th value (3) and Q3 the 59th (11): the middles of the lower and upper 39 values. The range is 1 to 24 years, and the mode is 3 (12 patients). The mean is 611 ÷ 78 = 7.8 years and the SD 6.4; give the class these two rather than have them work them out. Let students find n, the range, the median and the quartiles themselves, then tap to check.</p>
   <p>A quick check from Altman and Bland: for a variable that cannot be negative, an SD more than half the mean suggests a skewed distribution; here it is 6.4 against 7.8. The write-up follows the usual reporting rule: the median (IQR) for skewed data, the mean (SD) for symmetric data, always with n.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: ages of 78 patients admitted to a hospital with poliomyelitis (summary measures worked out here from the printed list); Altman DG, Bland JM, BMJ 1996 (detecting skewness from summary information)</span></div><div class="tab">Tap, Choose, Write</div></section>
-<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Central Tendency and Dispersion</b> · Quick Check</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Quick Check</span></span><span class="pn"></span></div>
   <h2 class="xs">Quick Check</h2>
   <div class="cols c3 g28 top qc3">
-    <div class="mcq" data-ans="2"><p>In a distribution with a long tail to the right, the largest of the three averages is usually the:</p>
+    <div class="mcq" data-ans="2"><p>In a distribution with a long tail<br>to the right, the largest of the<br>three averages is usually the:</p>
       <button class="opt">Mode</button>
       <button class="opt">Median</button>
       <button class="opt">Mean</button>
       <button class="opt">They are equal</button>
       <p class="fb" data-fb="The mean: the tail pulls it furthest."></p></div>
-    <div class="mcq" data-ans="1"><p>The deviations of a set of values from their mean add up to:</p>
+    <div class="mcq" data-ans="1"><p>The deviations of a set of values<br>from their mean add up to:</p>
       <button class="opt">The range</button>
       <button class="opt">Zero</button>
       <button class="opt">The SD</button>
       <button class="opt">n − 1</button>
       <p class="fb" data-fb="Zero, always. So the mean deviation ignores the signs, and the SD squares them."></p></div>
-    <div class="mcq" data-ans="2"><p>One very large value is added to a set of values. Which changes least?</p>
+    <div class="mcq" data-ans="2"><p>One very large value is added<br>to a set of values.<br>Which changes least?</p>
       <button class="opt">The mean</button>
       <button class="opt">The range</button>
       <button class="opt">The median</button>
@@ -530,18 +554,18 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:56–0:58. Question 1 checks skew and the three averages. Question 2 checks the balance-point property of the mean. Question 3 checks which measures are robust to an outlier.</p></aside>
 <div class="foot"><span class="src">Teaching questions based on this lecture</span></div><div class="tab">Tap an Option</div></section>
-<section class="slide " data-title="Take-Home"><div class="run"><span><b>Central Tendency and Dispersion</b> · Take-Home</span><span class="pn"></span></div>
+<section class="slide " data-title="Take-Home"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">Take-Home</span></span><span class="pn"></span></div>
   <h2 class="xs">Take-Home</h2>
   <ol class="steps" style="font-size:27px">
     <li>Describe a set of measurements with a <b>centre</b> and a <b>spread</b>, always together, with n.</li>
-    <li><b>Mean:</b> uses every value, but extreme values pull it. <b>Median:</b> the middle value, robust to outliers. <b>Mode:</b> the commonest value, the only average for categories with no order.</li>
-    <li><b>Symmetric data:</b> mean (SD). <b>Skewed data:</b> median (IQR). The tail names the skew, and the mean follows the tail.</li>
+    <li><b>Mean:</b> uses every value, but extreme values pull it.<br><b>Median:</b> the middle value, robust to outliers.<br><b>Mode:</b> the commonest value, the only average for categories with no order.</li>
+    <li><b>Symmetric data:</b> mean (SD). <b>Skewed data:</b> median (IQR).<br>The tail names the skew, and the mean follows the tail.</li>
     <li><b>SD:</b> deviations, squares, sum, divide by n − 1, square root.</li>
     <li><b>Box plot:</b> the median, the quartiles, the whiskers and the outliers in one picture.</li>
   </ol>
   <aside class="notes"><p>0:58–1:00. Field task: take the main measured variable in the research question you wrote after J1. Decide now whether you will report it as the mean (SD) or the median (IQR), and write down why. In J4 the SD meets the normal curve.</p></aside>
 <div class="foot"><span class="src">Summary of this lecture</span></div></section>
-<section class="slide" data-title="References"><div class="run"><span><b>Central Tendency and Dispersion</b> · References</span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (measures of central tendency; measures of dispersion; the ages of 78 patients with poliomyelitis).</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>Ali Z, Bhaskar SB. Basic statistical tools in research and data analysis. <i>Indian J Anaesth</i>. 2016;60(9):662–9.</li><li>Altman DG, Bland JM. Detecting skewness from summary information. <i>BMJ</i>. 1996;313(7066):1200.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
+<section class="slide" data-title="References"><div class="run"><span><b>Central Tendency and Dispersion</b><span class="dot"> · </span><span class="r2">References</span></span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (measures of central tendency; measures of dispersion; the ages of 78 patients with poliomyelitis).</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>Ali Z, Bhaskar SB. Basic statistical tools in research and data analysis. <i>Indian J Anaesth</i>. 2016;60(9):662–9.</li><li>Altman DG, Bland JM. Detecting skewness from summary information. <i>BMJ</i>. 1996;313(7066):1200.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
 </div></div>
 <div id="notes" hidden></div>
 <div id="toc" hidden><ol id="tocList"></ol></div>
@@ -585,7 +609,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
   black.addEventListener('click',()=>black.hidden=true);
   addEventListener('keydown',e=>{
-    if(e.target.matches('input,textarea,select')) return;
+    if(e.target.matches('input,textarea,select')||e.target.isContentEditable) return;
     const k=e.key;
     if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
     else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
@@ -620,6 +644,17 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       else o.classList.add('wrong');
     }));
   });
+
+  /* presenter line on the title page: typed once, remembered by this browser for every deck */
+  const pr=document.querySelector('.presenter');
+  if(pr){const K='cmapp.presenter';
+    const upd=()=>pr.classList.toggle('empty',!pr.textContent.trim());
+    try{const v=localStorage.getItem(K); if(v) pr.textContent=v;}catch(e){}
+    upd();
+    pr.addEventListener('input',()=>{upd();try{const v=pr.innerText.trim(); if(v) localStorage.setItem(K,v); else localStorage.removeItem(K);}catch(e){}});
+    pr.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t);});
+    pr.addEventListener('keydown',e=>{if(e.key==='Escape') pr.blur();});
+  }
 
   /* optional live poll: set window.POLL_URL in the deck */
   const POLL=window.POLL_URL||'';
@@ -664,10 +699,10 @@ ic();
 /* mean, median, mode */
 const DBP=[83,75,81,79,71,95,75,77,84,90],D20=[85,75,81,79,71,95,75,77,75,90,71,75,79,95,75,77,84,75,81,75];
 let avM='mean',av9=false;const avX=v=>80+(v-69)*(1180/28);
-const AVT={mean:'<b>Mean = 810 ÷ 10 = 81.0 mmHg.</b> Every value counts, and the mean is their balance point. One abnormal value can pull it, as the incomes showed.',
-median:'<b>Median = (79 + 81) ÷ 2 = 80 mmHg.</b> Arrange the values in order first. With an even number of values, take the average of the two middle ones.',
-median9:'<b>Median = 79 mmHg,</b> the 5th of 9 values in order. With an odd number of values, the middle one is the median.',
-mode:'<b>Mode = 75 mmHg:</b> 7 of these 20 readings. Easy to see and not affected by extreme values, but often poorly defined, so it is little used in medical statistics.'};
+const AVT={mean:'<b>Mean = 810 ÷ 10 = 81.0 mmHg.</b><br>Every value counts, and the mean is their balance point. One abnormal value can pull it, as the incomes showed.',
+median:'<b>Median = (79 + 81) ÷ 2 = 80 mmHg.</b><br>Arrange the values in order first. With an even number of values, take the average of the two middle ones.',
+median9:'<b>Median = 79 mmHg,</b> the 5th of 9 values in order.<br>With an odd number of values, the middle one is the median.',
+mode:'<b>Mode = 75 mmHg:</b> 7 of these 20 readings.<br>Easy to see and not affected by extreme values, but often poorly defined, so it is little used in medical statistics.'};
 function av(){const d=avM==='mode'?D20:(avM==='median'&&av9?DBP.slice(0,9):DBP),srt=d.slice().sort((a,b)=>a-b),n=srt.length;
 const mid=avM==='median'?(n%2?[(n-1)/2]:[n/2-1,n/2]):[],tiles=avM==='mean'?d:srt;
 $('avK').innerHTML=tiles.map((v,i)=>'<span class="tk'+((avM==='median'&&mid.includes(i))||(avM==='mode'&&v===75)?' md':'')+'">'+v+'</span>').join('');
@@ -749,11 +784,11 @@ $('sdN').addEventListener('click',e=>{stop(e);sdN=!sdN;sdb();});sdb();
 /* quartiles and box plot */
 const KW=[30,35,37,38,38,38,42,42,44,46,47,48,51,53,86];let bxS=0,bxO=false;
 const bX=v=>70+(v-25)*(1190/65),mIdx=(s,k)=>k%2?[s+(k-1)/2]:[s+k/2-1,s+k/2];
-const BXT=['Weights of 15 children, in kg, in order. Find the middle value, then the middle of each half.',
-'<b>Median = 42 kg,</b> the 8th of 15 values: seven lie below it and seven above. It is the 50th percentile.',
-'<b>Q1 = 38 kg and Q3 = 48 kg:</b> the middles of the lower and upper seven values, the 25th and 75th percentiles. The interquartile range, 10 kg, holds the middle half of the children.',
-'<b>The box plot:</b> the box spans Q1 to Q3, the line inside is the median, and the whiskers reach the lowest and highest values within 1.5 × IQR of the box. The 86 lies beyond 48 + 15 = 63, so it is drawn as an outlier.'];
-const BXO='<b>Without the 86:</b> the mean falls from 45.0 to 42.1 kg and the SD halves, from 13.0 to 6.5. The median stays at 42, and the IQR changes by 1 kg. The median and IQR are robust.';
+const BXT=['Weights of 15 children, in kg, in order.<br>Find the middle value, then the middle of each half.',
+'<b>Median = 42 kg,</b> the 8th of 15 values: seven lie below it and seven above.<br>It is the 50th percentile.',
+'<b>Q1 = 38 kg and Q3 = 48 kg:</b> the middles of the lower and upper seven values, the 25th and 75th percentiles.<br>The interquartile range, 10 kg, holds the middle half of the children.',
+'<b>The box plot:</b> the box spans Q1 to Q3, the line inside is the median, and the whiskers reach the lowest and highest values within 1.5 × IQR of the box.<br>The 86 lies beyond 48 + 15 = 63, so it is drawn as an outlier.'];
+const BXO='<b>Without the 86:</b> the mean falls from 45.0 to 42.1 kg and the SD halves, from 13.0 to 6.5.<br>The median stays at 42, and the IQR changes by 1 kg. The median and IQR are robust.';
 function bx(){const a=bxO?KW.slice(0,14):KW,n=a.length,h=Math.floor(n/2),md=mIdx(0,n),q1=mIdx(0,h),q3=mIdx(Math.ceil(n/2),h);
 const val=ix=>ix.reduce((p,i)=>p+a[i],0)/ix.length,M=val(md),Q1=val(q1),Q3=val(q3),iqr=Q3-Q1,fen=Q3+1.5*iqr,lof=Q1-1.5*iqr;
 const inF=a.filter(v=>v<=fen&&v>=lof),wLo=Math.min(...inF),wHi=Math.max(...inF),outs=a.filter(v=>v>fen||v<lof);
@@ -789,7 +824,7 @@ s+=T(280,336,'Age in completed years',{s:16,c:'#4B5A52'});
 [['mode',3,'Mode 3','#15201B','end',62],['median',6,'Median 6','#08493C','middle',40],['mean',7.83,'Mean 7.8','#BE651F','start',62]].forEach(d=>{if(!dsO[d[0]])return;const x=X(d[1]);
 s+='<line x1="'+x+'" y1="'+(d[5]+6)+'" x2="'+x+'" y2="290" stroke="'+d[3]+'" stroke-width="3"/>'+T(d[4]==='end'?x-5:d[4]==='start'?x+5:x,d[5],d[2],{a:d[4],s:17,w:600,c:d[3]});});
 $('dsH').innerHTML=s;}
-const dsT0='Work out each measure from the sorted list, then tap to check it. Then answer the two questions.';
+const dsT0='Work out each measure from the sorted list, then tap to check it.<br>Then answer the two questions.';
 const dsTiles=[...document.querySelectorAll('#dsG .dst')];
 dsTiles.forEach(t=>t.addEventListener('click',e=>{stop(e);const o=t.classList.toggle('open');t.querySelector('b').textContent=o?t.dataset.v:'?';if(t.dataset.k){dsO[t.dataset.k]=o;dsDraw();}}));
 const DSOK={dsQ1:'<b>Right:</b> mean 7.8, median 6, mode 3. Mode, then median, then mean, from left to right: the order of a tail to the right.',dsQ2:'<b>Right:</b> with a long tail, the median and IQR describe the typical patient better than the mean and SD.'};

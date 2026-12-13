@@ -29,7 +29,7 @@
   const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
   black.addEventListener('click',()=>black.hidden=true);
   addEventListener('keydown',e=>{
-    if(e.target.matches('input,textarea,select')) return;
+    if(e.target.matches('input,textarea,select')||e.target.isContentEditable) return;
     const k=e.key;
     if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
     else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
@@ -64,6 +64,17 @@
       else o.classList.add('wrong');
     }));
   });
+
+  /* presenter line on the title page: typed once, remembered by this browser for every deck */
+  const pr=document.querySelector('.presenter');
+  if(pr){const K='cmapp.presenter';
+    const upd=()=>pr.classList.toggle('empty',!pr.textContent.trim());
+    try{const v=localStorage.getItem(K); if(v) pr.textContent=v;}catch(e){}
+    upd();
+    pr.addEventListener('input',()=>{upd();try{const v=pr.innerText.trim(); if(v) localStorage.setItem(K,v); else localStorage.removeItem(K);}catch(e){}});
+    pr.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t);});
+    pr.addEventListener('keydown',e=>{if(e.key==='Escape') pr.blur();});
+  }
 
   /* optional live poll: set window.POLL_URL in the deck */
   const POLL=window.POLL_URL||'';

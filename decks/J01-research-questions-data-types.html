@@ -16,6 +16,7 @@
   --line:#D7DCD1; --line-soft:#E4E7DD;
   --teal:#0C5E4E; --teal-deep:#08493C; --teal-tint:#DCEAE5;
   --amber:#BE651F; --amber-tint:#F0E2D2; --amber-soft:#E9B98D;
+  --teal-light:#6FBFA8; --amber-light:#E8A15E; /* brand teal and amber, lightened for the deep-teal section sheets */
   --danger:#A23B2B; --info:#3D6E7A;
   --surround:#18231E;
   --font-display:"Fraunces",Georgia,"Times New Roman",serif;
@@ -44,8 +45,11 @@ button{font:inherit;color:inherit}
 .slide::after{content:"";position:absolute;top:0;bottom:0;left:120px;width:2px;background:var(--amber);opacity:.35;pointer-events:none}
 .slide > *{position:relative;z-index:1}
 .run{position:absolute!important;top:40px;left:168px;right:120px;display:flex;justify-content:space-between;gap:30px;
-  font-family:var(--font-mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
-.run b{color:var(--teal);font-weight:500}
+  font-family:var(--font-mono);font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.run > span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run b{color:var(--teal);font-weight:600}
+.run .r2{color:var(--amber);font-weight:500}
+.run .pn{flex:none}
 .foot{position:absolute!important;left:168px;right:120px;bottom:26px;display:flex;flex-direction:column;gap:2px;
   font-family:var(--font-mono);font-size:15px;letter-spacing:.04em;color:var(--ink-faint);line-height:1.35}
 .foot span::before{color:var(--amber)}
@@ -60,6 +64,10 @@ h2{font-size:66px;line-height:1.04;letter-spacing:-.022em;margin-bottom:30px;max
 h3{font-size:40px;line-height:1.1;letter-spacing:-.012em}
 h2.s{font-size:54px} h2.xs{font-size:46px;margin-bottom:22px}
 em{font-style:italic;color:var(--teal)}
+/* title and page headings: bold, teal, upright throughout */
+h1,h2{font-weight:700;color:var(--teal)}
+h1{letter-spacing:-.022em} h2{letter-spacing:-.012em}
+h1 em,h2 em{font-style:normal;color:inherit}
 .am{color:var(--amber)} .tl{color:var(--teal)} .dg{color:var(--danger)}
 p{margin:0 0 18px;max-width:1180px}
 .lede{font-size:40px;color:var(--ink-soft);line-height:1.3}
@@ -89,6 +97,19 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.title .codes{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;max-width:900px}
 .slide.title .by{position:absolute!important;left:168px;bottom:64px;font-family:var(--font-mono);font-size:19px;letter-spacing:.03em;color:var(--ink-soft);line-height:1.6}
 .slide.title .by b{color:var(--ink);font-weight:500}
+.slide.title .presenter{position:absolute!important;left:156px;bottom:56px;min-width:660px;max-width:900px;min-height:54px;padding:8px 12px;
+  font-family:var(--font-body);font-size:28px;line-height:1.35;color:var(--ink);white-space:pre-line;
+  border:2px dashed transparent;border-radius:10px;cursor:text;outline:none}
+.slide.title .presenter:hover,.slide.title .presenter:focus{border-color:var(--line);background:rgba(255,255,255,.55)}
+.slide.title .presenter:empty::before,.slide.title .presenter.empty::before{content:attr(data-ph);color:var(--ink-faint)}
+
+/* contents sheet (page 2) */
+.slide.contents .toc-list{list-style:none;margin:6px 0 0;padding:0;columns:2;column-gap:72px;max-width:1312px}
+.slide.contents .toc-list li{break-inside:avoid;border-bottom:1px solid var(--line)}
+.slide.contents .toc-list .ti{display:flex;align-items:baseline;gap:22px;padding:13px 8px;font-size:31px;line-height:1.25;color:var(--ink);text-decoration:none;border-radius:8px}
+.slide.contents .toc-list a.ti:hover,.slide.contents .toc-list a.ti:focus-visible{background:var(--teal-tint);color:var(--teal)}
+.slide.contents .toc-list .pg{flex:none;width:44px;font-family:var(--font-mono);font-size:22px;letter-spacing:.04em;color:var(--amber)}
+.slide.contents .toc-list.many .ti{font-size:27px;padding:9px 8px}
 .slide.title .tag{position:absolute!important;right:120px;bottom:64px;font-family:var(--font-mono);font-size:22px;letter-spacing:.14em;color:var(--amber)}
 .slide.title .art{position:absolute!important;right:110px;top:140px;width:560px;height:560px}
 
@@ -96,9 +117,11 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.section{background:var(--teal-deep);color:#EAF2EE}
 .slide.section::before{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
 .slide.section::after{background:var(--amber-soft);opacity:.5}
-.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--amber-soft)}
-.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:italic;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
-.slide.section h2{font-size:104px;color:#F4F5F1;margin-top:150px;max-width:950px}
+.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--teal-light)} .slide.section .run .r2{color:var(--amber-light)}
+.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:normal;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
+/* section headings: amber, upright */
+.slide.section h2{font-size:104px;color:var(--amber-light);font-weight:450;margin-top:150px;max-width:950px}
+.slide.section h2 em{color:inherit;font-style:normal}
 .slide.section p{color:rgba(234,242,238,.82);font-size:36px;max-width:820px}
 .slide.section em{color:var(--amber-soft)}
 
@@ -385,45 +408,46 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
 </head>
 <body>
 <div id="viewport"><div id="stage">
-<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · Biostatistics</span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M150 200 A90 90 0 1 1 290 275 C255 297 240 315 240 350 V372' fill='none' stroke='#0C5E4E' stroke-width='26' stroke-linecap='round'/><circle cx='240' cy='432' r='20' fill='#0C5E4E'/><rect x='336' y='396' width='30' height='70' rx='6' fill='#BE651F' opacity='.4'/><rect x='378' y='356' width='30' height='110' rx='6' fill='#BE651F' opacity='.6'/><rect x='420' y='316' width='30' height='150' rx='6' fill='#BE651F' opacity='.8'/><rect x='462' y='276' width='30' height='190' rx='6' fill='#BE651F'/><path d='M96 476 H500' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/></svg><h1 class="long">Research Questions <br>and <em>Types of Data</em></h1><p class="sub">From a Worry to a Question; Build the Question; Is It a Good Question?; Question, Hypothesis, Objectives; Which Design Answers It?; Data, Information, Intelligence; Primary or Secondary?; The Family Tree of Data; Two Quick Tests; The Four Scales; Sort the Variables; One Variable, Three Scales</p><div class="codes"><span class="chip">CM 6.1</span><span class="chip">CM 6.2</span></div><div class="by"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 4 min, building the question 7, FINER 5, question, hypothesis and objectives 5, matching the design 5, data and information 3, primary or secondary 4, the family tree 4, two quick tests 4, the four scales 5, sorting variables 5, one variable on three scales 4, quick check 3, take-home 2.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
-<section class="slide has-tab" data-title="From a Worry to a Question"><div class="run"><span><b>Research Questions and Data</b> · Opening Case</span><span class="pn"></span></div>
+<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b><span class="dot"> · </span><span class="r2">Biostatistics</span></span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><path d='M150 200 A90 90 0 1 1 290 275 C255 297 240 315 240 350 V372' fill='none' stroke='#0C5E4E' stroke-width='26' stroke-linecap='round'/><circle cx='240' cy='432' r='20' fill='#0C5E4E'/><rect x='336' y='396' width='30' height='70' rx='6' fill='#BE651F' opacity='.4'/><rect x='378' y='356' width='30' height='110' rx='6' fill='#BE651F' opacity='.6'/><rect x='420' y='316' width='30' height='150' rx='6' fill='#BE651F' opacity='.8'/><rect x='462' y='276' width='30' height='190' rx='6' fill='#BE651F'/><path d='M96 476 H500' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/></svg><h1 class="long">Research Questions <br>and <em>Types of Data</em></h1><div class="codes"><span class="chip">CM 6.1</span><span class="chip">CM 6.2</span></div><div class="presenter" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Presenter's name, designation and affiliation" data-ph="[Presenter's Name, Designation &amp; Affiliation]" title="Click to type the presenter's name, designation and affiliation"></div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 4 min, building the question 7, FINER 5, question, hypothesis and objectives 5, matching the design 5, data and information 3, primary or secondary 4, the family tree 4, two quick tests 4, the four scales 5, sorting variables 5, one variable on three scales 4, quick check 3, take-home 2.</p><p>Before you start, click the line at the bottom left and type your name, designation and affiliation; this browser remembers it for every deck.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
+<section class="slide contents" data-title="Contents"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Contents</span></span><span class="pn"></span></div><h2>Contents</h2><ol class="toc-list"><li><a class="ti" href="#s3"><span class="pg">03</span><span>From a Worry to a Question</span></a></li><li><a class="ti" href="#s5"><span class="pg">05</span><span>Build the Question</span></a></li><li><a class="ti" href="#s6"><span class="pg">06</span><span>Is It a Good Question?</span></a></li><li><a class="ti" href="#s7"><span class="pg">07</span><span>Question, Hypothesis, Objectives</span></a></li><li><a class="ti" href="#s8"><span class="pg">08</span><span>Which Design Answers It?</span></a></li><li><a class="ti" href="#s10"><span class="pg">10</span><span>Data, Information, Intelligence</span></a></li><li><a class="ti" href="#s11"><span class="pg">11</span><span>Primary or Secondary?</span></a></li><li><a class="ti" href="#s13"><span class="pg">13</span><span>The Family Tree of Data</span></a></li><li><a class="ti" href="#s14"><span class="pg">14</span><span>Two Quick Tests</span></a></li><li><a class="ti" href="#s15"><span class="pg">15</span><span>The Four Scales</span></a></li><li><a class="ti" href="#s16"><span class="pg">16</span><span>Sort the Variables</span></a></li><li><a class="ti" href="#s17"><span class="pg">17</span><span>One Variable, Three Scales</span></a></li></ol><aside class="notes"><p>The topics for this hour. Each one links to its page; O opens the full page list.</p></aside></section>
+<section class="slide has-tab" data-title="From a Worry to a Question"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Opening Case</span></span><span class="pn"></span></div>
   <h2 class="xs">From a Worry <em>to a Question</em></h2>
   <p class="wqi">At the monthly meeting, a health worker says something that could become a study.</p>
   <div class="wql" id="wqL">
     <div class="wqr on cur"><div class="k">A Worry</div><p>"Many girls in our schools look pale."</p></div>
     <div class="wqr"><div class="k">A Topic<small>+ a name</small></div><p>Anaemia in adolescent girls.</p></div>
     <div class="wqr"><div class="k">A Question<small>+ a question mark</small></div><p>How common is anaemia among adolescent girls here?</p></div>
-    <div class="wqr"><div class="k">A Focused Question<small>+ who, how measured, where, when</small></div><p>What proportion of girls aged <b>12–19 years</b> in the government schools of <b>one block</b> have haemoglobin <b>below 12 g/dL</b>, <b>this year</b>?</p></div>
+    <div class="wqr"><div class="k">A Focused Question<small>+ who, how measured,<br>where, when</small></div><p>What proportion of girls aged <b>12–19 years</b> in the government schools of <b>one block</b> have haemoglobin <b>below 12 g/dL</b>, <b>this year</b>?</p></div>
   </div>
   <div class="wqf"><button class="btn solid" id="wqB">Sharpen</button><p id="wqT">Tap Sharpen to turn a worry into a question.</p></div>
   <aside class="notes"><p>0:00–0:04. Before each tap, ask what is missing. The worry is real but untestable. A topic names the area but asks nothing. A question asks, but "here" and "anaemia" are vague. The focused question names the people (girls aged 12–19 in government schools), the measurement and its cut-off (haemoglobin below 12 g/dL), the place (one block) and the time (this year). Now it tells you whom to sample, what to measure and how to count. Haemoglobin below 12 g/dL is the WHO cut-off for anaemia in children aged 12–14 years and in non-pregnant women aged 15 years and above (WHO 2011); the 2024 WHO guideline keeps 12 g/dL for non-pregnant women aged 15–65. This is a descriptive question: it has a population and an outcome, but no intervention and no comparison. The next slide builds a question that has both.</p></aside>
 <div class="foot"><span class="src">Teaching scenario. Haemoglobin cut-off of 12 g/dL for children aged 12–14 years and non-pregnant women aged 15 years and above: WHO 2011; the 2024 WHO guideline retains 12 g/dL for non-pregnant women aged 15–65</span></div><div class="tab">Tap Sharpen</div></section>
 <section class="slide section" data-title="Part 1: Asking the Question"><div class="run"><span><b>Research Questions and Data</b></span><span class="pn"></span></div>
   <h2>A Good Question<br><em>Shapes the Study</em></h2>
-  <p>It decides the design, the people, and the data you collect.</p>
+  <p>It decides the design, the people,<br>and the data you collect.</p>
   <aside class="notes"><p>0:04. A research question is the uncertainty the study sets out to resolve. Write it first, in one sentence, before choosing a design or a questionnaire. CBME competency CM 6.1 asks every student to formulate one.</p></aside>
 </section>
-<section class="slide has-tab" data-title="Build the Question"><div class="run"><span><b>Research Questions and Data</b> · Build the Question</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Build the Question"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Build the Question</span></span><span class="pn"></span></div>
   <h2 class="xs">Build <em>the Question</em></h2>
-  <p class="pqi">Is a <b>weekly</b> iron-folic acid tablet as good as a <b>daily</b> one for adolescent girls? Pick the best option in each row.</p>
+  <p class="pqi">Is a <b>weekly</b> iron-folic acid tablet as good as a <b>daily</b> one for adolescent girls?<br>Pick the best option in each row.</p>
   <div class="pqw">
     <div id="pqG">
       <div class="pqr" data-k="P"><span class="k">P</span><div class="pqo">
-        <button data-ok="1" data-t="girls aged 10–19 years in government schools" data-fb="&lt;b&gt;P, the population:&lt;/b&gt; who exactly, and where.">Girls aged 10–19 years in government schools</button>
+        <button data-ok="1" data-t="girls aged 10–19 years in government schools" data-fb="&lt;b&gt;P, the population:&lt;/b&gt; who exactly, and where.">Girls aged 10–19<br>in government schools</button>
         <button data-fb="Too vague: which people, and where? And anaemia is something you will measure.">Anaemic people</button>
         <button data-fb="That is what you will measure: the outcome, not the population.">Haemoglobin of girls</button></div></div>
       <div class="pqr" data-k="I"><span class="k">I</span><div class="pqo">
         <button data-fb="Too broad to give, or to describe.">Good nutrition</button>
-        <button data-ok="1" data-t="a weekly iron-folic acid tablet" data-fb="&lt;b&gt;I, the intervention:&lt;/b&gt; something you can give, and describe exactly.">A weekly iron-folic acid tablet</button>
+        <button data-ok="1" data-t="a weekly iron-folic acid tablet" data-fb="&lt;b&gt;I, the intervention:&lt;/b&gt; something you can give, and describe exactly.">A weekly<br>iron-folic acid tablet</button>
         <button data-fb="That describes the population. It is not something you give.">Being a girl</button></div></div>
       <div class="pqr" data-k="C"><span class="k">C</span><div class="pqo">
         <button data-fb="Without a comparison, you cannot say &quot;as good as&quot;.">Nothing to compare</button>
         <button data-fb="A different population, not a different intervention.">Boys of the same age</button>
-        <button data-ok="1" data-t="a daily tablet" data-fb="&lt;b&gt;C, the comparison:&lt;/b&gt; the alternative you test it against.">A daily iron-folic acid tablet</button></div></div>
+        <button data-ok="1" data-t="a daily tablet" data-fb="&lt;b&gt;C, the comparison:&lt;/b&gt; the alternative you test it against.">A daily<br>iron-folic acid tablet</button></div></div>
       <div class="pqr" data-k="O"><span class="k">O</span><div class="pqo">
         <button data-ok="1" data-t="rise in haemoglobin" data-fb="&lt;b&gt;O, the outcome:&lt;/b&gt; what you will measure, in units (g/dL).">Rise in haemoglobin (g/dL)</button>
         <button data-fb="Too vague to measure.">Better health</button>
-        <button data-fb="A count of what the school did, not a change in the girls.">Tablets handed out by the school</button></div></div>
+        <button data-fb="A count of what the school did, not a change in the girls.">Tablets handed out<br>by the school</button></div></div>
       <div class="pqr" data-k="T"><span class="k">T</span><div class="pqo">
         <button data-fb="Too short: haemoglobin rises over weeks to months.">After one week</button>
         <button data-ok="1" data-t="over 6 months" data-fb="&lt;b&gt;T, the time:&lt;/b&gt; when you will measure the outcome.">Over 6 months</button>
@@ -438,7 +462,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:04–0:11. PICO comes from the "well-built clinical question" of Richardson and colleagues (1995): the patient or problem, the intervention, a comparison, and the outcome. Adding T, the time over which the outcome is measured, gives PICOT, as set out by Farrugia and colleagues (2010). Ask for a reason after every wrong pick. The commonest errors: putting the outcome (anaemia, haemoglobin) in the P; choosing an intervention too broad to deliver; forgetting the comparison. For an observational question, the I becomes an exposure, and some writers call the format PECO. A descriptive question, like the opening one, needs only P and O, with place and time. Weekly versus daily iron is a real policy question: India's adolescent programme gives a weekly tablet.</p></aside>
 <div class="foot"><span class="src">Richardson WS et al., ACP J Club 1995 (the well-built clinical question: patient, intervention, comparison, outcome); Farrugia P et al., Can J Surg 2010 (PICOT). Teaching example</span></div><div class="tab">Pick One Per Row</div></section>
-<section class="slide has-tab" data-title="Is It a Good Question?"><div class="run"><span><b>Research Questions and Data</b> · Is It a Good Question?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Is It a Good Question?"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Is It a Good Question?</span></span><span class="pn"></span></div>
   <h2 class="xs">Is It a <em>Good Question?</em></h2>
   <div class="fnw">
     <div>
@@ -459,40 +483,40 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:11–0:16. FINER comes from Hulley and colleagues' Designing Clinical Research, summarised in a table by Farrugia and colleagues (2010). The IAPSM textbook uses the same five criteria; for feasibility it asks whether the question is "manageable within their scope, time, expertise, and funds available". Read each draft aloud; let the class vote with fingers (one to five for F to R, a fist for "it passes") before you tap. Drafts: (1) smoking and lung cancer: not novel; (2) hypertension in every adult in India as a two-month project: not feasible; (3) withholding measles vaccine: not ethical; (4) blue or black pens: not relevant; (5) late-night screen time and sleep in first-year students: passes, if it is done with consent and a validated sleep scale. Point out that the letters overlap: a question that fails R often fails I too. Ask students to apply FINER to their own ICMR short-term studentship idea.</p></aside>
 <div class="foot"><span class="src">Farrugia P et al., Can J Surg 2010: FINER criteria for a good research question (after Hulley and colleagues); IAPSM Textbook of Community Medicine 2e, Ch 11. Teaching examples</span></div><div class="tab">Tap a Letter</div></section>
-<section class="slide has-tab" data-title="Question, Hypothesis, Objectives"><div class="run"><span><b>Research Questions and Data</b> · Question, Hypothesis, Objectives</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Question, Hypothesis, Objectives"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Question, Hypothesis, Objectives</span></span><span class="pn"></span></div>
   <h2 class="xs">Question, Hypothesis, <em>Objectives</em></h2>
   <div class="qhw">
     <div class="reveal"><div class="q">The Question<small>What do you want to know?</small></div><div class="a"><b>In girls aged 10–19 years, does a weekly iron-folic acid tablet raise haemoglobin as much as a daily tablet, over 6 months?</b></div></div>
     <span class="qha"></span>
-    <div class="reveal"><div class="q">The Hypothesis<small>A statement you can test</small></div><div class="a"><b>H<sub>0</sub>, the null hypothesis: there is no difference in the mean rise in haemoglobin between the two groups.<br>H<sub>1</sub>, the alternative: there is a difference.</b></div></div>
+    <div class="reveal"><div class="q">The Hypothesis<small>A statement you can test</small></div><div class="a"><b>H<sub>0</sub>, the null hypothesis:<br>there is no difference in the mean rise in haemoglobin between the two groups.<br>H<sub>1</sub>, the alternative:<br>there is a difference.</b></div></div>
     <span class="qha"></span>
-    <div class="reveal"><div class="q">The Objectives<small>What you will do, with action verbs</small></div><div class="a"><b>Primary: to compare the mean rise in haemoglobin at 6 months in the weekly and daily groups.<br>Secondary: to compare adherence and side effects in the two groups.</b></div></div>
+    <div class="reveal"><div class="q">The Objectives<small>What you will do, with action verbs</small></div><div class="a"><b>Primary:<br>to compare the mean rise in haemoglobin at 6 months in the weekly and daily groups.<br>Secondary:<br>to compare adherence and side effects in the two groups.</b></div></div>
   </div>
-  <p class="panel tl qhf">A <b>descriptive</b> question, such as how common anaemia is, needs clear objectives but usually no hypothesis.</p>
+  <p class="panel tl qhf">A <b>descriptive</b> question, such as how common anaemia is,<br>needs clear objectives but usually no hypothesis.</p>
   <aside class="notes"><p>0:16–0:21. Ask the class to write each one before you tap. The question asks; the hypothesis predicts in a form that can be tested; the objectives state what the study will do. Ali and Bhaskar: the null hypothesis "denotes that there is no relationship (difference) between the population variables in question", while the alternative hypothesis states that a relationship is expected. Objectives start with action verbs such as estimate, compare, determine or assess; keep one primary objective, because the sample size is calculated for it (J5). The IAPSM textbook's rule: "estimate" for a descriptive objective, "determine" for an analytical one, one verb per objective, and objectives that are SMART (specific, measurable, achievable, relevant and time-bound). Strictly, "as good as" is an equivalence question with its own way of stating the hypotheses; at this level, the two-sided form shown is enough. Descriptive studies generate hypotheses more often than they test them.</p></aside>
 <div class="foot"><span class="src">Farrugia P et al., Can J Surg 2010 (research question, hypothesis, objectives); Ali Z, Bhaskar SB, Indian J Anaesth 2016 (null and alternative hypotheses); IAPSM Textbook of Community Medicine 2e, Ch 11 (objectives). Teaching example</span></div><div class="tab">Write, Then Tap</div></section>
-<section class="slide has-tab" data-title="Which Design Answers It?"><div class="run"><span><b>Research Questions and Data</b> · Which Design Answers It?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Which Design Answers It?"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Which Design Answers It?</span></span><span class="pn"></span></div>
   <h2 class="xs">Which Design <em>Answers It?</em></h2>
   <div class="srt" id="dsS">
     <div class="spool">
-      <button class="sc" data-z="a" data-fb="Cross-sectional: a prevalence question, at one point in time.">Share of pregnant women at ANC who are anaemic?</button>
-      <button class="sc" data-z="c" data-fb="Cohort: start with exposed and unexposed babies, and count admissions as they happen.">Admissions in year one: low birth weight vs normal babies?</button>
-      <button class="sc" data-z="b" data-fb="Case-control: start with cases and controls, and compare past exposure.">Past tobacco chewing: oral cancer patients vs controls?</button>
-      <button class="sc" data-z="d" data-fb="Trial: you decide who gets which tablet, by random allocation.">Weekly vs daily iron-folic acid, for haemoglobin?</button>
+      <button class="sc" data-z="a" data-fb="Cross-sectional: a prevalence question, at one point in time.">Share of pregnant women<br>at ANC who are anaemic?</button>
+      <button class="sc" data-z="c" data-fb="Cohort: start with exposed and unexposed babies, and count admissions as they happen.">Admissions in year one:<br>low birth weight vs normal babies?</button>
+      <button class="sc" data-z="b" data-fb="Case-control: start with cases and controls, and compare past exposure.">Past tobacco chewing:<br>oral cancer patients vs controls?</button>
+      <button class="sc" data-z="d" data-fb="Trial: you decide who gets which tablet, by random allocation.">Weekly vs daily iron-folic acid,<br>for haemoglobin?</button>
       <button class="sc" data-z="a" data-fb="Cross-sectional: how many, now.">How many college students use tobacco?</button>
-      <button class="sc" data-z="c" data-fb="Cohort: follow exposed and unexposed miners forward and count new TB.">New TB over 10 years: silica-exposed vs other miners?</button>
-      <button class="sc" data-z="b" data-fb="Case-control: a rare outcome, so start with the cases.">Folic acid intake: mothers of babies with NTDs vs others?</button>
-      <button class="sc" data-z="d" data-fb="Trial: random allocation of the new and the standard solution.">New ORS vs standard ORS, for days of diarrhoea?</button>
-      <button class="sc" data-z="a" data-fb="Cross-sectional: a one-time survey of awareness.">Adults in a ward who know their BP status?</button>
-      <button class="sc" data-z="c" data-fb="Cohort: smokers and non-smokers followed for new hypertension.">New hypertension over 15 years: young smokers vs non-smokers?</button>
-      <button class="sc" data-z="b" data-fb="Case-control: MDR-TB patients and drug-sensitive controls, compared for earlier treatment.">Earlier treatment interruption: MDR-TB vs drug-sensitive TB?</button>
-      <button class="sc" data-z="d" data-fb="Trial: families allocated at random to reminders or none.">SMS reminders vs none, for on-time immunisation?</button>
+      <button class="sc" data-z="c" data-fb="Cohort: follow exposed and unexposed miners forward and count new TB.">New TB over 10 years:<br>silica-exposed vs other miners?</button>
+      <button class="sc" data-z="b" data-fb="Case-control: a rare outcome, so start with the cases.">Folic acid intake:<br>mothers of babies with NTDs vs others?</button>
+      <button class="sc" data-z="d" data-fb="Trial: random allocation of the new and the standard solution.">New ORS vs standard ORS,<br>for days of diarrhoea?</button>
+      <button class="sc" data-z="a" data-fb="Cross-sectional: a one-time survey of awareness.">Adults in a ward<br>who know their BP status?</button>
+      <button class="sc" data-z="c" data-fb="Cohort: smokers and non-smokers followed for new hypertension.">New hypertension over 15 years:<br>young smokers vs non-smokers?</button>
+      <button class="sc" data-z="b" data-fb="Case-control: MDR-TB patients and drug-sensitive controls, compared for earlier treatment.">Earlier treatment interruption:<br>MDR-TB vs drug-sensitive TB?</button>
+      <button class="sc" data-z="d" data-fb="Trial: families allocated at random to reminders or none.">SMS reminders vs none,<br>for on-time immunisation?</button>
     </div>
     <div class="szs">
       <div class="sz" data-z="a"><h4>Cross-sectional</h4><div class="sub">How common, at one time?</div><div class="szl"></div></div>
       <div class="sz" data-z="b"><h4>Case-control</h4><div class="sub">Start with the disease, look back</div><div class="szl"></div></div>
-      <div class="sz" data-z="c"><h4>Cohort</h4><div class="sub">Start with the exposure, follow forward</div><div class="szl"></div></div>
-      <div class="sz" data-z="d"><h4>Randomised Trial</h4><div class="sub">You assign the intervention at random</div><div class="szl"></div></div>
+      <div class="sz" data-z="c"><h4>Cohort</h4><div class="sub">Start with the exposure,<br>follow forward</div><div class="szl"></div></div>
+      <div class="sz" data-z="d"><h4>Randomised Trial</h4><div class="sub">You assign the intervention<br>at random</div><div class="szl"></div></div>
     </div>
     <p class="sfb">Tap a card, then its box.<button class="btn sm srs">Reset</button></p>
   </div>
@@ -500,20 +524,20 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
 <div class="foot"><span class="src">Teaching examples; study designs as in Park 28e, Ch 3: Principles of epidemiology and epidemiologic methods</span></div><div class="tab">Tap a Card, Then a Box</div></section>
 <section class="slide section" data-title="Part 2: Data"><div class="run"><span><b>Research Questions and Data</b></span><span class="pn"></span></div>
   <h2>Data, Then<br><em>Information</em></h2>
-  <p>Data are "discrete observations of attributes or events that carry little meaning when considered alone".</p>
+  <p>Data are "discrete observations of attributes or events<br>that carry little meaning when considered alone".</p>
   <aside class="notes"><p>0:26. Park: "There is more than a subtle semantic difference between "data", "information" and "intelligence". Data consists of discrete observations of attributes or events that carry little meaning when considered alone." The question tells you which data to collect; the next two slides look at what happens to data once collected, and where they come from.</p></aside>
 </section>
-<section class="slide has-tab" data-title="Data, Information, Intelligence"><div class="run"><span><b>Research Questions and Data</b> · Data, Information, Intelligence</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Data, Information, Intelligence"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Data, Information, Intelligence</span></span><span class="pn"></span></div>
   <h2 class="xs">Data, Information, <em>Intelligence</em></h2>
   <div class="diw">
-    <div class="reveal"><div class="q">Data<small>Single observations, little meaning alone</small></div><div class="a"><b>The labour room register: 2.9 kg, 2.1 kg, 3.2 kg, 2.4 kg, and so on: one weight for each of 320 babies born this year.</b></div></div>
-    <div class="reveal"><div class="q">Information<small>Reduced, summarised, made comparable</small></div><div class="a"><b>41 of 320 babies (12.8%) weighed under 2.5 kg, against 9.0% last year.</b></div></div>
+    <div class="reveal"><div class="q">Data<small>Single observations,<br>little meaning alone</small></div><div class="a"><b>The labour room register: 2.9 kg, 2.1 kg, 3.2 kg, 2.4 kg, and so on: one weight for each of 320 babies born this year.</b></div></div>
+    <div class="reveal"><div class="q">Information<small>Reduced, summarised,<br>made comparable</small></div><div class="a"><b>41 of 320 babies (12.8%) weighed under 2.5 kg, against 9.0% last year.</b></div></div>
     <div class="reveal"><div class="q">Intelligence<small>Information plus experience, to guide a decision</small></div><div class="a"><b>The block team links the rise to late ANC registration, and plans early registration and nutrition counselling.</b></div></div>
   </div>
   <p class="panel tl dif">"Data that are not transformed into information, and information that is not transformed into intelligence to guide decision-makers ... are of little value."</p>
   <aside class="notes"><p>0:26–0:29. The figures are illustrative. Park: "Data need to be transformed into information by reducing them, summarizing them and adjusting them for variations, such as the age and sex composition of the population so that comparisons over time and place are possible. It is the transformation of information through integration and processing with experience and perceptions based on social and political values that produces intelligence." Statistics does the middle step: the rest of this series (J2, J3) is about turning data into information.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: Distinction between data and information. Example figures are illustrative</span></div><div class="tab">Tap Each Card</div></section>
-<section class="slide has-tab" data-title="Primary or Secondary?"><div class="run"><span><b>Research Questions and Data</b> · Primary or Secondary?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Primary or Secondary?"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Primary or Secondary?</span></span><span class="pn"></span></div>
   <h2 class="xs">Primary or <em>Secondary?</em></h2>
   <div class="srt" id="psS">
     <div class="spool">
@@ -538,10 +562,10 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
 <div class="foot"><span class="src">Park 28e, Ch 21: primary data and secondary data; IAPSM Textbook of Community Medicine 2e, Ch 11 (sources of data). Teaching examples</span></div><div class="tab">Tap a Card, Then a Box</div></section>
 <section class="slide section" data-title="Part 3: Types of Data"><div class="run"><span><b>Research Questions and Data</b></span><span class="pn"></span></div>
   <h2>Every Variable<br><em>Has a Type</em></h2>
-  <p>The type decides the table, the chart and the statistic.</p>
+  <p>The type decides the table,<br>the chart and the statistic.</p>
   <aside class="notes"><p>0:33. A variable is "a characteristic that varies from one individual member of population to another individual" (Ali and Bhaskar, 2016). Before analysis, classify every variable in your data. The type decides how you tabulate it and chart it (J2), which average and spread you report (J3), and which test of significance you use (J6, J7).</p></aside>
 </section>
-<section class="slide has-tab" data-title="The Family Tree of Data"><div class="run"><span><b>Research Questions and Data</b> · The Family Tree of Data</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="The Family Tree of Data"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">The Family Tree of Data</span></span><span class="pn"></span></div>
   <h2 class="xs">The Family Tree <em>of Data</em></h2>
   <div class="ftw">
     <svg id="ftV" viewBox="0 0 760 520" role="img" aria-label="Variables divide into qualitative (nominal, ordinal) and quantitative (discrete, continuous)">
@@ -561,11 +585,11 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:33–0:37. Ali and Bhaskar: height and weight "convey quantitative information and are called as quantitative variables. Sex and eye colour give qualitative information and are called as qualitative variables." Quantitative data split into discrete and continuous: "Observations that can be counted constitute the discrete data and observations that can be measured constitute the continuous data." Nominal data "are merely classified into categories and cannot be arranged in any particular order. If only two categories exist ... it is called as a dichotomous (or binary) data." Ordinal variables "have a clear ordering", but "the ordered data may not have equal intervals". Kaliyadan and Kulkarni place nominal and ordinal under qualitative, as here. Ask the class to name one more example for each box from the last field visit.</p></aside>
 <div class="foot"><span class="src">Ali Z, Bhaskar SB, Indian J Anaesth 2016 (Figure 1: classification of variables); Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019; IAPSM Textbook of Community Medicine 2e, Ch 11 (Fig. 11.1)</span></div><div class="tab">Tap a Box</div></section>
-<section class="slide has-tab" data-title="Two Quick Tests"><div class="run"><span><b>Research Questions and Data</b> · Two Quick Tests</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Two Quick Tests"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Two Quick Tests</span></span><span class="pn"></span></div>
   <h2 class="xs">Two Quick <em>Tests</em></h2>
   <div class="ttw">
     <div>
-      <p class="tti">Pick a variable, then run both tests.</p>
+      <p class="tti">Pick a variable,<br>then run both tests.</p>
       <div class="ttv" id="ttL">
         <button>Birth weight</button>
         <button>ANC visits</button>
@@ -578,13 +602,13 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
     <div class="panel ttp">
       <h3 id="ttH">Pick a variable</h3>
       <div class="ttr"><button class="btn sm" id="ttS">Subtract</button><p id="ttSR">Does subtracting one value from another give a meaningful answer?</p></div>
-      <div class="ttr"><button class="btn sm" id="ttM">Find Mid-way</button><p id="ttMR">Is the value mid-way between two values meaningful?</p></div>
+      <div class="ttr"><button class="btn sm" id="ttM">Find Mid-way</button><p id="ttMR">Is the value mid-way<br>between two values meaningful?</p></div>
       <p id="ttV"></p>
     </div>
   </div>
   <aside class="notes"><p>0:37–0:41. Kaliyadan and Kulkarni: "If you can subtract the value of one variable from the other to get a meaningful result, then you are dealing with a quantitative variable (this of course will not apply to rating scales/ranks)." And: "If, for every pair of values of a variable, a value exactly mid-way between them is meaningful, the variable is continuous." Their example: 6.5 weals between 5 and 8 does not make sense, so the number of weals is discrete. Children born to a woman is discrete, yet a mean of 2.5 children per woman is a sensible summary of a group; Park's example of an average of "4.76" children makes the same point (J3).</p></aside>
 <div class="foot"><span class="src">Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019: the subtraction test (qualitative or quantitative) and the mid-way test (discrete or continuous)</span></div><div class="tab">Pick, Then Test</div></section>
-<section class="slide has-tab" data-title="The Four Scales"><div class="run"><span><b>Research Questions and Data</b> · The Four Scales</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="The Four Scales"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">The Four Scales</span></span><span class="pn"></span></div>
   <h2 class="xs">The Four <em>Scales</em></h2>
   <table class="skt" id="skG">
     <thead><tr><th style="width:280px">Scale</th><th>Categories</th><th>Order</th><th>Equal Gaps</th><th>True Zero</th><th style="width:330px">Adds These Statistics</th></tr></thead>
@@ -592,14 +616,14 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       <tr class="hid"><td><b>Nominal</b><small>Blood group</small></td><td class="y nw">✓</td><td class="x">–</td><td class="x">–</td><td class="x">–</td><td>Counts, proportions, mode</td></tr>
       <tr class="hid"><td><b>Ordinal</b><small>Stage of cancer</small></td><td class="y">✓</td><td class="y nw">✓</td><td class="x">–</td><td class="x">–</td><td>Median, percentiles</td></tr>
       <tr class="hid"><td><b>Interval</b><small>Temperature in °C</small></td><td class="y">✓</td><td class="y">✓</td><td class="y nw">✓</td><td class="x">–</td><td>Mean, standard deviation</td></tr>
-      <tr class="hid"><td><b>Ratio</b><small>Haemoglobin, weight</small></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y nw">✓</td><td>Ratios, coefficient of variation</td></tr>
+      <tr class="hid"><td><b>Ratio</b><small>Haemoglobin, weight</small></td><td class="y">✓</td><td class="y">✓</td><td class="y">✓</td><td class="y nw">✓</td><td>Ratios,<br>coefficient of variation</td></tr>
     </tbody>
   </table>
   <div class="skc"><button class="btn solid" id="skB">Climb a Rung</button><p id="skT">Each rung keeps what is below it, and adds one property.</p></div>
   <div class="reveal skq"><div class="q">Is 40 °C twice as hot as 20 °C?</div><div class="a"><b>No. 0 °C is not an absence of heat, so ratios mean nothing on the Celsius scale. Weight has a true zero: 80 kg is twice 40 kg.</b></div></div>
   <aside class="notes"><p>0:41–0:46. The four scales come from the psychologist S. S. Stevens (Science, 1946), who linked each scale to the statistics it permits: for nominal data, the number of cases and the mode; ordinal adds the median and percentiles; interval adds the mean and standard deviation; ratio adds the coefficient of variation. Ali and Bhaskar call this "a hierarchical scale of increasing precision". Interval example: on the Fahrenheit or Celsius scale, the difference between 70° and 75° equals that between 80° and 85°, but zero is arbitrary. Ratio example: "the value of 0 cm means a complete absence of length", so 6 cm is twice 3 cm. Abramson makes the Celsius point: "0 °C does not mean 'absence of heat'; therefore, 30 °C is not 'twice as hot' as 15 °C." In practice, interval and ratio are analysed alike, as quantitative data. Some textbooks treat a 0–10 pain score as interval; strictly it is ordinal.</p></aside>
 <div class="foot"><span class="src">Stevens SS, Science 1946: scales of measurement and the statistics each permits; Ali Z, Bhaskar SB, Indian J Anaesth 2016; Abramson JH, Abramson ZH, Research Methods in Community Medicine 6e, Ch 13</span></div><div class="tab">Climb the Ladder</div></section>
-<section class="slide has-tab" data-title="Sort the Variables"><div class="run"><span><b>Research Questions and Data</b> · Sort the Variables</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Sort the Variables"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Sort the Variables</span></span><span class="pn"></span></div>
   <h2 class="xs">Sort <em>the Variables</em></h2>
   <div class="srt" id="vsS">
     <div class="spool">
@@ -628,7 +652,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:46–0:51. Run this as a race between two halves of the class. The interval box is the hardest because medical examples are few: temperature in Celsius or Fahrenheit, and calendar dates. Most clinical measurements (weight, haemoglobin, blood pressure, counts) are on the ratio scale. Socio-economic class by a standard scale such as the modified Kuppuswamy or B. G. Prasad scale is ordinal. Ask: which of these could be recorded on more than one scale? (Age in years, or age group; haemoglobin, or grade of anaemia.) That is the next slide.</p></aside>
 <div class="foot"><span class="src">Stevens SS, Science 1946; Ali Z, Bhaskar SB, Indian J Anaesth 2016. Teaching examples</span></div><div class="tab">Tap a Card, Then a Box</div></section>
-<section class="slide has-tab" data-title="One Variable, Three Scales"><div class="run"><span><b>Research Questions and Data</b> · One Variable, Three Scales</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="One Variable, Three Scales"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">One Variable, Three Scales</span></span><span class="pn"></span></div>
   <h2 class="xs">One Variable, <em>Three Scales</em></h2>
   <p class="hvi">A non-pregnant woman's haemoglobin. Slide the value and watch <b>what each scale keeps</b>.</p>
   <input type="range" id="hvR" min="5" max="15" step="0.1" value="9.8" aria-label="Haemoglobin, g/dL">
@@ -638,10 +662,10 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
     <div class="panel"><h3>Ordinal</h3><p class="k">The grade</p><div class="v am" id="hvB"></div></div>
     <div class="panel"><h3>Nominal</h3><p class="k">Yes or no</p><div class="v" id="hvC"></div></div>
   </div>
-  <p class="panel tl hvf">8.0 and 10.9 g/dL get the same grade; 11.9 and 12.0 land on opposite sides of the line. <b>Record the value.</b> You can group it later, never the reverse.</p>
+  <p class="panel tl hvf">8.0 and 10.9 g/dL get the same grade; 11.9 and 12.0 land on opposite sides of the line.<br><b>Record the value.</b> You can group it later, never the reverse.</p>
   <aside class="notes"><p>0:51–0:55. WHO cut-offs for non-pregnant women aged 15 and above: anaemia below 12 g/dL; mild 11.0–11.9, moderate 8.0–10.9, severe below 8.0 (WHO 2011). The 2024 WHO guideline keeps 12 g/dL for non-pregnant women aged 15–65 and does not change the severity grades. Slide slowly from 13 down to 7 and ask the class to call out each scale. Teaching points: moving down the ladder loses information; a study that records only "anaemic: yes or no" can never report a mean haemoglobin. Collect at the highest scale the instrument allows, and decide the categories at analysis. Abramson: "An interval or ratio scale provides more information than an ordinal one, and is to be preferred when there is a choice."</p></aside>
 <div class="foot"><span class="src">WHO haemoglobin cut-offs for non-pregnant women aged 15 years and above (WHO 2011; the 2024 guideline keeps 12 g/dL and does not change the severity grades); Abramson JH, Abramson ZH, Research Methods in Community Medicine 6e, Ch 13</span></div><div class="tab">Slide the Value</div></section>
-<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Research Questions and Data</b> · Quick Check</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Quick Check</span></span><span class="pn"></span></div>
   <h2 class="xs">Quick Check</h2>
   <div class="cols c3 g28 top qc3">
     <div class="mcq" data-ans="2"><p>"Among adolescent girls, does weekly iron-folic acid, compared with daily, raise haemoglobin over 6 months?" The C is:</p>
@@ -665,18 +689,18 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:55–0:58. Question 1 checks PICO. Question 2 checks the scales. Question 3 checks the mid-way test.</p></aside>
 <div class="foot"><span class="src">Teaching questions based on this lecture</span></div><div class="tab">Tap an Option</div></section>
-<section class="slide " data-title="Take-Home"><div class="run"><span><b>Research Questions and Data</b> · Take-Home</span><span class="pn"></span></div>
+<section class="slide " data-title="Take-Home"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">Take-Home</span></span><span class="pn"></span></div>
   <h2 class="xs">Take-Home</h2>
   <ol class="steps" style="font-size:28px">
     <li>Sharpen a worry into one sentence: <b>who</b>, <b>what</b>, <b>compared with what</b>, <b>which outcome</b>, <b>by when</b> (PICO, PICOT).</li>
     <li>Test it with <b>FINER</b>: feasible, interesting, novel, ethical, relevant.</li>
     <li>The question gives the <b>hypothesis</b>, the <b>objectives</b> and the <b>design</b>.</li>
     <li><b>Primary</b> data you collect for your question; <b>secondary</b> data someone else collected.</li>
-    <li>Know each variable: <b>nominal, ordinal, interval or ratio</b>; discrete or continuous. Record it on the <b>highest scale</b> you can.</li>
+    <li>Know each variable: <b>nominal, ordinal, interval or ratio</b>; discrete or continuous.<br>Record it on the <b>highest scale</b> you can.</li>
   </ol>
   <aside class="notes"><p>0:58–1:00. Field task: write one research question from your field posting in PICOT form, test it with FINER, and list its variables with the scale of each. Bring it to the next class (J2), where you will plan the tables and charts for it.</p></aside>
 <div class="foot"><span class="src">Summary of this lecture</span></div></section>
-<section class="slide" data-title="References"><div class="run"><span><b>Research Questions and Data</b> · References</span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (data and information; primary and secondary data).</li><li>Farrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Practical tips for surgical research: research questions, hypotheses and objectives. <i>Can J Surg</i>. 2010;53(4):278–81. Richardson WS, Wilson MC, Nishikawa J, Hayward RS. The well-built clinical question: a key to evidence-based decisions. <i>ACP J Club</i>. 1995;123(3):A12–3.</li><li>Stevens SS. On the theory of scales of measurement. <i>Science</i>. 1946;103(2684):677–80.</li><li>Ali Z, Bhaskar SB. Basic statistical tools in research and data analysis. <i>Indian J Anaesth</i>. 2016;60(9):662–9.</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>World Health Organization. <i>Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity</i> (VMNIS). Geneva: WHO; 2011. WHO. <i>Guideline on Haemoglobin Cutoffs to Define Anaemia in Individuals and Populations</i>. Geneva: WHO; 2024.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
+<section class="slide" data-title="References"><div class="run"><span><b>Research Questions and Data</b><span class="dot"> · </span><span class="r2">References</span></span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (data and information; primary and secondary data).</li><li>Farrugia P, Petrisor BA, Farrokhyar F, Bhandari M. Practical tips for surgical research: research questions, hypotheses and objectives. <i>Can J Surg</i>. 2010;53(4):278–81. Richardson WS, Wilson MC, Nishikawa J, Hayward RS. The well-built clinical question: a key to evidence-based decisions. <i>ACP J Club</i>. 1995;123(3):A12–3.</li><li>Stevens SS. On the theory of scales of measurement. <i>Science</i>. 1946;103(2684):677–80.</li><li>Ali Z, Bhaskar SB. Basic statistical tools in research and data analysis. <i>Indian J Anaesth</i>. 2016;60(9):662–9.</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>World Health Organization. <i>Haemoglobin Concentrations for the Diagnosis of Anaemia and Assessment of Severity</i> (VMNIS). Geneva: WHO; 2011. WHO. <i>Guideline on Haemoglobin Cutoffs to Define Anaemia in Individuals and Populations</i>. Geneva: WHO; 2024.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
 </div></div>
 <div id="notes" hidden></div>
 <div id="toc" hidden><ol id="tocList"></ol></div>
@@ -720,7 +744,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
   black.addEventListener('click',()=>black.hidden=true);
   addEventListener('keydown',e=>{
-    if(e.target.matches('input,textarea,select')) return;
+    if(e.target.matches('input,textarea,select')||e.target.isContentEditable) return;
     const k=e.key;
     if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
     else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
@@ -755,6 +779,17 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       else o.classList.add('wrong');
     }));
   });
+
+  /* presenter line on the title page: typed once, remembered by this browser for every deck */
+  const pr=document.querySelector('.presenter');
+  if(pr){const K='cmapp.presenter';
+    const upd=()=>pr.classList.toggle('empty',!pr.textContent.trim());
+    try{const v=localStorage.getItem(K); if(v) pr.textContent=v;}catch(e){}
+    upd();
+    pr.addEventListener('input',()=>{upd();try{const v=pr.innerText.trim(); if(v) localStorage.setItem(K,v); else localStorage.removeItem(K);}catch(e){}});
+    pr.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t);});
+    pr.addEventListener('keydown',e=>{if(e.key==='Escape') pr.blur();});
+  }
 
   /* optional live poll: set window.POLL_URL in the deck */
   const POLL=window.POLL_URL||'';

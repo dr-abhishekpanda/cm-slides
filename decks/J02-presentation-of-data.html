@@ -16,6 +16,7 @@
   --line:#D7DCD1; --line-soft:#E4E7DD;
   --teal:#0C5E4E; --teal-deep:#08493C; --teal-tint:#DCEAE5;
   --amber:#BE651F; --amber-tint:#F0E2D2; --amber-soft:#E9B98D;
+  --teal-light:#6FBFA8; --amber-light:#E8A15E; /* brand teal and amber, lightened for the deep-teal section sheets */
   --danger:#A23B2B; --info:#3D6E7A;
   --surround:#18231E;
   --font-display:"Fraunces",Georgia,"Times New Roman",serif;
@@ -44,8 +45,11 @@ button{font:inherit;color:inherit}
 .slide::after{content:"";position:absolute;top:0;bottom:0;left:120px;width:2px;background:var(--amber);opacity:.35;pointer-events:none}
 .slide > *{position:relative;z-index:1}
 .run{position:absolute!important;top:40px;left:168px;right:120px;display:flex;justify-content:space-between;gap:30px;
-  font-family:var(--font-mono);font-size:17px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint)}
-.run b{color:var(--teal);font-weight:500}
+  font-family:var(--font-mono);font-size:24px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-faint)}
+.run > span:first-child{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.run b{color:var(--teal);font-weight:600}
+.run .r2{color:var(--amber);font-weight:500}
+.run .pn{flex:none}
 .foot{position:absolute!important;left:168px;right:120px;bottom:26px;display:flex;flex-direction:column;gap:2px;
   font-family:var(--font-mono);font-size:15px;letter-spacing:.04em;color:var(--ink-faint);line-height:1.35}
 .foot span::before{color:var(--amber)}
@@ -60,6 +64,10 @@ h2{font-size:66px;line-height:1.04;letter-spacing:-.022em;margin-bottom:30px;max
 h3{font-size:40px;line-height:1.1;letter-spacing:-.012em}
 h2.s{font-size:54px} h2.xs{font-size:46px;margin-bottom:22px}
 em{font-style:italic;color:var(--teal)}
+/* title and page headings: bold, teal, upright throughout */
+h1,h2{font-weight:700;color:var(--teal)}
+h1{letter-spacing:-.022em} h2{letter-spacing:-.012em}
+h1 em,h2 em{font-style:normal;color:inherit}
 .am{color:var(--amber)} .tl{color:var(--teal)} .dg{color:var(--danger)}
 p{margin:0 0 18px;max-width:1180px}
 .lede{font-size:40px;color:var(--ink-soft);line-height:1.3}
@@ -89,6 +97,19 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.title .codes{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px;max-width:900px}
 .slide.title .by{position:absolute!important;left:168px;bottom:64px;font-family:var(--font-mono);font-size:19px;letter-spacing:.03em;color:var(--ink-soft);line-height:1.6}
 .slide.title .by b{color:var(--ink);font-weight:500}
+.slide.title .presenter{position:absolute!important;left:156px;bottom:56px;min-width:660px;max-width:900px;min-height:54px;padding:8px 12px;
+  font-family:var(--font-body);font-size:28px;line-height:1.35;color:var(--ink);white-space:pre-line;
+  border:2px dashed transparent;border-radius:10px;cursor:text;outline:none}
+.slide.title .presenter:hover,.slide.title .presenter:focus{border-color:var(--line);background:rgba(255,255,255,.55)}
+.slide.title .presenter:empty::before,.slide.title .presenter.empty::before{content:attr(data-ph);color:var(--ink-faint)}
+
+/* contents sheet (page 2) */
+.slide.contents .toc-list{list-style:none;margin:6px 0 0;padding:0;columns:2;column-gap:72px;max-width:1312px}
+.slide.contents .toc-list li{break-inside:avoid;border-bottom:1px solid var(--line)}
+.slide.contents .toc-list .ti{display:flex;align-items:baseline;gap:22px;padding:13px 8px;font-size:31px;line-height:1.25;color:var(--ink);text-decoration:none;border-radius:8px}
+.slide.contents .toc-list a.ti:hover,.slide.contents .toc-list a.ti:focus-visible{background:var(--teal-tint);color:var(--teal)}
+.slide.contents .toc-list .pg{flex:none;width:44px;font-family:var(--font-mono);font-size:22px;letter-spacing:.04em;color:var(--amber)}
+.slide.contents .toc-list.many .ti{font-size:27px;padding:9px 8px}
 .slide.title .tag{position:absolute!important;right:120px;bottom:64px;font-family:var(--font-mono);font-size:22px;letter-spacing:.14em;color:var(--amber)}
 .slide.title .art{position:absolute!important;right:110px;top:140px;width:560px;height:560px}
 
@@ -96,9 +117,11 @@ ol.steps li::before{content:counter(st,decimal-leading-zero);position:absolute;l
 .slide.section{background:var(--teal-deep);color:#EAF2EE}
 .slide.section::before{background-image:linear-gradient(to right,rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(to bottom,rgba(255,255,255,.07) 1px,transparent 1px);-webkit-mask-image:none;mask-image:none}
 .slide.section::after{background:var(--amber-soft);opacity:.5}
-.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--amber-soft)}
-.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:italic;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
-.slide.section h2{font-size:104px;color:#F4F5F1;margin-top:150px;max-width:950px}
+.slide.section .run{color:rgba(234,242,238,.55)} .slide.section .run b{color:var(--teal-light)} .slide.section .run .r2{color:var(--amber-light)}
+.slide.section .big-n{position:absolute;right:90px;bottom:-80px;font-family:var(--font-display);font-size:640px;line-height:1;font-style:normal;font-weight:300;color:transparent;-webkit-text-stroke:2px rgba(233,185,141,.55)}
+/* section headings: amber, upright */
+.slide.section h2{font-size:104px;color:var(--amber-light);font-weight:450;margin-top:150px;max-width:950px}
+.slide.section h2 em{color:inherit;font-style:normal}
 .slide.section p{color:rgba(234,242,238,.82);font-size:36px;max-width:820px}
 .slide.section em{color:var(--amber-soft)}
 
@@ -346,10 +369,11 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
 </head>
 <body>
 <div id="viewport"><div id="stage">
-<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b> · Biostatistics</span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='#0C5E4E' stroke='#F4F5F1' stroke-width='4'><rect x='92' y='356' width='72' height='120'/><rect x='164' y='216' width='72' height='260'/><rect x='236' y='136' width='72' height='340'/><rect x='308' y='256' width='72' height='220'/><rect x='380' y='336' width='72' height='140'/><rect x='452' y='406' width='72' height='70'/></g><polyline points='128,356 200,216 272,136 344,256 416,336 488,406' fill='none' stroke='#BE651F' stroke-width='10' stroke-linejoin='round' stroke-linecap='round'/><g fill='#BE651F'><circle cx='128' cy='356' r='11'/><circle cx='200' cy='216' r='11'/><circle cx='272' cy='136' r='11'/><circle cx='344' cy='256' r='11'/><circle cx='416' cy='336' r='11'/><circle cx='488' cy='406' r='11'/></g><path d='M70 476 H540' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/></svg><h1>Presentation <br>of <em>Data</em></h1><p class="sub">78 Ages; Fix This Table; Grouping the Data; Stem and Leaf; Bar Charts, Three Ways; Histogram and Frequency Polygon; Zero or Not?; Pie or Bar?; Four More Diagrams; Which Chart?</p><div class="codes"><span class="chip">CM 6.2</span></div><div class="by"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 6 min, fixing a table 8, grouping the data 4, stem and leaf 4, bar charts 6, histogram and frequency polygon 7, zero or not 6, pie or bar 4, four more diagrams 4, which chart 6, quick check 2, take-home 2, section breaks 1.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
-<section class="slide has-tab" data-title="78 Ages"><div class="run"><span><b>Presentation of Data</b> · Opening Case</span><span class="pn"></span></div>
+<section class="slide title" data-title="Title"><div class="run"><span><b>Community Medicine</b><span class="dot"> · </span><span class="r2">Biostatistics</span></span><span class="pn"></span></div><svg class='art' viewBox='0 0 560 560' aria-hidden='true'><g fill='#0C5E4E' stroke='#F4F5F1' stroke-width='4'><rect x='92' y='356' width='72' height='120'/><rect x='164' y='216' width='72' height='260'/><rect x='236' y='136' width='72' height='340'/><rect x='308' y='256' width='72' height='220'/><rect x='380' y='336' width='72' height='140'/><rect x='452' y='406' width='72' height='70'/></g><polyline points='128,356 200,216 272,136 344,256 416,336 488,406' fill='none' stroke='#BE651F' stroke-width='10' stroke-linejoin='round' stroke-linecap='round'/><g fill='#BE651F'><circle cx='128' cy='356' r='11'/><circle cx='200' cy='216' r='11'/><circle cx='272' cy='136' r='11'/><circle cx='344' cy='256' r='11'/><circle cx='416' cy='336' r='11'/><circle cx='488' cy='406' r='11'/></g><path d='M70 476 H540' stroke='#0C5E4E' stroke-width='10' stroke-linecap='round'/></svg><h1>Presentation <br>of <em>Data</em></h1><div class="codes"><span class="chip">CM 6.2</span></div><div class="presenter" contenteditable="true" spellcheck="false" role="textbox" aria-multiline="true" aria-label="Presenter's name, designation and affiliation" data-ph="[Presenter's Name, Designation &amp; Affiliation]" title="Click to type the presenter's name, designation and affiliation"></div><div class="tag">#CM-APP</div><aside class="notes"><p>60-minute plan: opening 6 min, fixing a table 8, grouping the data 4, stem and leaf 4, bar charts 6, histogram and frequency polygon 7, zero or not 6, pie or bar 4, four more diagrams 4, which chart 6, quick check 2, take-home 2, section breaks 1.</p><p>Before you start, click the line at the bottom left and type your name, designation and affiliation; this browser remembers it for every deck.</p><p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>
+<section class="slide contents" data-title="Contents"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Contents</span></span><span class="pn"></span></div><h2>Contents</h2><ol class="toc-list"><li><a class="ti" href="#s3"><span class="pg">03</span><span>78 Ages</span></a></li><li><a class="ti" href="#s5"><span class="pg">05</span><span>Fix This Table</span></a></li><li><a class="ti" href="#s6"><span class="pg">06</span><span>Grouping the Data</span></a></li><li><a class="ti" href="#s7"><span class="pg">07</span><span>Stem and Leaf</span></a></li><li><a class="ti" href="#s9"><span class="pg">09</span><span>Bar Charts, Three Ways</span></a></li><li><a class="ti" href="#s10"><span class="pg">10</span><span>Histogram and Frequency Polygon</span></a></li><li><a class="ti" href="#s11"><span class="pg">11</span><span>Zero or Not?</span></a></li><li><a class="ti" href="#s12"><span class="pg">12</span><span>Pie or Bar?</span></a></li><li><a class="ti" href="#s13"><span class="pg">13</span><span>Four More Diagrams</span></a></li><li><a class="ti" href="#s14"><span class="pg">14</span><span>Which Chart?</span></a></li></ol><aside class="notes"><p>The topics for this hour. Each one links to its page; O opens the full page list.</p></aside></section>
+<section class="slide has-tab" data-title="78 Ages"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Opening Case</span></span><span class="pn"></span></div>
   <h2 class="xs">What Do <em>78 Ages</em> Tell You?</h2>
-  <p class="awi">The ages of <b>78 patients</b> admitted to a hospital with poliomyelitis. Which five-year age group had the most?</p>
+  <p class="awi">The ages of <b>78 patients</b> admitted to a hospital with poliomyelitis.<br>Which five-year age group had the most?</p>
   <div class="aww">
     <div>
       <div id="awG"></div>
@@ -369,7 +393,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <p>"Tabulation is the first step before the data is used for analysis or interpretation."</p>
   <aside class="notes"><p>0:06. Park: "Statistical data, once collected, must be arranged purposively, in order to bring out the important points clearly and strikingly." The methods of presentation are tables, charts, diagrams, graphs, pictures and special curves. "Tables are devices for presenting data simply from masses of statistical data."</p></aside>
 </section>
-<section class="slide has-tab" data-title="Fix This Table"><div class="run"><span><b>Presentation of Data</b> · Fix This Table</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Fix This Table"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Fix This Table</span></span><span class="pn"></span></div>
   <h2 class="xs">Fix <em>This Table</em></h2>
   <div class="ftw2">
     <div>
@@ -396,8 +420,8 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       <div data-p="a"><b>a</b>Number every table</div>
       <div data-p="b"><b>b</b>A brief, self-explanatory title</div>
       <div data-p="c"><b>c</b>Clear, concise headings</div>
-      <div data-p="d"><b>d</b>Order by size or importance; or by time, alphabet or place</div>
-      <div data-p="e"><b>e</b>Percentages or averages to be compared, placed close</div>
+      <div data-p="d"><b>d</b>Order by size or importance;<br>or by time, alphabet or place</div>
+      <div data-p="e"><b>e</b>Percentages or averages to be compared,<br>placed close</div>
       <div data-p="f"><b>f</b>No table too large</div>
       <div data-p="g"><b>g</b>Vertical rather than horizontal</div>
       <div data-p="h"><b>h</b>Footnotes where necessary</div>
@@ -405,24 +429,24 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:06–0:14. Park's general principles: "(a) The tables should be numbered e.g., Table 1, Table 2, etc. (b) A title must be given to each table. The title must be brief and self-explanatory, (c) The headings of columns or rows should be clear and concise, (d) The data must be presented according to size or importance; chronologically, alphabetically or geographically, (e) If percentages or averages are to be compared, they should be placed as close as possible, (f) No table should be too large, (g) Most people find a vertical arrangement better than a horizontal one because, it is easier to scan the data from top to bottom than from left to right, (h) Foot notes may be given, where necessary, providing explanatory notes or additional information." The five faults: no number or title (a, b); cryptic headings (c); a random order (d); a horizontal layout (g); no footnote or source (h). The fixed table orders by size; Park's own Table 1 lists the same states alphabetically, which (d) also allows. Ask why the footnote on Andhra Pradesh matters: a reader comparing with later figures would otherwise be misled. Park's figures are the provisional Census totals; the final totals differ slightly. Writing large numbers with Indian digit grouping (lakhs and crores) also helps the reader. The IAPSM textbook adds that a table title "should mention time, place, and person details of the data it contains".</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: general principles of designing tables (a) to (h); Table 1, population of some states (Census of India, 2011, provisional totals). IAPSM Textbook of Community Medicine 2e, Ch 11 (table title)</span></div><div class="tab">Find the Faults</div></section>
-<section class="slide has-tab" data-title="Grouping the Data"><div class="run"><span><b>Presentation of Data</b> · Grouping the Data</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Grouping the Data"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Grouping the Data</span></span><span class="pn"></span></div>
   <h2 class="xs">Grouping <em>the Data</em></h2>
   <div class="gdw">
-    <div class="reveal"><div class="q">Class Interval</div><div class="a"><b>The range of each group, such as 0–4 or 5–9 years.</b></div></div>
-    <div class="reveal"><div class="q">Frequency</div><div class="a"><b>The number of observations in each group.</b></div></div>
-    <div class="reveal"><div class="q">How Many Groups?</div><div class="a"><b>At most 20 when there is a lot of data; at least 5 when there is not much.</b></div></div>
-    <div class="reveal"><div class="q">How Wide?</div><div class="a"><b>Equal class intervals, as far as possible, so that groups can be compared.</b></div></div>
+    <div class="reveal"><div class="q">Class Interval</div><div class="a"><b>The range of each group,<br>such as 0–4 or 5–9 years.</b></div></div>
+    <div class="reveal"><div class="q">Frequency</div><div class="a"><b>The number of observations<br>in each group.</b></div></div>
+    <div class="reveal"><div class="q">How Many Groups?</div><div class="a"><b>A lot of data: at most 20.<br>Not much data: at least 5.</b></div></div>
+    <div class="reveal"><div class="q">How Wide?</div><div class="a"><b>Equal class intervals,<br>as far as possible,<br>so that groups can be compared.</b></div></div>
     <div class="reveal"><div class="q">Open Ends?</div><div class="a"><b>Only at the extremes, such as "60 and above" or "under 1".</b></div></div>
     <div class="reveal"><div class="q">What It Shows</div><div class="a"><b>How many fall in each group, where the main concentration lies, the range, and the shape.</b></div></div>
   </div>
   <p class="panel tl gdf">For a continuous variable, write limits that <b>cannot overlap</b>: haemoglobin 10.0–10.9, 11.0–11.9 g/dL.</p>
   <aside class="notes"><p>0:14–0:18. Park: "In a frequency distribution table, the data is first split up into convenient groups (class intervals) and the number of items (frequency) which occur in each group is shown in the adjacent column ... As a practical rule, it might be stated that when there is large data, a maximum of 20 groups, and when there is not much data, a minimum of 5 groups, could be conveniently taken. As far as possible, the class intervals should be equal, so that observations could be compared. The merits of a frequency distribution table are, that it shows at a glance how many individual observations are in a group, and where the main concentration lies. It also shows the range, and the shape of distribution." Kaliyadan and Kulkarni: group sizes should ideally be equal, "except in extreme ends where open groups are used". Ask: in which group does a haemoglobin of 10.95 g/dL go, if the classes are written 10–11 and 11–12? That is why limits must not overlap; record values to the precision the limits use. The IAPSM textbook makes the same point with haemoglobin classes of 9–9.9 and 10–10.9. Other textbooks give fewer groups than Park: Mahajan, "ordinarily between 6 and 16"; the IAPSM textbook, four to eight: "More than eight categories make it complex for the reader to understand data." Both ask for equal class intervals.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: frequency distribution table; Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019 (open groups); Mahajan's Methods in Biostatistics 8e, Ch 2; IAPSM Textbook of Community Medicine 2e, Ch 11</span></div><div class="tab">Tap Each Card</div></section>
-<section class="slide has-tab" data-title="Stem and Leaf"><div class="run"><span><b>Presentation of Data</b> · Stem and Leaf</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Stem and Leaf"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Stem and Leaf</span></span><span class="pn"></span></div>
   <h2 class="xs">Stem <em>and Leaf</em></h2>
   <div class="slw">
     <div>
-      <p class="sli">The weights of 10 patients, in kg. The <b>stem</b> is the tens digit; the <b>leaf</b> is the units digit.</p>
+      <p class="sli">The weights of 10 patients, in kg.<br>The <b>stem</b> is the tens digit; the <b>leaf</b> is the units digit.</p>
       <div id="slV"></div>
       <div class="slc"><button class="btn solid" id="slA">Add the Next Value</button><button class="btn" id="slO">Sort the Leaves</button><button class="btn sm" id="slZ">Start Again</button></div>
       <p id="slT">Add the values one by one.</p>
@@ -438,33 +462,33 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   <p>"Diagrams are better retained in the memory than statistical tables."</p>
   <aside class="notes"><p>0:22. Park: charts and diagrams "have a powerful impact on the imagination of people ... The impact of the picture depends on the way it is drawn ... The data that is to be presented by diagrams ought to be simple. Then there is no risk that the reader will misunderstand. However, simplicity may be obtained only at the expense of details and accuracy ... If we want the real study, we have to go back to the original data."</p></aside>
 </section>
-<section class="slide has-tab" data-title="Bar Charts, Three Ways"><div class="run"><span><b>Presentation of Data</b> · Bar Charts, Three Ways</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Bar Charts, Three Ways"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Bar Charts, Three Ways</span></span><span class="pn"></span></div>
   <h2 class="xs">Bar Charts, <em>Three Ways</em></h2>
   <div class="bcc"><button class="btn sm on" data-t="s">Simple</button><button class="btn sm" data-t="m">Multiple</button><button class="btn sm" data-t="c">Component</button></div>
   <svg id="bcV" viewBox="0 0 1300 460" role="img" aria-label="Bar chart"></svg>
   <p id="bcT"></p>
   <aside class="notes"><p>0:22–0:28. Park: "Bar charts are merely a way of presenting a set of numbers by the length of a bar ... the length of the bar is proportional to the magnitude to be represented. Bar charts are a popular media of presenting statistical data because they are easy to prepare, and enable values to be compared visually." Simple bars may be vertical or horizontal; "the bars are usually separated by appropriate spaces"; "a suitable scale must be chosen". In a multiple (compound) bar chart, "two or more bars can be grouped together". A component bar chart divides each bar into its parts. Data: NFHS-6 India fact sheet (2023–24, provisional) and NFHS-5: BCG 95.0 (95.2), measles first dose 91.7 (87.9), pentavalent 3 doses 89.2 (87.0), hepatitis B birth dose 77.6 (67.4), measles second dose 71.8 (58.6), this one at 24–35 months. Age structure of the household population: under 15, 25.5% (26.5% in NFHS-5); 60 or older, 12.9% (11.8%); the 15–59 share is worked out by subtraction. The bars are ordered by size, the same rule as for tables.</p></aside>
 <div class="foot"><span class="src">NFHS-6 (2023–24, provisional) and NFHS-5 (2019–21) India fact sheets: vaccination at 12–23 months (second measles dose at 24–35 months); household population under 15 and aged 60 or above (15–59 by subtraction). Park 28e, Ch 21: bar charts</span></div><div class="tab">Switch the Chart</div></section>
-<section class="slide has-tab" data-title="Histogram and Frequency Polygon"><div class="run"><span><b>Presentation of Data</b> · Histogram and Frequency Polygon</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Histogram and Frequency Polygon"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Histogram and Frequency Polygon</span></span><span class="pn"></span></div>
   <h2 class="xs">Histogram and <em>Frequency Polygon</em></h2>
   <div class="hgc"><span style="font-size:23px;color:var(--ink-soft)">Class width:</span><button class="btn sm" data-w="2">2 years</button><button class="btn sm" data-w="3">3 years</button><button class="btn sm on" data-w="5">5 years</button><button class="btn sm" data-w="10">10 years</button><span class="sep"></span><button class="btn sm amber" id="hgP">Show the Polygon</button></div>
   <svg id="hgV" viewBox="0 0 1300 450" role="img" aria-label="Histogram of the ages of 78 polio patients"></svg>
   <p id="hgT"></p>
   <aside class="notes"><p>0:28–0:35. Park: a histogram "is a pictorial diagram of frequency distribution. It consists of a series of blocks. The class intervals are given along the horizontal axis and the frequencies along the vertical axis. The area of each block or rectangle is proportional to the frequency." The frequency polygon "is obtained by joining the mid-points of the histogram blocks"; it is often closed at the mid-points of the empty classes on either side. Try each width. Two years gives 13 groups, ragged for 78 values. Ten years gives 3, too few, and hides the peak under five. Five years gives 5 groups, Park's minimum, and shows the shape clearly. The blocks touch because age is continuous; bars for categories stand apart. With unequal class widths, the height must be adjusted so that area, not height, stays proportional to the frequency.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: histogram and frequency polygon; ages of 78 patients with poliomyelitis (counts made here from the printed list)</span></div><div class="tab">Change the Width</div></section>
-<section class="slide has-tab" data-title="Zero or Not?"><div class="run"><span><b>Presentation of Data</b> · Zero or Not?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Zero or Not?"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Zero or Not?</span></span><span class="pn"></span></div>
   <h2 class="xs">Zero <em>or Not?</em></h2>
   <div class="hgc"><button class="btn sm" data-z="bar">Bars</button><button class="btn sm on" data-z="line">Line</button><span class="sep"></span><button class="btn sm" data-a="0">Axis From 0</button><button class="btn sm on" data-a="900">Axis From 900</button></div>
   <svg id="zrV" viewBox="0 0 1300 450" role="img" aria-label="Sex ratio in India, 1901 to 2011"></svg>
   <p id="zrT"></p>
   <aside class="notes"><p>0:35–0:41. Females per 1,000 males in India at each census: 972, 964, 955, 950, 945, 946, 941, 930, 934, 927, 933 and 943 (1901 to 2011, as in Park's Fig. 1, which prints the provisional 2011 figure of 940; the final Census 2011 figure is 943). Park: "Line diagrams are used to show the trend of events with the passage of time." Try all four combinations. A bar encodes the value by its length, so a bar chart must start at zero: from 900, the 1901 bar looks about 2.7 times the 1991 bar, though 972 is only about 5% more than 927. A line encodes change by its slope, so a line diagram may start above zero if the axis is clearly labelled. Ask: which version would a newspaper choose for a dramatic headline? Park's first example of a bar chart (Fig. 1) uses these data, and its vertical axis starts at 900: ask the class to find it and judge it with what they have just seen. For a line diagram, Mahajan allows the same thing: "Vertical axis may not start from zero but at some point above when frequencies start at high level."</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: Fig. 1, sex ratio 1901–2011 (Census 2011 final figure 943; Park prints the provisional 940), and line diagram; Mahajan's Methods in Biostatistics 8e, Ch 2</span></div><div class="tab">Switch Type and Axis</div></section>
-<section class="slide has-tab" data-title="Pie or Bar?"><div class="run"><span><b>Presentation of Data</b> · Pie or Bar?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Pie or Bar?"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Pie or Bar?</span></span><span class="pn"></span></div>
   <h2 class="xs">Pie <em>or Bar?</em></h2>
   <div class="pbw">
     <svg id="pbV" viewBox="0 0 600 440" role="img" aria-label="Five shares shown as a pie or as bars"></svg>
     <div>
-      <p class="pbq">Five blocks' shares of a district's TB notifications. <b>Which block has the largest share?</b></p>
+      <p class="pbq">Five blocks' shares of a district's TB notifications.<br><b>Which block has the largest share?</b></p>
       <div id="pbB"><button>A</button><button>B</button><button>C</button><button>D</button><button>E</button></div>
       <button class="btn solid" id="pbS">Show as Bars</button>
       <p id="pbT">Guess from the pie first.</p>
@@ -472,32 +496,32 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:41–0:45. The shares are illustrative: A 21%, B 19%, C 22%, D 18%, E 20%. Most people cannot rank five similar slices by angle, but read the same values instantly as bars on a common baseline. Cleveland and McGill (1984) ranked the judgements a chart asks the eye to make: position along a common scale is read most accurately; length, direction and angle come next; area after that. In their experiments, the same values were judged more accurately as bars than as pie slices. Park: "Instead of comparing the length of a bar, the areas of segments of a circle are compared. The area of each segment depends upon the angle. Pie charts are extremely popular with the laity, but not with statisticians who consider them inferior to bar charts." If you must use a pie: parts of one whole only, few slices, and labels with the percentages.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: pie charts; Cleveland WS, McGill R, J Am Stat Assoc 1984 (graphical perception). Shares are illustrative</span></div><div class="tab">Guess, Then Switch</div></section>
-<section class="slide has-tab" data-title="Four More Diagrams"><div class="run"><span><b>Presentation of Data</b> · Four More Diagrams</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Four More Diagrams"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Four More Diagrams</span></span><span class="pn"></span></div>
   <h2 class="xs">Four More <em>Diagrams</em></h2>
   <div class="fdw">
     <div class="reveal"><div class="q">Pictogram</div>
       <svg viewBox="0 0 280 200" aria-hidden="true"><g fill="#0C5E4E"><g id="pgM"><circle cx="20" cy="14" r="10"/><path d="M6 58 V36 a14 14 0 0 1 28 0 V58 Z"/></g><use href="#pgM" x="45"/><use href="#pgM" x="90"/><use href="#pgM" x="135"/><use href="#pgM" x="180"/><use href="#pgM" x="225"/><use href="#pgM" y="70"/><use href="#pgM" x="45" y="70"/><use href="#pgM" x="90" y="70"/></g><g fill="#BE651F"><use href="#pgM" y="140"/><use href="#pgM" x="45" y="140"/></g><svg x="90" y="140" width="22" height="60" overflow="hidden"><use href="#pgM" fill="#BE651F"/></svg></svg>
-      <div class="a"><b>Small pictures or symbols stand for numbers, for "the man in the street". Part of a symbol shows a smaller number. In essence, a bar chart.</b></div></div>
+      <div class="a"><b>Small pictures or symbols stand for numbers, for "the man in the street".<br>Part of a symbol shows a smaller number.<br>In essence, a bar chart.</b></div></div>
     <div class="reveal"><div class="q">Shaded Map</div>
       <svg viewBox="0 0 280 200" aria-hidden="true"><g stroke="#F4F5F1" stroke-width="3"><path d="M20 30 L110 18 L120 90 L40 100 Z" fill="#0C5E4E"/><path d="M110 18 L200 26 L196 84 L120 90 Z" fill="#7FB3A6"/><path d="M200 26 L262 40 L256 110 L196 84 Z" fill="#DCEAE5"/><path d="M40 100 L120 90 L130 170 L50 180 Z" fill="#7FB3A6"/><path d="M120 90 L196 84 L256 110 L240 176 L130 170 Z" fill="#0C5E4E"/></g></svg>
-      <div class="a"><b>For data by area. Districts are shaded in different colours, or intensities of one colour, explained in a key.</b></div></div>
+      <div class="a"><b>For data by area.<br>Districts are shaded in different colours, or intensities of one colour, explained in a key.</b></div></div>
     <div class="reveal"><div class="q">Dot Map</div>
       <svg viewBox="0 0 280 200" aria-hidden="true"><path d="M24 40 L140 16 L258 44 L246 170 L120 186 L30 160 Z" fill="#fff" stroke="#0C5E4E" stroke-width="3"/><g fill="#BE651F"><circle cx="150" cy="96" r="6"/><circle cx="164" cy="104" r="6"/><circle cx="142" cy="112" r="6"/><circle cx="170" cy="88" r="6"/><circle cx="156" cy="120" r="6"/><circle cx="178" cy="112" r="6"/><circle cx="136" cy="92" r="6"/><circle cx="160" cy="80" r="6"/><circle cx="70" cy="70" r="6"/><circle cx="214" cy="150" r="6"/><circle cx="96" cy="150" r="6"/></g><rect x="150" y="98" width="10" height="10" fill="#0C5E4E"/></svg>
-      <div class="a"><b>Each dot marks a case, or a fixed number of cases, where it occurred. A cluster can point to a common source.</b></div></div>
+      <div class="a"><b>Each dot marks a case, or a fixed number of cases, where it occurred.<br>A cluster can point to a common source.</b></div></div>
     <div class="reveal"><div class="q">Scatter Diagram</div>
       <svg viewBox="0 0 280 200" aria-hidden="true"><path d="M30 10 V180 H270" fill="none" stroke="#15201B" stroke-width="3"/><path d="M40 168 L262 30" stroke="#BE651F" stroke-width="3" stroke-dasharray="8 6"/><g fill="#0C5E4E"><circle cx="50" cy="160" r="6"/><circle cx="68" cy="140" r="6"/><circle cx="80" cy="152" r="6"/><circle cx="98" cy="126" r="6"/><circle cx="112" cy="134" r="6"/><circle cx="130" cy="106" r="6"/><circle cx="146" cy="114" r="6"/><circle cx="160" cy="90" r="6"/><circle cx="178" cy="96" r="6"/><circle cx="196" cy="70" r="6"/><circle cx="214" cy="78" r="6"/><circle cx="232" cy="52" r="6"/><circle cx="250" cy="46" r="6"/></g></svg>
-      <div class="a"><b>The relationship between two variables. If the dots cluster round a straight line, the relationship is linear; if they do not, there is probably none.</b></div></div>
+      <div class="a"><b>The relationship between two variables.<br>If the dots cluster round a straight line, the relationship is linear; if they do not, there is probably none.</b></div></div>
   </div>
   <aside class="notes"><p>0:45–0:49. Park: pictograms "are a popular method of presenting data to the "man in the street" and to those who cannot understand orthodox charts ... a picture of doctor to represent the population per physician ... Fractions of the picture can be used to represent numbers smaller than the value of a whole symbol. In essence, pictograms are a form of bar charts." Statistical maps: "When statistical data refer to geographic administrative areas, it is presented either as "Shaded Maps" or "Dot maps" according to suitability. The shaded maps are used to present data of varying size." Scatter: Park's example shows a positive correlation between fat and sugar intake in the average diets of 41 countries (Yudkin, 1964); "If the dots cluster round a straight line, it shows evidence of a relationship of a linear nature. If there is no such cluster, it is probable that there is no relationship between the variables." The dot-map drawing echoes John Snow's map of cholera deaths around a pump (C10). Correlation is taken further in J07.</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: pictogram; statistical maps (shaded and dot maps); scatter diagram (fat and sugar intake in 41 countries, after Yudkin, Lancet 1964). Drawings are schematic</span></div><div class="tab">Tap Each Card</div></section>
-<section class="slide has-tab" data-title="Which Chart?"><div class="run"><span><b>Presentation of Data</b> · Which Chart?</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Which Chart?"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Which Chart?</span></span><span class="pn"></span></div>
   <h2 class="xs">Which <em>Chart?</em></h2>
   <div class="srt" id="wcS">
     <div class="spool">
       <button class="sc" data-z="h" data-fb="Histogram: birth weight is continuous.">Birth weights of 320 newborns</button>
       <button class="sc" data-z="l" data-fb="Line: a trend over time.">Monthly malaria cases over five years</button>
       <button class="sc" data-z="b" data-fb="Bar: separate categories, compared side by side.">Anaemia prevalence in five states</button>
-      <button class="sc" data-z="s" data-fb="Scatter: two variables measured on the same countries.">Fat intake against sugar intake, 41 countries</button>
+      <button class="sc" data-z="s" data-fb="Scatter: two variables measured on the same countries.">Fat intake against sugar intake,<br>41 countries</button>
       <button class="sc" data-z="p" data-fb="Pie, at a pinch: four parts of one whole. A component bar also works.">A district health budget, split four ways</button>
       <button class="sc" data-z="h" data-fb="Histogram: a continuous measurement, grouped.">Haemoglobin of 200 schoolgirls</button>
       <button class="sc" data-z="l" data-fb="Line: infant mortality year by year.">Infant mortality rate, 2011 to 2023</button>
@@ -509,16 +533,16 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
     </div>
     <div class="szs">
       <div class="sz" data-z="b"><h4>Bar Chart</h4><div class="sub">Compare categories</div><div class="szl"></div></div>
-      <div class="sz" data-z="h"><h4>Histogram</h4><div class="sub">Spread of a continuous variable</div><div class="szl"></div></div>
+      <div class="sz" data-z="h"><h4>Histogram</h4><div class="sub">Spread of a<br>continuous variable</div><div class="szl"></div></div>
       <div class="sz" data-z="l"><h4>Line Diagram</h4><div class="sub">Trend over time</div><div class="szl"></div></div>
-      <div class="sz" data-z="p"><h4>Pie Chart</h4><div class="sub">Parts of one whole, few parts</div><div class="szl"></div></div>
+      <div class="sz" data-z="p"><h4>Pie Chart</h4><div class="sub">Parts of one whole,<br>few parts</div><div class="szl"></div></div>
       <div class="sz" data-z="s"><h4>Scatter Diagram</h4><div class="sub">Two variables together</div><div class="szl"></div></div>
     </div>
     <p class="sfb">Tap a card, then its box.<button class="btn sm srs">Reset</button></p>
   </div>
   <aside class="notes"><p>0:49–0:55. Kaliyadan and Kulkarni: bar charts for non-continuous variables and histograms for continuous ones; pie charts show "how a total quantity is divided among its constituent variables"; scatter diagrams show the relationship between two variables. Expect debate on the two pie cards: a bar chart or a component bar would serve as well, and many statisticians would prefer it. The anaemia card could also be a shaded map if there were many states. The rule underneath: first decide the type of variable (J1), then the purpose (compare, show spread, show trend, show parts, show relationship).</p></aside>
 <div class="foot"><span class="src">Park 28e, Ch 21: charts and diagrams; Kaliyadan F, Kulkarni V, Indian Dermatol Online J 2019 (bar charts for non-continuous variables, histograms for continuous). Teaching examples</span></div><div class="tab">Tap a Card, Then a Box</div></section>
-<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Presentation of Data</b> · Quick Check</span><span class="pn"></span></div>
+<section class="slide has-tab" data-title="Quick Check"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Quick Check</span></span><span class="pn"></span></div>
   <h2 class="xs">Quick Check</h2>
   <div class="cols c3 g28 top qc3">
     <div class="mcq" data-ans="2"><p>In a histogram, the frequency of each class is shown by the block's:</p>
@@ -533,7 +557,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       <button class="opt">Pie chart</button>
       <button class="opt">Scatter diagram</button>
       <p class="fb" data-fb="A frequency polygon: the same distribution, drawn as a line."></p></div>
-    <div class="mcq" data-ans="1"><p>The value axis of a bar chart must start at:</p>
+    <div class="mcq" data-ans="1"><p>The value axis of a bar chart<br>must start at:</p>
       <button class="opt">The smallest value</button>
       <button class="opt">Zero</button>
       <button class="opt">Any round number</button>
@@ -542,18 +566,18 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   </div>
   <aside class="notes"><p>0:55–0:58. Question 1 checks the definition of a histogram. Question 2 checks the frequency polygon. Question 3 checks honest axes.</p></aside>
 <div class="foot"><span class="src">Teaching questions based on this lecture</span></div><div class="tab">Tap an Option</div></section>
-<section class="slide " data-title="Take-Home"><div class="run"><span><b>Presentation of Data</b> · Take-Home</span><span class="pn"></span></div>
+<section class="slide " data-title="Take-Home"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">Take-Home</span></span><span class="pn"></span></div>
   <h2 class="xs">Take-Home</h2>
   <ol class="steps" style="font-size:28px">
     <li>Raw numbers say little. <b>Arrange them</b>, first in a table.</li>
     <li>A good table is <b>numbered</b>, <b>titled</b>, clearly headed, ordered, vertical, and has a <b>source</b>.</li>
     <li>Group data into <b>5 to 20</b> equal class intervals. The table shows concentration, range and shape.</li>
-    <li><b>Bars</b> for categories, <b>histograms</b> for continuous data, <b>lines</b> for trends, <b>scatter</b> for two variables together.</li>
+    <li><b>Bars</b> for categories, <b>histograms</b> for continuous data,<br><b>lines</b> for trends, <b>scatter</b> for two variables together.</li>
     <li>Bars <b>start at zero</b>. Prefer bars to pies.</li>
   </ol>
   <aside class="notes"><p>0:58–1:00. Field task: for the research question you wrote after J1, draw the empty shells of the tables you will need (number, title, headings, footnote) and sketch one chart for each main variable. Bring them to J3, where the numbers get summarised.</p></aside>
 <div class="foot"><span class="src">Summary of this lecture</span></div></section>
-<section class="slide" data-title="References"><div class="run"><span><b>Presentation of Data</b> · References</span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (presentation of statistical data: tabulation, frequency distribution tables, charts and diagrams; Fig. 1, sex ratio in India).</li><li>Office of the Registrar General and Census Commissioner, India. <i>Census of India 2011</i> (final sex ratio, 943 females per 1,000 males).</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i> (provisional); and <i>NFHS-5, 2019–21: India Fact Sheet</i>. Mumbai: IIPS.</li><li>Cleveland WS, McGill R. Graphical perception: theory, experimentation, and application to the development of graphical methods. <i>J Am Stat Assoc</i>. 1984;79(387):531–54.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
+<section class="slide" data-title="References"><div class="run"><span><b>Presentation of Data</b><span class="dot"> · </span><span class="r2">References</span></span><span class="pn"></span></div><h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px"><li>Park K. <i>Park's Textbook of Preventive and Social Medicine</i>, 28th ed. Jabalpur: Banarsidas Bhanot; 2025. Chapter 21: Health Information and Basic Medical Statistics (presentation of statistical data: tabulation, frequency distribution tables, charts and diagrams; Fig. 1, sex ratio in India).</li><li>Office of the Registrar General and Census Commissioner, India. <i>Census of India 2011</i> (final sex ratio, 943 females per 1,000 males).</li><li>Kaliyadan F, Kulkarni V. Types of variables, descriptive statistics, and sample size. <i>Indian Dermatol Online J</i>. 2019;10(1):82–6.</li><li>International Institute for Population Sciences and Ministry of Health and Family Welfare. <i>National Family Health Survey (NFHS-6), 2023–24: India Fact Sheet</i> (provisional); and <i>NFHS-5, 2019–21: India Fact Sheet</i>. Mumbai: IIPS.</li><li>Cleveland WS, McGill R. Graphical perception: theory, experimentation, and application to the development of graphical methods. <i>J Am Stat Assoc</i>. 1984;79(387):531–54.</li><li>NMC. <i>Competency Based Undergraduate Curriculum for the Indian Medical Graduate</i>, Vol II, 2024. Community Medicine, Topic 6: Basic statistics and its applications.</li></ol><div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6"><b>Prepared by:</b> Dr. Abhishek Panda, MD Community Medicine<br><b>Email:</b> support@dr-abhishekpanda-cm.app</div><div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>
 </div></div>
 <div id="notes" hidden></div>
 <div id="toc" hidden><ol id="tocList"></ol></div>
@@ -597,7 +621,7 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
   const black=document.createElement('div');black.style.cssText='position:fixed;inset:0;background:#000;z-index:9';black.hidden=true;document.body.appendChild(black);
   black.addEventListener('click',()=>black.hidden=true);
   addEventListener('keydown',e=>{
-    if(e.target.matches('input,textarea,select')) return;
+    if(e.target.matches('input,textarea,select')||e.target.isContentEditable) return;
     const k=e.key;
     if(['ArrowRight','PageDown',' '].includes(k)){e.preventDefault();next();}
     else if(['ArrowLeft','PageUp'].includes(k)){e.preventDefault();prev();}
@@ -632,6 +656,17 @@ input.num{font:600 34px var(--font-mono);width:180px;text-align:center;border:1.
       else o.classList.add('wrong');
     }));
   });
+
+  /* presenter line on the title page: typed once, remembered by this browser for every deck */
+  const pr=document.querySelector('.presenter');
+  if(pr){const K='cmapp.presenter';
+    const upd=()=>pr.classList.toggle('empty',!pr.textContent.trim());
+    try{const v=localStorage.getItem(K); if(v) pr.textContent=v;}catch(e){}
+    upd();
+    pr.addEventListener('input',()=>{upd();try{const v=pr.innerText.trim(); if(v) localStorage.setItem(K,v); else localStorage.removeItem(K);}catch(e){}});
+    pr.addEventListener('paste',e=>{e.preventDefault();const t=(e.clipboardData||window.clipboardData).getData('text/plain');document.execCommand('insertText',false,t);});
+    pr.addEventListener('keydown',e=>{if(e.key==='Escape') pr.blur();});
+  }
 
   /* optional live poll: set window.POLL_URL in the deck */
   const POLL=window.POLL_URL||'';
@@ -708,9 +743,9 @@ if(lab)s+='<text transform="translate(24,'+((y0+y1)/2)+') rotate(-90)" font-fami
 /* bar charts */
 const VAC=[['BCG',95.2,95.0],['Measles 1',87.9,91.7],['Pentavalent 3',87.0,89.2],['Hep B birth dose',67.4,77.6],['Measles 2',58.6,71.8]];
 const AGEC=[['NFHS-5 (2019–21)',26.5,61.7,11.8],['NFHS-6 (2023–24)',25.5,61.6,12.9]];
-const BCT={s:'<b>Simple bar chart:</b> one bar for each category, separated by spaces. Children who received each vaccine, NFHS-6 (2023–24): aged 12–23 months, or 24–35 for the second measles dose.',
-m:'<b>Multiple bar chart:</b> two or more bars grouped together, here one for each survey. The biggest gains are in the second measles dose and the hepatitis B birth dose.',
-c:'<b>Component bar chart:</b> each bar is a whole, divided into its parts. The household population by age group; the share aged 60 or above is growing.'};
+const BCT={s:'<b>Simple bar chart:</b> one bar for each category, separated by spaces.<br>Children who received each vaccine, NFHS-6 (2023–24): aged 12–23 months, or 24–35 for the second measles dose.',
+m:'<b>Multiple bar chart:</b> two or more bars grouped together, here one for each survey.<br>The biggest gains are in the second measles dose and the hepatitis B birth dose.',
+c:'<b>Component bar chart:</b> each bar is a whole, divided into its parts.<br>The household population by age group; the share aged 60 or above is growing.'};
 function bc(t){const X0=110,X1=1270,Y0=30,Y1=380;let s=axes(X0,X1,Y0,Y1,0,100,20,v=>v+'%','Per cent');
 const y=v=>Y1-v/100*(Y1-Y0);
 if(t==='s'){const bw=(X1-X0)/5;VAC.forEach((d,k)=>{const cx=X0+bw*(k+.5),h=d[2];s+='<rect x="'+(cx-62)+'" y="'+y(h)+'" width="124" height="'+(Y1-y(h))+'" fill="#0C5E4E"/>'+T(cx,y(h)-10,h.toFixed(1),{s:22,w:600,c:'#0C5E4E'})+T(cx,Y1+34,d[0],{s:21});});}
@@ -735,10 +770,10 @@ document.querySelectorAll('.hgc .btn[data-w]').forEach(b=>b.addEventListener('cl
 $('hgP').addEventListener('click',e=>{stop(e);hgPoly=!hgPoly;hg();});hg();
 /* zero or not */
 const SR=[[1901,972],[1911,964],[1921,955],[1931,950],[1941,945],[1951,946],[1961,941],[1971,930],[1981,934],[1991,927],[2001,933],[2011,943]];let zrT='line',zrA=900;
-const ZRT={'line900':'<b>A line diagram</b> shows a trend over time. Starting the axis above zero is acceptable for a line, if it is clearly labelled: the eye reads the slope.',
-'line0':'<b>Honest, but flat.</b> The fall from 972 to 927 almost vanishes. For a line, zooming in is allowed.',
-'bar0':'<b>Honest.</b> Each bar\'s length matches its value. But a 5% fall is hard to see.',
-'bar900':'<b>Misleading.</b> The 1901 bar now looks about 2.7 times the 1991 bar, yet 972 is only about 5% more than 927. Bars must start at zero.'};
+const ZRT={'line900':'<b>A line diagram</b> shows a trend over time.<br>Starting the axis above zero is acceptable for a line, if it is clearly labelled: the eye reads the slope.',
+'line0':'<b>Honest, but flat.</b> The fall from 972 to 927 almost vanishes.<br>For a line, zooming in is allowed.',
+'bar0':'<b>Honest.</b> Each bar\'s length matches its value.<br>But a 5% fall is hard to see.',
+'bar900':'<b>Misleading.</b> The 1901 bar now looks about 2.7 times the 1991 bar, yet 972 is only about 5% more than 927.<br>Bars must start at zero.'};
 function zr(){const X0=110,X1=1270,Y0=20,Y1=370,lo=zrA,hi=1000;let s=axes(X0,X1,Y0,Y1,lo,hi,lo===0?200:20,v=>v,'Females per 1,000 males');
 const bw=(X1-X0)/SR.length,x=k=>X0+bw*(k+.5),y=v=>Y1-(v-lo)/(hi-lo)*(Y1-Y0);
 if(zrT==='bar')SR.forEach((d,k)=>{s+='<rect x="'+(x(k)-34)+'" y="'+y(d[1])+'" width="68" height="'+(Y1-y(d[1]))+'" fill="#0C5E4E"/>';});
