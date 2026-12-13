@@ -16,7 +16,14 @@
 
 **From the CBME 2024 Vol II (Community Medicine, Topic 6):** the wording of CM 6.4 and CM 6.6, read from the same college syllabus copy used for J01 ([Amala Institute copy](https://iqac.amalaims.org/storage/app/uploads/public/694/639/5c9/6946395c9d586232658821.pdf)).
 
-**From Park 28e, Chapter 21 (chapter text read in full):**
+**From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages (printed pages 990 to 993):**
+
+When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the 28th-edition pages. The numbers are the same. Two quotations needed correcting:
+
+- The list of averages now reads "(1) The Arithmetic Mean, (2) Median, and (3) The Mode". The deck had dropped "(1) The".
+- The definition of the SD now reads "Root-Means-Square-Deviation". The 28th edition prints it with spaced dashes ("Root – Means – Square – Deviation"), which the deck writes as hyphens. The deck had "Root-Means Square-Deviation".
+
+What was checked:
 
 - The meaning of "average" and the three kinds Park lists (section page 3 notes).
 - The mean of ten diastolic readings, 810 ÷ 10 = 81.0, with its merits, its faults and the "4.76" children (page 4).
@@ -26,9 +33,17 @@
 - The 2,400 calories passage that opens dispersion (section page 7).
 - The range (71 to 95, a difference of 24) and the rule for grouped data (page 9).
 - The mean deviation, 56 ÷ 10 = 5.6 (page 9).
-- The standard deviation as "Root-Means Square-Deviation", steps (a) to (e), the n − 1 rule and "the larger the standard deviation, the greater the dispersion" (page 10).
+- The standard deviation as "Root-Means-Square-Deviation", steps (a) to (e), the n − 1 rule and "the larger the standard deviation, the greater the dispersion" (page 10).
 - The list of 78 ages of polio patients, reused from J02 (page 12).
 - **Coverage gap:** Park's chapter has no coefficient of variation, quartiles, percentiles, interquartile range, box plot or skewness. Pages 6, 11 and 12 rest on the articles below.
+
+**From Mahajan's Methods in Biostatistics for Medical Students and Research Workers, 8th edition (Jaypee, 2016), Chapter 4 (added in this review):**
+
+- the SD divides the sum of squares by "the number of observations minus one" for every sample, and its square root is the "root-mean squared deviation" (page 10 notes);
+- "Though simple and easy, mean deviation is not used in statistical analyses being of less mathematical value, particularly in drawing inferences" (page 9 notes);
+- the coefficient of variation is in its list of measures of dispersion (page 10 notes).
+
+The readable part of the Mahajan file ends at its printed page 67, in the middle of the SD, so I could not read its treatment of the coefficient of variation or the quartiles.
 
 **From peer-reviewed articles:**
 
@@ -57,12 +72,12 @@
 ## Check Before Teaching
 
 - **Park's SD arithmetic (page 10).** Park prints "53.55 = 7.31". 482 ÷ 9 is 53.555..., which rounds to 53.56, and its square root, 7.318, rounds to 7.32. The deck shows 53.56 and 7.32, and the notes explain the difference. A student who copies the book will write 7.31; accept either in a test.
-- **The n − 1 rule (page 10).** Park divides by n − 1 only when the sample is below 30. Current practice, and every common statistical package, divides by n − 1 for any sample SD. The notes give both. Decide which rule your examiners expect, and say so in class.
-- **The 9 readings (page 4).** Park shows the 9 readings for the median in a figure that the text extraction did not capture. The deck uses the first nine of the ten readings, whose median is also 79. Check the figure in your copy: if the nine values differ, the "Use 9 Values" tiles and dot plot will differ from the book, although the median will not.
-- **The mode list (page 4).** As printed, Park's 20 readings for the mode start with 85, where the other lists start with 83. The deck keeps 85 as printed. Either way, 75 occurs 7 times and stays the mode.
+- **The n − 1 rule (page 10).** Park divides by n − 1 only when the sample is below 30. Mahajan, current practice and every common statistical package divide by n − 1 for any sample SD. The notes give both. Decide which rule your examiners expect, and say so in class.
+- **The 9 readings (page 4).** Resolved. The 28th-edition page photo (printed page 991, Fig. 11) shows that the nine readings are the first nine of the ten, as the deck uses.
+- **The mode list (page 4).** As printed in the 28th edition too, Park's 20 readings for the mode start with 85, where the other lists start with 83. The deck keeps 85 as printed. Either way, 75 occurs 7 times and stays the mode.
 - **The range example (page 9).** Park works the range on a slightly different set of ten readings (83, 75, 81, 79, 71, 90, 75, 95, 77, 94), with 94 in place of 84. The deck uses the main set on every page. The range is 71 to 95 in both, and the notes say so.
 - **The 2,400 calories figure (section page 7).** It is the textbook's illustration and is old. The notes tell you to check current ICMR-NIN values before quoting any energy requirement.
-- **Coefficient of variation (page 10 notes).** Park does not cover it. The formula (SD ÷ mean × 100) is standard, but I did not read it in a source this session. It appears only in the notes.
+- **Coefficient of variation (page 10 notes).** Park does not cover it. Mahajan lists it among the measures of dispersion, but the page with its formula is beyond the part of the file I can read. The formula (SD ÷ mean × 100) is standard. It appears only in the notes.
 - **Quartile method (pages 11 and 12).** The deck takes the median of each half, leaving out the overall median when n is odd. This gives Q1 38 and Q3 48 for the weights. Excel's QUARTILE.INC gives Q3 = 47.5, and other rules give other values. For the polio ages, the same method gives Q3 = 11; the exclusive method gives 11.25 and the inclusive method 11. The notes ask the class to state the rule they use.
 - **The box plot (page 11).** The deck draws the usual Tukey form: whiskers to the most extreme values within 1.5 × IQR, and points beyond. Kaliyadan and Kulkarni describe a box plot that "portrays the mean, median, range, and the outliers". The notes mention the difference.
 - **"The median is the best measure of central tendency."** This is Kaliyadan and Kulkarni's sentence. The page 5 notes quote it and then disagree: the choice depends on the type and shape of the data. Keep or drop the quotation as you prefer.

@@ -15,12 +15,27 @@ Sampling (CM 6.4) is left to J05, and tests of significance (CM 6.3) to J06 and 
 
 ## Checked This Session
 
-**From Park 28e, Chapter 21 (chapter text read in full):**
+**From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages:**
 
-- The distinction between data, information and intelligence, with the two quotations on pages 8 and 9.
-- The definitions of primary and secondary data, with the census and hospital-records example (page 10).
-- The example of an average of "4.76" children, which Park uses under the mean. Page 13 notes refer to it.
-- **Coverage gap:** Park's chapter has nothing on research questions, PICO, FINER, types of variable or scales of measurement. Those slides rest on the journal articles below.
+When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the printed 28th-edition pages. The wording is the same in both editions.
+
+- The distinction between data, information and intelligence, with the two quotations on pages 8 and 9 (printed page 983).
+- The definitions of primary and secondary data, with the census and hospital-records example (page 10; printed pages 987 and 988).
+- The example of an average of "4.76" children, which Park uses under the mean (page 13 notes; printed page 990).
+- **Coverage gap:** Park's chapter has nothing on research questions, PICO, FINER, types of variable or scales of measurement. Those slides rest on the journal articles and the two textbooks below.
+
+**From two other textbooks in your Drive folder (added in this review):**
+
+- **IAPSM's Textbook of Community Medicine, 2nd edition (Jaypee, 2021), Chapter 11, Research Methodology and Biostatistics.** Used for:
+  - the five FINER criteria, and its wording on feasibility (page 5 notes);
+  - "estimate" for descriptive objectives and "determine" for analytical ones, one verb per objective, and SMART objectives (page 6 notes);
+  - primary and secondary data from the researcher's side (page 10 notes);
+  - qualitative data on nominal and ordinal scales, and quantitative data as continuous or discrete (its Fig. 11.1; page 12 source line).
+
+  It agrees with the deck throughout. Its own example of a descriptive question is close to the opening one: the prevalence of anaemia (haemoglobin below 12 g/dL) among adolescents aged 10 to 19.
+- **Abramson JH, Abramson ZH. Research Methods in Community Medicine, 6th edition (Wiley, 2008), Chapter 13, Scales of Measurement.** Used for:
+  - the Celsius example, "30 °C is not 'twice as hot' as 15 °C" (page 14 notes);
+  - "An interval or ratio scale provides more information than an ordinal one, and is to be preferred when there is a choice" (page 16 notes).
 
 **From peer-reviewed articles (citations checked in PubMed or Crossref):**
 
@@ -47,8 +62,8 @@ Sampling (CM 6.4) is left to J05, and tests of significance (CM 6.3) to J06 and 
 
 ## Check Before Teaching
 
-- **FINER and PICOT wording (pages 4 and 5).** I could not open Farrugia and colleagues' full text. Two things on the slides rest on my knowledge of that article, not on a reading in this session:
-  - the one-line meaning of each FINER letter, which follows the usual table (after Hulley and colleagues, *Designing Clinical Research*);
+- **FINER and PICOT wording (pages 4 and 5).** I still could not open Farrugia and colleagues' full text. The five FINER criteria are now confirmed in the IAPSM textbook. Two things on the slides still rest on my knowledge of the article:
+  - the one-line meaning of each FINER letter, which follows the usual table (after Hulley and colleagues, *Designing Clinical Research*). IAPSM's own definitions are close but not identical: for example, it calls a question interesting if it interests colleagues, experts and the funding agency;
   - the T for time.
 
   Check both against the PDF before teaching.
@@ -69,7 +84,7 @@ Sampling (CM 6.4) is left to J05, and tests of significance (CM 6.3) to J06 and 
 
   The intended answers are the simplest ones. Accept a well-argued alternative.
 - **FINER draft 5** ("screen time after 11 pm and sleep") is meant to pass. A strict reader may say it fails "novel". That is a good discussion.
-- **Park's census year.** Park still gives "the census of 1991" as an example of primary data. The deck does not use the year.
+- **Park's census year.** Park still gives "the census of 1991" as an example of primary data (28th edition, printed page 987). The deck does not use the year.
 - **What is illustrative or mine:**
   - Page 2: the health worker's remark and the four versions of the question.
   - Pages 4 and 6: the weekly-against-daily iron question, its hypotheses and objectives. The example is chosen because India's adolescent programme gives a weekly tablet. The deck does not state doses.

@@ -10,7 +10,9 @@
 
 ## Checked This Session
 
-**From Park 28e, Chapter 21 (chapter text read in full):**
+**From Park 28e, Chapter 21, checked against photographs of the printed 28th-edition pages (printed pages 988 to 990):**
+
+When I built this deck, I checked the quotations against a chapter file that turned out to be from the 27th edition. In this review I checked each one again against your photographs of the 28th-edition pages. The wording is the same.
 
 - The opening sentence on arranging data "purposively", and the definition of a table (section page 3 notes).
 - The eight general principles of designing tables, (a) to (h), quoted in full in the notes for page 4.
@@ -18,9 +20,19 @@
 - The frequency distribution table, class intervals, "a maximum of 20 groups ... a minimum of 5 groups", equal class intervals and the merits of the table (page 5 notes).
 - The list of 78 ages of polio patients and Park's Table 3 (pages 2 and 9). See the count difference below.
 - Bar charts (simple, multiple, component), the histogram ("The area of each block or rectangle is proportional to the frequency"), the frequency polygon, the line diagram, the pie chart ("extremely popular with the laity, but not with statisticians"), the pictogram, shaded and dot maps, and the scatter diagram with its source (Yudkin, Lancet 1964). These are quoted in the notes for pages 8 to 13.
-- Fig. 1, a simple bar chart of India's sex ratio, 1901 to 2001. See the axis point below.
+- Fig. 1, a simple bar chart of India's sex ratio (printed page 989). It plots 972 in 1901 to 933 in 2001, and adds a 2011 bar of 940, the provisional Census figure, under a title that still says 1901 to 2001. Page 10 now takes its series from this figure, with the final 2011 figure of 943; the source line and the notes say so. The earlier source, Park 27e Chapter 8, is gone from the deck. See the axis point below.
 
-**From Park 27e, Chapter 8, Table 9, and Census 2011:** the sex ratio series on page 10 (972 in 1901 to 933 in 2001, and the final 2011 figure of 943). I verified these when building deck F03. I did not re-read them this session.
+**From two other textbooks in your Drive folder (added in this review):**
+
+- **Mahajan's Methods in Biostatistics for Medical Students and Research Workers, 8th edition (Jaypee, 2016), Chapter 2.** Used for:
+  - the number of classes, "ordinarily between 6 and 16", and class intervals the same throughout (page 5 notes);
+  - for a line diagram, "Vertical axis may not start from zero but at some point above when frequencies start at high level" (page 10 notes).
+- **IAPSM's Textbook of Community Medicine, 2nd edition (Jaypee, 2021), Chapter 11.** Used for:
+  - four to eight classes: "More than eight categories make it complex for the reader to understand data" (page 5 notes);
+  - limits that cannot overlap, with its own haemoglobin example of 9–9.9 and 10–10.9 (page 5 notes);
+  - a table title that gives "time, place, and person" (page 4 notes).
+
+  The three textbooks differ on the number of groups: Park 5 to 20, Mahajan 6 to 16, IAPSM 4 to 8. The slide and the take-home keep Park's rule; the notes give the other two.
 
 **From the NFHS-6 India fact sheet (2023–24, provisional), with NFHS-5 comparators, rechecked this session line by line:**
 
@@ -47,13 +59,13 @@
 
 ## Check Before Teaching
 
-- **Polio counts (pages 2 and 9).** A careful count of the 78 ages as printed gives 35, 19, 10, 8 and 6 in the five-year groups. Park's Table 3 prints 35, 18, 11, 8 and 6. The totals agree, so one age has moved between the 5–9 and 10–14 groups in the printed table. The deck uses the counts from the list, and the notes for page 2 explain the difference without naming the book on the slide. Recount from your own copy before class: a sharp student will.
-- **Park's Fig. 1 may break the page 10 rule.** The scanned tick labels on Park's sex-ratio bar chart run from 900 to 970. If the printed figure does start at 900, it is an example of the truncated axis that page 10 calls misleading. I could not see the figure itself, only its labels. The notes now suggest checking it and, if so, asking the class to judge it. Decide whether you want to raise this in class.
+- **Polio counts (pages 2 and 9).** A careful count of the 78 ages as printed gives 35, 19, 10, 8 and 6 in the five-year groups. Park's Table 3 prints 35, 18, 11, 8 and 6, and so do the tally marks in Park's working table. I confirmed both on the 28th-edition page photo (printed page 988). The totals agree, so one age has moved between the 5–9 and 10–14 groups in the printed table. The deck uses the counts from the list, and the notes for page 2 explain the difference without naming the book on the slide. Recount from your own copy before class: a sharp student will.
+- **Park's Fig. 1 breaks the page 10 rule.** I have now seen the figure on the 28th-edition page photo. Its vertical axis runs from 900 to 970, so it is a bar chart with the truncated axis that page 10 calls misleading. The notes now say so and suggest asking the class to judge it. Decide whether you want to raise this in class.
 - **Census figures on page 4.** The fixed table uses Park's figures, which are the provisional Census 2011 totals, and the footnote says so. The final totals differ slightly. If you prefer them, take them from the Census 2011 Primary Census Abstract and drop "Provisional totals" from the footnote. Andhra Pradesh is the undivided state; the footnote marks it.
 - **NFHS-6 is provisional.** The fact sheet figures may be revised in the final report.
 - **Cleveland and McGill (page 11 notes).** I did not read the paper this session. The notes give their ranking from my knowledge of it: position along a common scale first; then length, direction and angle; then area. The notes also say they found bars judged more accurately than pie slices. My first draft said "length more accurately than angle", which their ranking does not support, and I corrected it. Check the paper if you quote it.
 - **Frequency polygon (page 9).** The slide draws it open at both ends, joining the mid-points as Park describes. Many textbooks close it at the mid-points of the empty classes on either side; the notes mention this. For age, the left closure would fall below zero. Tell students which convention your examiners expect.
-- **Dot map card (page 12).** In the scanned chapter text, Park names dot maps but describes only shaded maps. The dot-map wording ("Each dot marks a case ... A cluster points to a common source") is general knowledge. The drawing echoes Snow's cholera map, which deck C1 covers.
+- **Dot map card (page 12).** In the 28th edition too (printed page 990), Park names dot maps but describes only shaded maps. The dot-map wording ("Each dot marks a case ... A cluster can point to a common source") is general knowledge. In this review I softened "points to" to "can point to", since a cluster can also arise by chance or from where people live. The drawing echoes Snow's cholera map, which deck C1 covers.
 - **Which Chart (page 13).** Expect debate on three cards:
   - the two pie cards (a district budget, and hospital deaths by cause), where a bar or component bar would serve as well, and the feedback says so;
   - anaemia in five states, which could be a shaded map if there were many states.
