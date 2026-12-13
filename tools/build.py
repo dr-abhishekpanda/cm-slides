@@ -125,9 +125,12 @@ def build(path):
              f'<div class="codes">{codes}</div>{PRESENTER}<div class="tag">#CM-APP</div>'
              f'<aside class="notes"><p>{meta.get("notes","")}</p><p>Before you start, click the line at the bottom left and type your name, designation and affiliation; this browser remembers it for every deck.</p>'
              '<p>Keys: &rarr; / Space next, &larr; back, N notes, O contents, F full screen, B blank screen. Click the clock to start the 60-minute timer.</p></aside></section>')
-    refs = "".join(f"<li>{r}</li>" for r in meta.get("refs", []))
+    rl = meta.get("refs", [])
+    refs = "".join(f"<li>{r}</li>" for r in rl)
+    # longer lists get smaller type so they clear the byline at the foot of the page
+    fs, lh, gap = (22, 1.42, 9) if len(rl) <= 8 else (19, 1.38, 7) if len(rl) <= 11 else (17, 1.34, 5)
     ref = (f'<section class="slide" data-title="References">{run_head(short, "References")}'
-           f'<h2 class="xs">References</h2><ol style="font-size:22px;line-height:1.42;padding-left:30px;max-width:1300px;display:grid;gap:9px">{refs}</ol>'
+           f'<h2 class="xs">References</h2><ol style="font-size:{fs}px;line-height:{lh};padding-left:30px;max-width:1300px;display:grid;gap:{gap}px">{refs}</ol>'
            f'<div class="by" style="position:absolute;left:168px;bottom:40px;font-family:var(--font-mono);font-size:17px;color:var(--ink-soft);line-height:1.6">{AUTHOR}</div>'
            f'<div style="position:absolute;right:120px;bottom:40px;font-family:var(--font-mono);font-size:20px;letter-spacing:.14em;color:var(--amber)">#CM-APP</div></section>')
     body = "\n".join([title] + ([contents] if contents else []) + slides + [ref])

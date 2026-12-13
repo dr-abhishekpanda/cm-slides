@@ -30,9 +30,19 @@ Every Park quotation in this deck has been checked against your photographs of t
 - **IAPSM's Textbook of Community Medicine, 2nd edition (Jaypee, 2021), Chapter 11.** Used for:
   - four to eight classes: "More than eight categories make it complex for the reader to understand data" (page 6 notes);
   - limits that cannot overlap, with its own haemoglobin example of 9–9.9 and 10–10.9 (page 6 notes);
-  - a table title that gives "time, place, and person" (page 5 notes).
+  - a table title that gives "time, place, and person" (page 5 notes);
+  - for a line diagram, "It is not necessary to start with zero on the Y-axis", and for a bar diagram, "Length of bar is proportional to the frequency of the variable" (printed page 180; page 11 notes, added in this recheck).
 
-  The three textbooks differ on the number of groups: Park 5 to 20, Mahajan 6 to 16, IAPSM 4 to 8. The slide and the take-home keep Park's rule; the notes give the other two.
+**From the AFMC Text Book of Public Health and Community Medicine (2009), Chapter 39, Descriptive Statistics: Displaying the Data, by Patrikar (added in this recheck):**
+
+- "we should not have less than 5 class intervals and no more than 15 class intervals" (page 6 notes);
+- class limits "preferably rounded figures" that do not overlap (page 6 notes).
+
+Its formula for the number of classes is printed as "K = 1 + 3.332 log10N". Sturges' constant is usually given as 3.322, and either constant gives about 5.6 for its own example of N = 25, which the book calls "approximately 5". The deck does not use the formula. Do not copy it from this book.
+
+The four textbooks differ on the number of groups: Park 5 to 20, Mahajan 6 to 16, AFMC 5 to 15, IAPSM 4 to 8. The slide and the take-home keep Park's rule; the notes give the other three.
+
+Mahajan, IAPSM and AFMC Chapter 39 are now on the References page. I found nothing in Jekel or Sunder Lal that changes this deck.
 
 **From the NFHS-6 India fact sheet (2023–24, provisional), with NFHS-5 comparators, rechecked this session line by line:**
 
@@ -55,7 +65,18 @@ Every Park quotation in this deck has been checked against your photographs of t
 - open groups only at the extremes (page 6);
 - bar charts "for noncontinuous variables" and histograms "for continuous variables", and the pie chart showing "how a total quantity is divided among its constituent variables" (page 14 notes).
 
-**Cleveland WS, McGill R.** J Am Stat Assoc 1984;79(387):531–54, [DOI](https://doi.org/10.1080/01621459.1984.10478080). Citation checked through Crossref. Full text not read (see below).
+**Cleveland WS, McGill R.** J Am Stat Assoc 1984;79(387):531–54, [DOI](https://doi.org/10.1080/01621459.1984.10478080). Full text read from your upload (added in this recheck).
+
+- Their ranking of the judgements a chart asks for, "from most to least accurate":
+  1. position along a common scale;
+  2. positions along nonaligned scales;
+  3. length, direction, angle;
+  4. area;
+  5. volume, curvature;
+  6. shading, color saturation.
+- In their second experiment, which drew the same values as bars and as pie slices, "position judgments were 1.96 times as accurate as angle judgments".
+
+The page 12 notes now give the full ranking and the 1.96 figure. My earlier notes, written without the paper, left out the second rank (scales that are not aligned) and gave no figure.
 
 ## Check Before Teaching
 
@@ -63,7 +84,6 @@ Every Park quotation in this deck has been checked against your photographs of t
 - **Park's Fig. 1 breaks the page 11 rule.** I have now seen the figure on the 28th-edition page photo. Its vertical axis runs from 900 to 970, so it is a bar chart with the truncated axis that page 11 calls misleading. The notes now say so and suggest asking the class to judge it. Decide whether you want to raise this in class.
 - **Census figures on page 5.** The fixed table uses Park's figures, which are the provisional Census 2011 totals, and the footnote says so. The final totals differ slightly. If you prefer them, take them from the Census 2011 Primary Census Abstract and drop "Provisional totals" from the footnote. Andhra Pradesh is the undivided state; the footnote marks it.
 - **NFHS-6 is provisional.** The fact sheet figures may be revised in the final report.
-- **Cleveland and McGill (page 12 notes).** I did not read the paper this session. The notes give their ranking from my knowledge of it: position along a common scale first; then length, direction and angle; then area. The notes also say they found bars judged more accurately than pie slices. My first draft said "length more accurately than angle", which their ranking does not support, and I corrected it. Check the paper if you quote it.
 - **Frequency polygon (page 10).** The slide draws it open at both ends, joining the mid-points as Park describes. Many textbooks close it at the mid-points of the empty classes on either side; the notes mention this. For age, the left closure would fall below zero. Tell students which convention your examiners expect.
 - **Dot map card (page 13).** In the 28th edition too (printed page 990), Park names dot maps but describes only shaded maps. The dot-map wording ("Each dot marks a case ... A cluster can point to a common source") is general knowledge. In this review I softened "points to" to "can point to", since a cluster can also arise by chance or from where people live. The drawing echoes Snow's cholera map, which deck C1 covers.
 - **Which Chart (page 14).** Expect debate on three cards:
